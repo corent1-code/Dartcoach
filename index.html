@@ -6,47 +6,42 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="DartCoach" />
-  <meta name="theme-color" content="#0A0A0B" id="metaThemeColor" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0B'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23FFFFFF' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%230D6E37' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23C81E24'/%3E%3C/svg%3E" />
-  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0B'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23FFFFFF' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%230D6E37' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23C81E24'/%3E%3C/svg%3E" />
-  <title>DartCoach — Entraînement Fléchettes &amp; Calcul Mental</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@600;700&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <meta name="theme-color" content="#0B0C0E" id="metaThemeColor" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230B0C0E'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23F4F4F5' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%230D6E37' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23C81E24'/%3E%3C/svg%3E" />
+  <title>DartCoach — 501 Double Out Trainer</title>
   <style>
     /* ==========================================================================
-       1. VARIABLES & DESIGN SUISSE / INDUSTRIEL PLAT (PALETTE CIBLE)
+       1. DESIGN SUISSE / INDUSTRIEL PLAT — 100% HORS-LIGNE, ZERO ARRONDI
        ========================================================================== */
     :root {
-      --bg: #0A0A0B;
-      --bg-2: #141416;
-      --bg-subtle: rgba(255, 255, 255, 0.03);
-      --bg-hover: rgba(255, 255, 255, 0.07);
+      --bg: #0B0C0E;
+      --bg-2: #141619;
+      --bg-3: #1B1E23;
+      --bg-hover: rgba(255, 255, 255, 0.06);
       --bg-active: rgba(255, 255, 255, 0.12);
-      --surface-glass: rgba(10, 10, 11, 0.88);
+      --glass: rgba(11, 12, 14, 0.92);
       --text: #F4F4F5;
-      --muted: #8E8E93;
+      --muted: #9CA3AF;
       --line: rgba(255, 255, 255, 0.12);
       --line-strong: rgba(255, 255, 255, 0.24);
       --red: #C81E24;
-      --red-bg: rgba(200, 30, 36, 0.14);
+      --red-bg: rgba(200, 30, 36, 0.15);
       --green: #0D6E37;
       --green-bg: rgba(13, 110, 55, 0.18);
-      --font-sans: 'Archivo', -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-cond: 'Archivo Narrow', 'Archivo', sans-serif;
+      --font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
 
     [data-theme="light"] {
       --bg: #FFFFFF;
-      --bg-2: #F2F2F4;
-      --bg-subtle: rgba(10, 10, 11, 0.03);
-      --bg-hover: rgba(10, 10, 11, 0.06);
-      --bg-active: rgba(10, 10, 11, 0.11);
-      --surface-glass: rgba(255, 255, 255, 0.90);
-      --text: #0A0A0B;
-      --muted: #5C5C63;
-      --line: rgba(10, 10, 11, 0.12);
-      --line-strong: rgba(10, 10, 11, 0.25);
+      --bg-2: #F3F4F6;
+      --bg-3: #E5E7EB;
+      --bg-hover: rgba(11, 12, 14, 0.05);
+      --bg-active: rgba(11, 12, 14, 0.10);
+      --glass: rgba(255, 255, 255, 0.94);
+      --text: #0B0C0E;
+      --muted: #4B5563;
+      --line: rgba(11, 12, 14, 0.12);
+      --line-strong: rgba(11, 12, 14, 0.24);
       --red: #C81E24;
       --red-bg: rgba(200, 30, 36, 0.10);
       --green: #0D6E37;
@@ -68,10 +63,8 @@
     }
 
     body {
-      font-family: var(--font-sans);
-      background-color: var(--bg);
-      background-image: linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
-      background-attachment: fixed;
+      font-family: var(--font);
+      background: var(--bg);
       color: var(--text);
       font-size: 14px;
       line-height: 1.4;
@@ -79,32 +72,24 @@
       flex-direction: column;
     }
 
-    .tabular {
-      font-variant-numeric: tabular-nums;
-    }
-
-    .cond {
-      font-family: var(--font-cond);
-      font-variant-numeric: tabular-nums;
-      letter-spacing: -0.01em;
-    }
+    .tabular { font-variant-numeric: tabular-nums; }
 
     .icon {
-      width: 16px;
-      height: 16px;
+      width: 15px;
+      height: 15px;
       flex-shrink: 0;
       display: inline-block;
       vertical-align: middle;
     }
 
     /* ==========================================================================
-       2. BANDEAU SUPÉRIEUR & NAVIGATION COULISSANTE
+       2. BANDEAU SUPÉRIEUR & ONGLETS COULISSANTS (.slide-tabs)
        ========================================================================== */
     .topbar {
       position: sticky;
       top: 0;
       z-index: 60;
-      background: var(--surface-glass);
+      background: var(--glass);
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--line);
@@ -112,27 +97,27 @@
       display: flex;
       align-items: stretch;
       justify-content: space-between;
-      min-height: 52px;
+      min-height: 48px;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
-      padding: 0 16px;
+      gap: 9px;
+      padding: 0 14px;
       border-right: 1px solid var(--line);
+      flex-shrink: 0;
     }
 
     .brand-mark {
       width: 10px;
       height: 10px;
       background: var(--red);
-      flex-shrink: 0;
     }
 
     .brand-title {
       font-weight: 800;
-      font-size: 15px;
+      font-size: 14px;
       letter-spacing: 0.08em;
       text-transform: uppercase;
     }
@@ -141,29 +126,39 @@
       display: flex;
       align-items: stretch;
       border-left: 1px solid var(--line);
+      flex-shrink: 0;
     }
+
+    .elo-pill {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 0 12px;
+      border-right: 1px solid var(--line);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .elo-pill strong { color: var(--text); font-size: 13px; }
 
     .theme-btn {
       background: transparent;
       border: none;
       color: var(--text);
-      font-family: var(--font-sans);
-      font-size: 12px;
+      font-family: var(--font);
+      font-size: 11px;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      padding: 0 14px;
+      padding: 0 12px;
       min-height: 44px;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      transition: background 0.15s;
+      gap: 6px;
     }
-
     .theme-btn:hover { background: var(--bg-hover); }
 
-    /* Système d'onglets coulissants générique */
     .slide-tabs {
       position: relative;
       display: flex;
@@ -179,30 +174,26 @@
       background: transparent;
       border: none;
       color: var(--muted);
-      font-family: var(--font-sans);
-      font-size: 12px;
+      font-family: var(--font);
+      font-size: 11px;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
-      padding: 12px 14px;
+      padding: 11px 12px;
       min-height: 44px;
       cursor: pointer;
       white-space: nowrap;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
-      transition: color 0.18s ease;
+      gap: 5px;
+      transition: color 0.16s ease;
       flex-shrink: 0;
     }
-
     .slide-tab:hover { color: var(--text); }
     .slide-tab.active { color: var(--text); }
 
-    .slide-tabs.equal .slide-tab {
-      flex: 1 1 0;
-      padding: 11px 8px;
-    }
+    .slide-tabs.equal .slide-tab { flex: 1 1 0; padding: 11px 6px; }
 
     .slide-indicator {
       position: absolute;
@@ -210,68 +201,36 @@
       left: 0;
       height: 2px;
       background: var(--red);
-      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), width 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s;
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), width 0.2s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s;
       pointer-events: none;
       z-index: 2;
     }
 
-    .slide-tabs.top-indicator .slide-indicator {
-      bottom: auto;
-      top: 0;
+    .main-nav-bar {
+      position: sticky;
+      top: 48px;
+      z-index: 55;
+      background: var(--bg-2);
+      border-bottom: 1px solid var(--line-strong);
     }
 
-    .desktop-nav {
-      flex: 1;
-      justify-content: center;
-    }
-
-    /* Barre mobile inférieure fixe (5 onglets) */
-    .mobile-nav {
-      display: none;
-    }
-
-    @media (max-width: 768px) {
-      .desktop-nav { display: none; }
-      body { padding-bottom: calc(58px + env(safe-area-inset-bottom)); }
-      .mobile-nav {
-        position: fixed;
-        bottom: 0;
-        left: 0;
-        right: 0;
-        z-index: 60;
-        display: flex;
-        background: var(--surface-glass);
-        backdrop-filter: blur(12px);
-        -webkit-backdrop-filter: blur(12px);
-        border-top: 1px solid var(--line-strong);
-        padding-bottom: env(safe-area-inset-bottom);
-      }
-      .mobile-nav .slide-tab {
-        flex: 1 1 0;
-        flex-direction: column;
-        gap: 3px;
-        padding: 8px 2px;
-        font-size: 10px;
-        letter-spacing: 0.03em;
-        min-height: 56px;
-      }
+    @media (max-width: 600px) {
+      .elo-pill span { display: none; }
+      .brand-title { font-size: 13px; }
     }
 
     /* ==========================================================================
-       3. STRUCTURE PLATE & COMPOSANTS (FILETS 1PX, ZÉRO ARRONDI)
+       3. STRUCTURE PLATE (FILETS 1PX, ZERO RECTANGLE DANS RECTANGLE)
        ========================================================================== */
     .main-shell {
       width: 100%;
-      max-width: 1320px;
+      max-width: 1340px;
       margin: 0 auto;
       flex: 1;
       border-left: 1px solid var(--line);
       border-right: 1px solid var(--line);
     }
-
-    @media (max-width: 1320px) {
-      .main-shell { border-left: none; border-right: none; }
-    }
+    @media (max-width: 1340px) { .main-shell { border-left: none; border-right: none; } }
 
     .tab-view { display: none; }
     .tab-view.active { display: block; }
@@ -282,7 +241,6 @@
       align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 0;
     }
 
     .strip-pad {
@@ -292,25 +250,30 @@
 
     .split-layout {
       display: grid;
-      grid-template-columns: minmax(0, 1.35fr) minmax(320px, 0.85fr);
+      grid-template-columns: minmax(0, 1.3fr) minmax(320px, 0.9fr);
     }
+    .split-left { border-right: 1px solid var(--line); }
 
-    .split-left {
-      border-right: 1px solid var(--line);
-    }
-
-    @media (max-width: 960px) {
+    @media (max-width: 920px) {
       .split-layout { grid-template-columns: 1fr; }
       .split-left { border-right: none; }
     }
 
+    .kicker {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--red);
+    }
+
     .btn {
-      font-family: var(--font-sans);
-      font-size: 12px;
+      font-family: var(--font);
+      font-size: 11px;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.05em;
-      padding: 10px 14px;
+      padding: 9px 14px;
       min-height: 44px;
       border: 1px solid var(--line-strong);
       background: transparent;
@@ -321,216 +284,134 @@
       justify-content: center;
       gap: 6px;
       user-select: none;
-      transition: background 0.14s, border-color 0.14s, color 0.14s;
+      transition: background 0.12s, color 0.12s;
     }
-
     .btn:hover:not(:disabled) { background: var(--bg-hover); }
     .btn:active:not(:disabled) { background: var(--bg-active); }
     .btn:disabled { opacity: 0.35; cursor: not-allowed; }
-
-    .btn-ghost {
-      border-color: transparent;
-    }
-
-    .btn-red {
-      background: var(--red);
-      border-color: var(--red);
-      color: #FFFFFF;
-    }
+    .btn-ghost { border-color: transparent; }
+    .btn-red { background: var(--red); border-color: var(--red); color: #FFFFFF; }
     .btn-red:hover:not(:disabled) { filter: brightness(1.08); background: var(--red); }
-
-    .btn-green {
-      background: var(--green);
-      border-color: var(--green);
-      color: #FFFFFF;
-    }
+    .btn-green { background: var(--green); border-color: var(--green); color: #FFFFFF; }
     .btn-green:hover:not(:disabled) { filter: brightness(1.1); background: var(--green); }
-
-    .btn-active {
-      background: var(--red-bg);
-      border-color: var(--red);
-      color: var(--red);
-    }
-
-    .btn-sm {
-      min-height: 36px;
-      padding: 6px 10px;
-      font-size: 11px;
-    }
+    .btn-active { background: var(--red-bg); border-color: var(--red); color: var(--red); }
+    .btn-sm { min-height: 36px; padding: 6px 10px; font-size: 11px; }
 
     .input {
-      font-family: var(--font-sans);
+      font-family: var(--font);
       font-size: 14px;
       min-height: 44px;
       padding: 8px 12px;
       border: 1px solid var(--line-strong);
-      background: var(--bg-subtle);
+      background: var(--bg-2);
       color: var(--text);
       outline: none;
     }
     .input:focus { border-color: var(--red); }
 
-    .section-kicker {
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--red);
-    }
-
     /* ==========================================================================
-       4. CHECKOUT COACH (SCORE + 3 CASES COMPACTES SMARTPHONE + PAVÉ / CIBLE)
+       4. ZONE DE TIR UNIFIÉE (HERO + 3 CASES COMPACTES + PAVÉ + CIBLE SVG)
        ========================================================================== */
-    .co-hero {
+    .hero-bar {
       display: grid;
       grid-template-columns: auto 1fr auto;
       border-bottom: 1px solid var(--line);
     }
 
-    .co-score-cell {
+    .hero-score-cell {
       padding: 14px 20px;
-      border-right: 1px solid var(--line);
       background: var(--red);
       color: #FFFFFF;
       display: flex;
       flex-direction: column;
       justify-content: center;
-      min-width: 116px;
+      min-width: 112px;
+      border-right: 1px solid var(--line);
     }
 
-    .co-score-num {
-      font-size: 52px;
-      font-weight: 700;
+    .hero-score-num {
+      font-size: 48px;
+      font-weight: 800;
       line-height: 0.95;
+      letter-spacing: -0.03em;
     }
 
-    .co-meta-cell {
+    .hero-meta-cell {
       padding: 12px 16px;
       display: flex;
       flex-direction: column;
       justify-content: center;
-      gap: 6px;
+      gap: 4px;
     }
 
-    .co-rem-line {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .co-rem-val {
-      font-size: 22px;
-      font-weight: 800;
-    }
-
-    .co-actions-cell {
+    .hero-actions-cell {
       display: flex;
       flex-direction: column;
       border-left: 1px solid var(--line);
     }
-
-    .co-actions-cell .btn {
+    .hero-actions-cell .btn {
       flex: 1;
       border: none;
       border-bottom: 1px solid var(--line);
-      padding: 8px 14px;
     }
-    .co-actions-cell .btn:last-child { border-bottom: none; }
+    .hero-actions-cell .btn:last-child { border-bottom: none; }
 
     @media (max-width: 560px) {
-      .co-hero { grid-template-columns: auto 1fr; }
-      .co-score-cell { padding: 12px 16px; min-width: 96px; }
-      .co-score-num { font-size: 44px; }
-      .co-actions-cell {
+      .hero-bar { grid-template-columns: auto 1fr; }
+      .hero-score-cell { padding: 10px 14px; min-width: 92px; }
+      .hero-score-num { font-size: 40px; }
+      .hero-actions-cell {
         grid-column: 1 / -1;
         flex-direction: row;
         border-left: none;
         border-top: 1px solid var(--line);
       }
-      .co-actions-cell .btn {
-        border-bottom: none;
-        border-right: 1px solid var(--line);
-      }
-      .co-actions-cell .btn:last-child { border-right: none; }
+      .hero-actions-cell .btn { border-bottom: none; border-right: 1px solid var(--line); }
+      .hero-actions-cell .btn:last-child { border-right: none; }
     }
 
-    /* AMÉLIORATION 1 : 3 CASES DES TIRS OPTIMISÉES SMARTPHONE (1, 2, 3) */
+    /* 3 cases ultra-compactes (1, 2, 3) */
     .dart-slots-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       border-bottom: 1px solid var(--line);
     }
-
     .dart-slot {
-      position: relative;
-      padding: 8px 10px 10px;
+      padding: 7px 10px 9px;
       border-right: 1px solid var(--line);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      min-height: 70px;
-      background: transparent;
-      transition: background 0.15s;
+      min-height: 66px;
     }
     .dart-slot:last-child { border-right: none; }
-    .dart-slot.filled { background: var(--bg-subtle); }
-    .dart-slot.disabled-slot { opacity: 0.3; }
+    .dart-slot.filled { background: var(--bg-2); }
+    .dart-slot.disabled-slot { opacity: 0.28; }
 
     .slot-head {
       display: flex;
-      align-items: center;
       justify-content: space-between;
+      align-items: center;
       font-size: 11px;
       line-height: 1;
     }
-
-    .slot-idx {
-      font-weight: 800;
-      color: var(--red);
-    }
-
-    .slot-pts {
-      font-weight: 600;
-      color: var(--muted);
-    }
-
+    .slot-idx { font-weight: 800; color: var(--red); }
+    .slot-pts { font-weight: 600; color: var(--muted); }
     .slot-code {
       text-align: center;
       font-size: 24px;
       font-weight: 800;
       line-height: 1.1;
-      margin-top: 4px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      margin-top: 3px;
     }
 
-    @media (max-width: 400px) {
-      .dart-slot { padding: 6px 8px 8px; min-height: 62px; }
-      .slot-code { font-size: 21px; }
-    }
-
-    .co-miss-banner {
-      display: none;
-      padding: 10px 16px;
-      border-bottom: 1px solid var(--line);
-      background: var(--red-bg);
-      color: var(--text);
-      font-size: 12px;
-      font-weight: 600;
-      border-left: 3px solid var(--red);
-    }
-
-    /* Pavé rapide plat */
+    /* Pavé rapide 1-20 */
     .num-grid-20 {
       display: grid;
       grid-template-columns: repeat(10, 1fr);
       border-bottom: 1px solid var(--line);
     }
-    @media (max-width: 600px) {
-      .num-grid-20 { grid-template-columns: repeat(5, 1fr); }
-    }
+    @media (max-width: 600px) { .num-grid-20 { grid-template-columns: repeat(5, 1fr); } }
 
     .num-cell-btn {
       background: transparent;
@@ -538,67 +419,54 @@
       border-right: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
       color: var(--text);
-      font-family: var(--font-sans);
+      font-family: var(--font);
       font-size: 15px;
       font-weight: 700;
       min-height: 46px;
       cursor: pointer;
-      transition: background 0.12s;
     }
     .num-cell-btn:hover { background: var(--bg-hover); }
     .num-cell-btn:active { background: var(--bg-active); }
 
-    .co-bottom-actions {
+    .action-grid-6 {
       display: grid;
       grid-template-columns: repeat(6, 1fr);
       border-bottom: 1px solid var(--line);
     }
-    @media (max-width: 600px) {
-      .co-bottom-actions { grid-template-columns: repeat(3, 1fr); }
-    }
-    .co-bottom-actions .btn {
+    @media (max-width: 600px) { .action-grid-6 { grid-template-columns: repeat(3, 1fr); } }
+    .action-grid-6 .btn {
       border: none;
       border-right: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
       min-height: 46px;
-      padding: 8px 6px;
+      padding: 6px;
     }
 
-    .co-text-row {
+    .text-entry-row {
       display: flex;
       border-bottom: 1px solid var(--line);
     }
-    .co-text-row .input {
-      flex: 1;
-      border: none;
-      text-transform: uppercase;
-      font-weight: 600;
-    }
-    .co-text-row .btn {
-      border: none;
-      border-left: 1px solid var(--line);
-    }
-    @media (max-width: 768px) {
-      .co-text-row { display: none; }
-    }
+    .text-entry-row .input { flex: 1; border: none; text-transform: uppercase; font-weight: 700; }
+    .text-entry-row .btn { border: none; border-left: 1px solid var(--line); }
+    @media (max-width: 768px) { .text-entry-row { display: none; } }
 
     /* Feedback plat */
     .feedback-bar {
       display: none;
-      padding: 14px 16px;
+      padding: 13px 16px;
       border-bottom: 1px solid var(--line);
       border-left: 4px solid var(--line-strong);
     }
     .feedback-bar.show { display: block; }
     .feedback-bar.success { background: var(--green-bg); border-left-color: var(--green); }
+    .feedback-bar.subopt  { background: var(--bg-3); border-left-color: var(--text); }
     .feedback-bar.error   { background: var(--red-bg); border-left-color: var(--red); }
-    .feedback-bar.info    { background: var(--bg-subtle); border-left-color: var(--text); }
 
     .feedback-title {
       font-weight: 800;
-      font-size: 13px;
+      font-size: 12px;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.05em;
       display: flex;
       align-items: center;
       gap: 6px;
@@ -617,13 +485,13 @@
     }
     .dartboard-svg {
       width: 100%;
-      max-width: 360px;
+      max-width: 370px;
       height: auto;
       display: block;
       user-select: none;
     }
     .board-segment { cursor: pointer; transition: filter 0.1s; }
-    .board-segment:hover { filter: brightness(1.22); }
+    .board-segment:hover { filter: brightness(1.25); }
     .board-segment.highlighted {
       stroke: #FFFFFF !important;
       stroke-width: 2.6px !important;
@@ -631,7 +499,7 @@
     }
     .board-marker-text {
       pointer-events: none;
-      font-family: var(--font-sans);
+      font-family: var(--font);
       font-weight: 800;
       font-size: 11px;
       fill: #FFFFFF;
@@ -641,43 +509,43 @@
 
     .mobile-hidden { display: none !important; }
 
+    /* Barre de progression Pression 6s */
+    .pressure-bar-track {
+      height: 5px;
+      background: var(--bg-3);
+      width: 100%;
+      display: none;
+    }
+    .pressure-bar-fill {
+      height: 100%;
+      background: var(--red);
+      width: 100%;
+      transition: width 0.08s linear;
+    }
+
     /* ==========================================================================
-       5. PAVÉ NUMÉRIQUE TACTILE PLAT (SEGMENTS & CALCUL)
+       5. KPI, CALCUL MENTAL (POP-UP CONFINÉE), ROUTINES & TABLEAUX
        ========================================================================== */
     .kpi-row {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       border-bottom: 1px solid var(--line);
     }
-    @media (max-width: 600px) {
-      .kpi-row { grid-template-columns: repeat(2, 1fr); }
-    }
+    @media (max-width: 600px) { .kpi-row { grid-template-columns: repeat(2, 1fr); } }
     .kpi-cell {
       padding: 10px 14px;
       border-right: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
     }
-    .kpi-label {
-      font-size: 10px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--muted);
-    }
-    .kpi-val {
-      font-size: 22px;
-      font-weight: 800;
-      margin-top: 2px;
-    }
+    .kpi-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .kpi-val { font-size: 22px; font-weight: 800; margin-top: 2px; }
 
     .exercise-grid {
       display: grid;
       grid-template-columns: minmax(0, 1fr) 260px;
       border-bottom: 1px solid var(--line);
     }
-    @media (max-width: 700px) {
-      .exercise-grid { grid-template-columns: 1fr; }
-    }
+    @media (max-width: 700px) { .exercise-grid { grid-template-columns: 1fr; } }
 
     .exercise-left {
       padding: 20px 16px;
@@ -687,82 +555,40 @@
       justify-content: center;
       gap: 14px;
     }
-    @media (max-width: 700px) {
-      .exercise-left { border-right: none; border-bottom: 1px solid var(--line); }
-    }
+    @media (max-width: 700px) { .exercise-left { border-right: none; border-bottom: 1px solid var(--line); } }
 
-    .numpad-flat {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-    }
+    .numpad-flat { display: grid; grid-template-columns: repeat(3, 1fr); }
     .numpad-flat button {
       background: transparent;
       border: none;
       border-right: 1px solid var(--line);
       border-bottom: 1px solid var(--line);
       color: var(--text);
-      font-family: var(--font-sans);
+      font-family: var(--font);
       font-size: 20px;
       font-weight: 700;
       min-height: 54px;
       cursor: pointer;
     }
     .numpad-flat button:hover { background: var(--bg-hover); }
-    .numpad-flat button:active { background: var(--bg-active); }
     .numpad-flat button:nth-child(3n) { border-right: none; }
 
     .answer-bar {
       display: flex;
-      align-items: stretch;
       border: 1px solid var(--line-strong);
     }
-    .answer-bar .input {
-      flex: 1;
-      border: none;
-      font-size: 26px;
-      font-weight: 800;
-      text-align: center;
-      min-height: 52px;
-    }
-    .answer-bar .btn {
-      border: none;
-      border-left: 1px solid var(--line-strong);
-      min-height: 52px;
-      padding: 0 18px;
-    }
+    .answer-bar .input { flex: 1; border: none; font-size: 26px; font-weight: 800; text-align: center; min-height: 52px; }
+    .answer-bar .btn { border: none; border-left: 1px solid var(--line-strong); min-height: 52px; padding: 0 18px; }
 
-    /* Segments */
-    .segment-prompt {
-      font-size: 46px;
-      font-weight: 800;
-      line-height: 1;
-      letter-spacing: -0.02em;
-    }
-    @media (max-width: 480px) {
-      .segment-prompt { font-size: 36px; }
-    }
-    .segment-code-tag {
-      display: inline-block;
-      padding: 3px 8px;
-      border: 1px solid var(--line-strong);
-      font-size: 13px;
-      font-weight: 800;
-      margin-top: 6px;
-    }
-
-    /* ==========================================================================
-       6. CALCUL MENTAL & POP-UP CONFINÉE À LA ZONE D'EXERCICE
-       ========================================================================== */
-    .chalker-stage {
+    .stage-confined {
       position: relative;
-      min-height: 330px;
+      min-height: 320px;
     }
-
-    .chalker-overlay {
+    .stage-overlay {
       position: absolute;
       inset: 0;
       z-index: 20;
-      background: var(--surface-glass);
+      background: var(--glass);
       backdrop-filter: blur(8px);
       -webkit-backdrop-filter: blur(8px);
       display: none;
@@ -770,9 +596,8 @@
       justify-content: center;
       padding: 20px;
     }
-    .chalker-overlay.show { display: flex; }
-
-    .chalker-popup {
+    .stage-overlay.show { display: flex; }
+    .stage-popup {
       width: 100%;
       max-width: 380px;
       background: var(--bg);
@@ -781,25 +606,19 @@
       text-align: center;
     }
 
-    .dart-chips {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
+    .dart-chips { display: flex; gap: 8px; flex-wrap: wrap; }
     .dart-chip {
-      font-size: 24px;
+      font-size: 22px;
       font-weight: 800;
-      padding: 8px 16px;
+      padding: 8px 14px;
       border: 1px solid var(--line-strong);
-      min-width: 72px;
+      min-width: 68px;
       text-align: center;
     }
     .dart-chip.triple { border-color: var(--red); color: var(--red); background: var(--red-bg); }
     .dart-chip.double { border-color: var(--green); color: var(--green); background: var(--green-bg); }
 
-    /* ==========================================================================
-       7. TABLEAUX (TABLE DES CHECKOUTS & STATS)
-       ========================================================================== */
+    /* Tableaux */
     .table-wrap {
       width: 100%;
       overflow-x: auto;
@@ -807,12 +626,7 @@
       overflow-y: auto;
       border-bottom: 1px solid var(--line);
     }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 13px;
-    }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
     th {
       position: sticky;
       top: 0;
@@ -820,7 +634,7 @@
       background: var(--bg-2);
       border-bottom: 1px solid var(--line-strong);
       text-align: left;
-      padding: 10px 12px;
+      padding: 9px 12px;
       font-size: 11px;
       font-weight: 700;
       text-transform: uppercase;
@@ -828,47 +642,22 @@
       color: var(--muted);
       white-space: nowrap;
     }
-    th.sortable { cursor: pointer; }
-    th.sortable:hover { color: var(--text); }
-    td {
-      padding: 9px 12px;
-      border-bottom: 1px solid var(--line);
-      vertical-align: middle;
-    }
+    td { padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: middle; }
     tbody tr:hover { background: var(--bg-hover); }
 
-    .status-tag {
+    .tag {
       display: inline-block;
       font-size: 10px;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
       padding: 2px 6px;
       border: 1px solid var(--line-strong);
       white-space: nowrap;
     }
-    .status-mastered { border-color: var(--green); color: var(--green); background: var(--green-bg); }
-    .status-work { border-color: var(--red); color: var(--red); background: var(--red-bg); }
-    .status-none { color: var(--muted); }
+    .tag-green { border-color: var(--green); color: var(--green); background: var(--green-bg); }
+    .tag-red { border-color: var(--red); color: var(--red); background: var(--red-bg); }
 
-    .star-btn {
-      background: none;
-      border: none;
-      color: var(--muted);
-      cursor: pointer;
-      min-width: 34px;
-      min-height: 34px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .star-btn.starred { color: var(--red); }
-
-    .inline-confirm {
-      display: none;
-      align-items: center;
-      gap: 6px;
-    }
+    .inline-confirm { display: none; align-items: center; gap: 6px; }
     .inline-confirm.show { display: inline-flex; }
 
     .footer {
@@ -886,85 +675,94 @@
 </head>
 <body>
 
-  <!-- BANDEAU SUPÉRIEUR (TOUJOURS NET ET ACCESSIBLE) -->
+  <!-- BANDEAU SUPÉRIEUR -->
   <header class="topbar">
     <div class="brand">
       <span class="brand-mark"></span>
       <span class="brand-title">DartCoach</span>
     </div>
-
-    <nav class="slide-tabs desktop-nav" id="desktopNav" aria-label="Navigation principale">
-      <button class="slide-tab active" data-tab="checkout">Checkout</button>
-      <button class="slide-tab" data-tab="segments">Segments</button>
-      <button class="slide-tab" data-tab="calcul">Calcul</button>
-      <button class="slide-tab" data-tab="table">Table</button>
-      <button class="slide-tab" data-tab="stats">Stats</button>
-      <span class="slide-indicator"></span>
-    </nav>
-
     <div class="topbar-right">
+      <div class="elo-pill tabular">
+        <span>ELO</span>
+        <strong id="headerElo">500</strong>
+      </div>
       <button class="theme-btn" id="themeToggleBtn" aria-label="Changer de thème"></button>
     </div>
   </header>
+
+  <!-- NAVIGATION PRINCIPALE COULISSANTE (8 MODULES) -->
+  <nav class="main-nav-bar" aria-label="Modules DartCoach">
+    <div class="slide-tabs" id="mainNavTabs">
+      <button class="slide-tab active" data-tab="trainer">1. Checkout</button>
+      <button class="slide-tab" data-tab="table">2. Tableau</button>
+      <button class="slide-tab" data-tab="miss">3. Miss Recovery</button>
+      <button class="slide-tab" data-tab="leave">4. Leave Trainer</button>
+      <button class="slide-tab" data-tab="pressure">5. Pression &amp; Bogey</button>
+      <button class="slide-tab" data-tab="math">6. Calcul Mental</button>
+      <button class="slide-tab" data-tab="routines">7. Routines</button>
+      <button class="slide-tab" data-tab="stats">8. Weak Spot &amp; Stats</button>
+      <span class="slide-indicator"></span>
+    </div>
+  </nav>
 
   <!-- CONTENU PRINCIPAL -->
   <main class="main-shell">
 
     <!-- ======================================================================
-         ONGLET 1 : CHECKOUT COACH (2–170)
+         MODULE 1 : CHECKOUT TRAINER (ET MODE WEAK SPOT / MISS / LEAVE / PRESSION)
          ====================================================================== -->
-    <section id="tab-checkout" class="tab-view active">
-      <!-- Plages coulissantes -->
-      <div class="strip">
-        <div class="slide-tabs" id="coRangeTabs" style="flex:1;">
-          <button class="slide-tab active" data-range="all">Tous</button>
-          <button class="slide-tab" data-range="2-40">2–40</button>
-          <button class="slide-tab" data-range="41-60">41–60</button>
-          <button class="slide-tab" data-range="61-100">61–100</button>
-          <button class="slide-tab" data-range="101-130">101–130</button>
-          <button class="slide-tab" data-range="131-170">131–170</button>
-          <button class="slide-tab" data-range="review">À réviser</button>
+    <section id="tab-trainer" class="tab-view active">
+      <!-- Barre de niveaux Checkout -->
+      <div class="strip" id="trainerLevelBar">
+        <div class="slide-tabs" id="trLevelTabs" style="flex:1;">
+          <button class="slide-tab active" data-lvl="all">Tous (2–170)</button>
+          <button class="slide-tab" data-lvl="beg">Débutant (2–60)</button>
+          <button class="slide-tab" data-lvl="club">Club (61–100)</button>
+          <button class="slide-tab" data-lvl="pro">Pro (101–170)</button>
+          <button class="slide-tab" data-lvl="weak">Weak Spot</button>
           <span class="slide-indicator"></span>
         </div>
       </div>
 
-      <!-- Options Checkout -->
-      <div class="strip" style="padding:0;">
-        <button class="btn btn-ghost" id="coMissToggleBtn" style="border-right:1px solid var(--line);">Mode Raté : Off</button>
-        <button class="btn btn-ghost" id="coHideRemBtn" style="border-right:1px solid var(--line);" title="Raccourci : H"></button>
-        <span class="tabular" id="coSessionStats" style="padding:0 14px; font-size:12px; font-weight:700; color:var(--muted); margin-left:auto;">Série 0 · 0/0</span>
-        <button class="btn btn-red" id="coNewTargetBtn" style="border:none;">Nouveau</button>
+      <!-- Barre d'options -->
+      <div class="strip">
+        <button class="btn btn-ghost" id="trHideRemBtn" style="border-right:1px solid var(--line);" title="Raccourci : H"></button>
+        <span class="tabular" id="trSessionInfo" style="padding:0 14px; font-size:12px; font-weight:700; color:var(--muted); margin-left:auto;">Série 0 · 0/0</span>
+        <button class="btn btn-red" id="trNewBtn" style="border:none;">Nouveau</button>
       </div>
 
-      <div class="split-layout">
-        <div class="split-left">
-          <!-- Bannière Mode Raté -->
-          <div id="coMissBanner" class="co-miss-banner"></div>
+      <!-- Barre de chrono Pression (visible uniquement en Mode Pression) -->
+      <div class="pressure-bar-track" id="pressureBarTrack">
+        <div class="pressure-bar-fill" id="pressureBarFill"></div>
+      </div>
 
-          <!-- Score cible + Restant -->
-          <div class="co-hero">
-            <div class="co-score-cell">
-              <span style="font-size:10px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; opacity:0.85;">CIBLE</span>
-              <span class="co-score-num cond" id="coTargetScore">170</span>
+      <!-- Contexte spécifique (Miss Recovery / Leave / Weak Spot / Pression) -->
+      <div id="trContextBanner" class="strip-pad" style="display:none; background:var(--red-bg); border-left:3px solid var(--red); font-size:12px; font-weight:600;"></div>
+
+      <!-- Conteneur de l'interface de tir (cible + pavé) -->
+      <div class="split-layout" id="shootingLayout">
+        <div class="split-left">
+          <!-- Hero Score -->
+          <div class="hero-bar">
+            <div class="hero-score-cell">
+              <span style="font-size:10px; font-weight:700; letter-spacing:0.08em; opacity:0.85;" id="trHeroLabel">SCORE</span>
+              <span class="hero-score-num tabular" id="trTargetScore">170</span>
             </div>
-            <div class="co-meta-cell">
-              <span class="section-kicker" id="coDartsAllowedLabel">MAX 3 FLÉCHETTES</span>
-              <div class="co-rem-line">
-                <span style="font-size:12px; color:var(--muted); text-transform:uppercase; font-weight:700;">Restant</span>
-                <span class="co-rem-val tabular" id="coRemainingPreview">170</span>
-                <button class="btn btn-sm" id="coPeekBtn" style="display:none;">
-                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
-                  <span>Révéler</span>
-                </button>
+            <div class="hero-meta-cell">
+              <span class="kicker" id="trDartsAllowed">MAX 3 FLÉCHETTES</span>
+              <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                <span style="font-size:11px; color:var(--muted); font-weight:700; text-transform:uppercase;">Restant</span>
+                <span class="tabular" id="trRemainingVal" style="font-size:22px; font-weight:800;">170</span>
+                <button class="btn btn-sm" id="trPeekBtn" style="display:none;">Révéler</button>
               </div>
             </div>
-            <div class="co-actions-cell">
-              <button class="btn" id="coStarBtn"></button>
-              <button class="btn" id="coHintBtn">Indice</button>
+            <div class="hero-actions-cell">
+              <button class="btn" id="trHintBtn">Indice</button>
+              <button class="btn" id="trNextBtn">Suivant</button>
             </div>
           </div>
 
-          <!-- 3 CASES DES TIRS OPTIMISÉES SMARTPHONE (1, 2, 3) -->
+          <!-- 3 CASES ULTRA-COMPACTES (1, 2, 3) -->
           <div class="dart-slots-grid">
             <div class="dart-slot" id="slot-0">
               <div class="slot-head"><span class="slot-idx tabular">1</span><span class="slot-pts tabular">—</span></div>
@@ -980,59 +778,58 @@
             </div>
           </div>
 
-          <!-- Bascule coulissante Pavé rapide / Cible -->
+          <!-- Bascule coulissante Pavé / Cible -->
           <div class="strip">
-            <div class="slide-tabs equal" id="coInputModeTabs" style="width:100%;">
+            <div class="slide-tabs equal" id="inputModeTabs" style="width:100%;">
               <button class="slide-tab active" data-mode="keypad">Pavé rapide</button>
-              <button class="slide-tab" data-mode="board">Cible</button>
+              <button class="slide-tab" data-mode="board">Cible SVG</button>
               <span class="slide-indicator"></span>
             </div>
           </div>
 
           <!-- Saisie clavier directe (Desktop) -->
-          <div class="co-text-row">
-            <input type="text" id="coTextInput" class="input tabular" placeholder="Clavier : T20 T20 DB (+ Entrée)" autocomplete="off" />
-            <button class="btn btn-green" id="coSubmitBtn">Valider</button>
+          <div class="text-entry-row">
+            <input type="text" id="trTextInput" class="input tabular" placeholder="Clavier : T20 T20 DB (+ Entrée)" autocomplete="off" />
+            <button class="btn btn-green" id="trSubmitTextBtn">Valider</button>
           </div>
 
           <!-- Pavé rapide -->
-          <div id="coKeypadWrap">
+          <div id="trKeypadWrap">
             <div class="strip">
-              <div class="slide-tabs equal" id="coMultTabs" style="width:100%;">
+              <div class="slide-tabs equal" id="multTabs" style="width:100%;">
                 <button class="slide-tab active" data-mult="S">Simple</button>
                 <button class="slide-tab" data-mult="D">Double</button>
                 <button class="slide-tab" data-mult="T">Triple</button>
                 <span class="slide-indicator"></span>
               </div>
             </div>
-            <div class="num-grid-20" id="coNumGrid"></div>
-            <div class="co-bottom-actions">
+            <div class="num-grid-20" id="trNumGrid"></div>
+            <div class="action-grid-6">
               <button class="btn tabular" id="key25" style="color:var(--green);">25</button>
-              <button class="btn tabular" id="key50" style="color:var(--red);">DB</button>
+              <button class="btn tabular" id="key50" style="color:var(--red);">Bull</button>
               <button class="btn tabular" id="keyMiss">0</button>
-              <button class="btn" id="keyBackspace">Retirer</button>
+              <button class="btn" id="keyBack">Retirer</button>
               <button class="btn" id="keyClear">Vider</button>
-              <button class="btn btn-green" id="keyValidate">Valider</button>
+              <button class="btn btn-green" id="keyOk">Valider</button>
             </div>
           </div>
 
-          <!-- Zone de feedback Checkout -->
-          <div id="coFeedback" class="feedback-bar">
-            <div class="feedback-title" id="coFeedbackTitle"></div>
-            <div id="coFeedbackDetail" style="font-size:13px;"></div>
-            <div id="coTacticalNote" style="font-size:12px; color:var(--muted); margin-top:6px; display:none;"></div>
-            <div style="margin-top:10px; display:flex; gap:8px; flex-wrap:wrap;">
-              <button class="btn btn-red btn-sm" id="coNextAfterFeedback">Score suivant</button>
-              <button class="btn btn-sm" id="coFavFromFeedback"></button>
+          <!-- Zone de feedback -->
+          <div id="trFeedback" class="feedback-bar">
+            <div class="feedback-title" id="trFeedbackTitle"></div>
+            <div id="trFeedbackDetail" style="font-size:13px;"></div>
+            <div id="trFeedbackNote" style="font-size:12px; color:var(--muted); margin-top:5px;"></div>
+            <div style="margin-top:10px;">
+              <button class="btn btn-red btn-sm" id="trNextAfterFb">Question suivante</button>
             </div>
           </div>
         </div>
 
-        <!-- Colonne droite : Cible SVG -->
-        <aside id="coBoardColumn">
+        <!-- Colonne droite : Cible SVG interactive -->
+        <aside id="trBoardColumn">
           <div class="strip-pad" style="display:flex; justify-content:space-between; align-items:center;">
-            <span class="section-kicker">Cible interactive</span>
-            <span class="tabular" id="boardHoverInfo" style="font-size:12px; font-weight:700;">—</span>
+            <span class="kicker">Cible interactive</span>
+            <span class="tabular" id="boardHoverBadge" style="font-size:12px; font-weight:800;">Survol : —</span>
           </div>
           <div class="board-wrap">
             <svg id="dartboardSvg" class="dartboard-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-label="Cible de fléchettes"></svg>
@@ -1042,377 +839,333 @@
     </section>
 
     <!-- ======================================================================
-         ONGLET 2 : SEGMENTS (ENTRAÎNEMENT AUX VALEURS DES CELLULES)
+         MODULE 2 : TABLEAU DE SORTIE (2–170 + 7 BOGEYS)
          ====================================================================== -->
-    <section id="tab-segments" class="tab-view">
+    <section id="tab-table" class="tab-view">
       <div class="strip">
-        <div class="slide-tabs equal" id="segModeTabs" style="width:100%;">
-          <button class="slide-tab active" data-segmode="all">Tous</button>
-          <button class="slide-tab" data-segmode="triples">Triples</button>
-          <button class="slide-tab" data-segmode="doubles">Doubles</button>
-          <button class="slide-tab" data-segmode="hard">Difficiles</button>
+        <div class="slide-tabs" id="tblFilterTabs" style="flex:1;">
+          <button class="slide-tab active" data-f="all">Tous (169)</button>
+          <button class="slide-tab" data-f="2-60">2–60</button>
+          <button class="slide-tab" data-f="61-100">61–100</button>
+          <button class="slide-tab" data-f="101-170">101–170</button>
+          <button class="slide-tab" data-f="bogey">7 Bogeys</button>
+          <span class="slide-indicator"></span>
+        </div>
+      </div>
+      <div class="strip">
+        <input type="text" id="tblSearch" class="input" placeholder="Rechercher un score (ex: 132) ou segment (ex: T19, Bull)..." style="flex:1; border:none;" />
+        <span class="tabular" id="tblCount" style="padding:0 14px; font-size:12px; font-weight:700; color:var(--muted);">169 scores</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:60px;">Score</th>
+              <th>Route optimale</th>
+              <th>Alternative</th>
+              <th>Explication tactique</th>
+              <th style="width:85px;">Stats</th>
+              <th style="width:90px;">Action</th>
+            </tr>
+          </thead>
+          <tbody id="tblBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         MODULE 3 & 4 : MISS RECOVERY & LEAVE TRAINER (ANCRES DE NAVIGATION)
+         (Utilisent le moteur de tir unifié avec leur propre bandeau de contrôle)
+         ====================================================================== -->
+    <section id="tab-miss" class="tab-view"></section>
+    <section id="tab-leave" class="tab-view"></section>
+
+    <!-- ======================================================================
+         MODULE 5 : PRESSION (6s) & BOGEY QUIZ
+         ====================================================================== -->
+    <section id="tab-pressure" class="tab-view">
+      <div class="strip">
+        <div class="slide-tabs equal" id="prSubTabs" style="width:100%;">
+          <button class="slide-tab active" data-sub="clock">Mode Pression (6 sec)</button>
+          <button class="slide-tab" data-sub="bogey">Bogey Quiz (150–170)</button>
           <span class="slide-indicator"></span>
         </div>
       </div>
 
-      <div class="kpi-row">
-        <div class="kpi-cell">
-          <div class="kpi-label">Série</div>
-          <div class="kpi-val tabular" id="segStreak">0</div>
+      <!-- Sous-module 5A : Pression (utilise le moteur de tir unifié) -->
+      <div id="prClockHost" class="strip-pad" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+        <div>
+          <div class="kicker">Mode Pression — 6.0 secondes par volée</div>
+          <div style="font-size:12px; color:var(--muted);">Entrez un checkout valide avant la fin du chronomètre.</div>
         </div>
-        <div class="kpi-cell">
-          <div class="kpi-label">Précision</div>
-          <div class="kpi-val tabular" id="segAccuracy">0%</div>
-        </div>
-        <div class="kpi-cell">
-          <div class="kpi-label">Temps moy.</div>
-          <div class="kpi-val tabular" id="segAvgTime">—</div>
-        </div>
-        <div class="kpi-cell" style="border-right:none;">
-          <div class="kpi-label">Questions</div>
-          <div class="kpi-val tabular" id="segCount">0</div>
-        </div>
+        <button class="btn btn-red" id="prStartClockBtn">Lancer une session Pression</button>
       </div>
 
-      <div class="exercise-grid">
-        <div class="exercise-left">
-          <div>
-            <div class="section-kicker" style="margin-bottom:6px;">Combien vaut cette cellule ?</div>
-            <div class="segment-prompt cond" id="segPromptName">TRIPLE 14</div>
-            <span class="segment-code-tag tabular" id="segPromptCode">T14</span>
-          </div>
-
-          <div class="answer-bar">
-            <input type="text" inputmode="none" id="segAnswerInput" class="input tabular" placeholder="0" autocomplete="off" />
-            <button class="btn btn-green" id="segSubmitBtn">Valider</button>
-          </div>
-
-          <div id="segFeedback" class="feedback-bar" style="border:1px solid var(--line); border-left-width:4px;">
-            <div class="feedback-title" id="segFeedbackTitle"></div>
-            <div id="segFeedbackDetail" class="tabular" style="font-size:13px;"></div>
-          </div>
+      <!-- Sous-module 5B : Bogey Quiz -->
+      <div id="prBogeyView" style="display:none;">
+        <div class="kpi-row">
+          <div class="kpi-cell"><div class="kpi-label">Série</div><div class="kpi-val tabular" id="bqStreak">0</div></div>
+          <div class="kpi-cell"><div class="kpi-label">Record</div><div class="kpi-val tabular" id="bqBest">0</div></div>
+          <div class="kpi-cell"><div class="kpi-label">Précision</div><div class="kpi-val tabular" id="bqAcc">0%</div></div>
+          <div class="kpi-cell" style="border-right:none;"><div class="kpi-label">Temps moy.</div><div class="kpi-val tabular" id="bqTime">—</div></div>
         </div>
-
-        <div class="numpad-flat" id="segNumpad">
-          <button data-num="7">7</button>
-          <button data-num="8">8</button>
-          <button data-num="9">9</button>
-          <button data-num="4">4</button>
-          <button data-num="5">5</button>
-          <button data-num="6">6</button>
-          <button data-num="1">1</button>
-          <button data-num="2">2</button>
-          <button data-num="3">3</button>
-          <button data-num="C">C</button>
-          <button data-num="0">0</button>
-          <button data-num="BS" aria-label="Effacer">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 4H8l-7 8 7 8h13a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"/><line x1="18" y1="9" x2="12" y2="15"/><line x1="12" y1="9" x2="18" y2="15"/></svg>
-          </button>
+        <div class="strip-pad" style="text-align:center; padding:32px 16px;">
+          <div class="kicker" style="margin-bottom:8px;">Ce score est-il finissable en 3 fléchettes ?</div>
+          <div class="tabular" id="bqScore" style="font-size:72px; font-weight:800; line-height:1; margin-bottom:24px;">169</div>
+          <div style="display:flex; justify-content:center; gap:12px; max-width:420px; margin:0 auto;">
+            <button class="btn btn-green" id="bqBtnYes" style="flex:1; min-height:54px; font-size:13px;">Finissable</button>
+            <button class="btn btn-red" id="bqBtnNo" style="flex:1; min-height:54px; font-size:13px;">Bogey (Impossible)</button>
+          </div>
+          <div id="bqFeedback" class="feedback-bar" style="max-width:420px; margin:16px auto 0; text-align:left; border:1px solid var(--line); border-left-width:4px;">
+            <div class="feedback-title" id="bqFbTitle"></div>
+            <div id="bqFbDetail" style="font-size:13px;"></div>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ======================================================================
-         ONGLET 3 : CALCUL MENTAL (POP-UP CONFINÉE À LA ZONE D'EXERCICE)
+         MODULE 6 : CALCUL MENTAL (BOARD MATHS + SPEED COUNTDOWN, POP-UP CONFINÉE)
          ====================================================================== -->
-    <section id="tab-calcul" class="tab-view">
-      <!-- Modes coulissants (HORS POP-UP : toujours nets et cliquables) -->
+    <section id="tab-math" class="tab-view">
       <div class="strip">
-        <div class="slide-tabs equal" id="chModeTabs" style="width:100%;">
-          <button class="slide-tab active" data-sub="add">Addition</button>
-          <button class="slide-tab" data-sub="sub">Soustraction</button>
-          <button class="slide-tab" data-sub="501">501 Continu</button>
+        <div class="slide-tabs equal" id="mathSubTabs" style="width:100%;">
+          <button class="slide-tab active" data-sub="board">Board Maths (Segments)</button>
+          <button class="slide-tab" data-sub="countdown">Speed Countdown (501)</button>
           <span class="slide-indicator"></span>
         </div>
       </div>
 
-      <!-- Difficultés coulissantes + options (HORS POP-UP : toujours nets et cliquables) -->
-      <div class="strip">
-        <div class="slide-tabs" id="chDiffTabs" style="flex:1;">
-          <button class="slide-tab" data-diff="easy">Facile</button>
-          <button class="slide-tab active" data-diff="medium">Moyen</button>
-          <button class="slide-tab" data-diff="hard">Difficile</button>
-          <span class="slide-indicator"></span>
-        </div>
-        <div style="display:flex; align-items:center; border-left:1px solid var(--line);">
-          <button class="btn btn-ghost btn-sm" id="chHide501Btn" style="display:none; border-right:1px solid var(--line);"></button>
-          <span class="tabular" id="chTimerDisplay" style="padding:0 14px; font-weight:800; font-size:13px;">0.0 s</span>
-          <button class="btn btn-ghost btn-sm" id="chReset501Btn" style="border-left:1px solid var(--line);">Reset</button>
+      <div class="strip" style="padding:0 12px; min-height:44px;">
+        <span class="kicker" id="mathModeLabel">BOARD MATHS</span>
+        <div style="display:flex; align-items:center; gap:10px;">
+          <span class="tabular" id="mathTimer" style="font-weight:800; font-size:13px;">0.0 s</span>
+          <button class="btn btn-ghost btn-sm" id="mathResetBtn">Reset</button>
         </div>
       </div>
 
-      <!-- KPIs Calcul -->
       <div class="kpi-row">
-        <div class="kpi-cell">
-          <div class="kpi-label">Série</div>
-          <div class="kpi-val tabular" id="chStreak">0</div>
-        </div>
-        <div class="kpi-cell">
-          <div class="kpi-label">Précision</div>
-          <div class="kpi-val tabular" id="chAccuracy">0%</div>
-        </div>
-        <div class="kpi-cell">
-          <div class="kpi-label">Temps moy.</div>
-          <div class="kpi-val tabular" id="chAvgTime">—</div>
-        </div>
-        <div class="kpi-cell" style="border-right:none;">
-          <div class="kpi-label">Questions</div>
-          <div class="kpi-val tabular" id="chCount">0</div>
-        </div>
+        <div class="kpi-cell"><div class="kpi-label">Série</div><div class="kpi-val tabular" id="mStreak">0</div></div>
+        <div class="kpi-cell"><div class="kpi-label">Précision</div><div class="kpi-val tabular" id="mAcc">0%</div></div>
+        <div class="kpi-cell"><div class="kpi-label">Temps moy.</div><div class="kpi-val tabular" id="mAvg">—</div></div>
+        <div class="kpi-cell" style="border-right:none;"><div class="kpi-label">Questions</div><div class="kpi-val tabular" id="mCount">0</div></div>
       </div>
 
-      <!-- ZONE D'EXERCICE (CONFINEMENT STRICT DE LA POP-UP) -->
-      <div class="chalker-stage">
-        <!-- Pop-up locale (ne recouvre ni le header, ni les modes/difficultés, ni la barre mobile) -->
-        <div class="chalker-overlay show" id="chOverlay">
-          <div class="chalker-popup">
-            <div class="section-kicker" id="chPopupMeta" style="margin-bottom:8px;">ADDITION · MOYEN</div>
-            <h2 style="font-size:20px; font-weight:800; margin-bottom:8px;">Prêt pour le calcul ?</h2>
-            <p style="font-size:12px; color:var(--muted); margin-bottom:16px;" id="chPopupSub">
-              Le chronomètre démarre dès que vous lancez la question. (Entrée ou Espace)
-            </p>
-            <button class="btn btn-red" id="chStartBtn" style="width:100%;">Lancer le chrono</button>
+      <!-- Zone confinée pour la pop-up (bandeau navigation et onglets restent nets et accessibles) -->
+      <div class="stage-confined">
+        <div class="stage-overlay show" id="mathOverlay">
+          <div class="stage-popup">
+            <div class="kicker" id="mathPopKicker" style="margin-bottom:8px;">BOARD MATHS</div>
+            <h2 style="font-size:19px; font-weight:800; margin-bottom:8px;">Lancer le chronomètre ?</h2>
+            <p style="font-size:12px; color:var(--muted); margin-bottom:16px;">Le chrono démarre dès que vous cliquez (ou Entrée / Espace).</p>
+            <button class="btn btn-red" id="mathStartBtn" style="width:100%;">Démarrer</button>
           </div>
         </div>
 
         <div class="exercise-grid">
           <div class="exercise-left">
-            <div class="section-kicker" id="chQuestionLabel">Calculez le total de cette volée :</div>
-
-            <div id="chStartScoreBlock" style="display:none;">
-              <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
-                <span style="font-size:12px; color:var(--muted); text-transform:uppercase; font-weight:700;">Score</span>
-                <span class="cond" style="font-size:44px; font-weight:700; line-height:1;" id="chStartScore">501</span>
-                <span class="tabular" id="ch501DartsCounter" style="font-size:12px; color:var(--muted); display:none;">0 fléch.</span>
-                <button class="btn btn-sm" id="chPeek501Btn" style="display:none;">Révéler</button>
-              </div>
-            </div>
-
-            <div class="dart-chips" id="chDartBadges"></div>
+            <div class="kicker" id="mathPromptLabel">Combien vaut ce segment ?</div>
+            <div id="mathPromptArea" style="min-height:64px; display:flex; flex-direction:column; justify-content:center; gap:8px;"></div>
 
             <div class="answer-bar">
-              <input type="text" inputmode="none" id="chAnswerInput" class="input tabular" placeholder="0" autocomplete="off" />
-              <button class="btn btn-green" id="chSubmitBtn">Valider</button>
+              <input type="text" inputmode="none" id="mathInput" class="input tabular" placeholder="0" autocomplete="off" />
+              <button class="btn btn-green" id="mathSubmitBtn">Valider</button>
             </div>
 
-            <div id="chFeedback" class="feedback-bar" style="border:1px solid var(--line); border-left-width:4px;">
-              <div class="feedback-title" id="chFeedbackTitle"></div>
-              <div id="chFeedbackDetail" class="tabular" style="font-size:13px;"></div>
+            <div id="mathFeedback" class="feedback-bar" style="border:1px solid var(--line); border-left-width:4px;">
+              <div class="feedback-title" id="mathFbTitle"></div>
+              <div id="mathFbDetail" class="tabular" style="font-size:13px;"></div>
             </div>
           </div>
 
-          <div class="numpad-flat" id="chNumpad">
-            <button data-num="7">7</button>
-            <button data-num="8">8</button>
-            <button data-num="9">9</button>
-            <button data-num="4">4</button>
-            <button data-num="5">5</button>
-            <button data-num="6">6</button>
-            <button data-num="1">1</button>
-            <button data-num="2">2</button>
-            <button data-num="3">3</button>
-            <button data-num="C">C</button>
-            <button data-num="0">0</button>
-            <button data-num="BS" aria-label="Effacer">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 4H8l-7 8 7 8h13a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"/><line x1="18" y1="9" x2="12" y2="15"/><line x1="12" y1="9" x2="18" y2="15"/></svg>
-            </button>
+          <div class="numpad-flat" id="mathNumpad">
+            <button data-n="7">7</button><button data-n="8">8</button><button data-n="9">9</button>
+            <button data-n="4">4</button><button data-n="5">5</button><button data-n="6">6</button>
+            <button data-n="1">1</button><button data-n="2">2</button><button data-n="3">3</button>
+            <button data-n="C">C</button><button data-n="0">0</button><button data-n="BS">←</button>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ======================================================================
-         ONGLET 4 : TABLE DES CHECKOUTS (2–170)
+         MODULE 7 : ROUTINES SUR VRAIE CIBLE (BOB'S 27, AROUND THE CLOCK, DÉFI 121)
          ====================================================================== -->
-    <section id="tab-table" class="tab-view">
+    <section id="tab-routines" class="tab-view">
       <div class="strip">
-        <div class="slide-tabs" id="tblRangeTabs" style="flex:1;">
-          <button class="slide-tab active" data-range="all">Tous</button>
-          <button class="slide-tab" data-range="2-40">2–40</button>
-          <button class="slide-tab" data-range="41-60">41–60</button>
-          <button class="slide-tab" data-range="61-100">61–100</button>
-          <button class="slide-tab" data-range="101-130">101–130</button>
-          <button class="slide-tab" data-range="131-170">131–170</button>
-          <button class="slide-tab" data-range="fav">À réviser</button>
+        <div class="slide-tabs equal" id="rtSubTabs" style="width:100%;">
+          <button class="slide-tab active" data-rt="bobs27">Bob's 27</button>
+          <button class="slide-tab" data-rt="clock">Around the Clock</button>
+          <button class="slide-tab" data-rt="c121">Défi 121</button>
           <span class="slide-indicator"></span>
         </div>
       </div>
 
-      <div class="strip">
-        <input type="text" id="tblSearchInput" class="input" placeholder="Rechercher un score (ex: 132) ou segment (ex: T19, DB)..." style="flex:1; border:none;" />
-        <span class="tabular" id="tblCountLabel" style="padding:0 14px; font-size:12px; font-weight:700; color:var(--muted);">162 finishes</span>
+      <!-- 7A. Bob's 27 -->
+      <div id="rt-bobs27" class="rt-pane">
+        <div class="kpi-row">
+          <div class="kpi-cell"><div class="kpi-label">Score actuel</div><div class="kpi-val tabular" id="b27Score" style="color:var(--red);">27</div></div>
+          <div class="kpi-cell"><div class="kpi-label">Cible en cours</div><div class="kpi-val tabular" id="b27Target">D1</div></div>
+          <div class="kpi-cell"><div class="kpi-label">Touches totales</div><div class="kpi-val tabular" id="b27Hits">0</div></div>
+          <div class="kpi-cell" style="border-right:none;"><div class="kpi-label">Record</div><div class="kpi-val tabular" id="b27Best">—</div></div>
+        </div>
+        <div class="strip-pad" style="text-align:center; padding:24px 16px;">
+          <div class="kicker" style="margin-bottom:8px;">Nombre de fléchettes dans <span id="b27TargetLbl">D1</span> (valeur : <span id="b27ValLbl">2</span> pts)</div>
+          <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:8px; max-width:440px; margin:16px auto;">
+            <button class="btn btn-red" data-b27="0" style="min-height:54px; font-size:16px;">0 (-<span class="b27v">2</span>)</button>
+            <button class="btn btn-green" data-b27="1" style="min-height:54px; font-size:16px;">1</button>
+            <button class="btn btn-green" data-b27="2" style="min-height:54px; font-size:16px;">2</button>
+            <button class="btn btn-green" data-b27="3" style="min-height:54px; font-size:16px;">3</button>
+          </div>
+          <div id="b27Status" style="font-size:13px; font-weight:700; margin:10px 0;"></div>
+          <button class="btn btn-sm" id="b27ResetBtn">Nouvelle partie</button>
+        </div>
       </div>
 
-      <div class="table-wrap">
+      <!-- 7B. Around the Clock -->
+      <div id="rt-clock" class="rt-pane" style="display:none;">
+        <div class="strip">
+          <div class="slide-tabs equal" id="atcModeTabs" style="width:100%;">
+            <button class="slide-tab active" data-atc="S">Simples (1–20 + Bull)</button>
+            <button class="slide-tab" data-atc="D">Doubles (D1–D20 + Bull)</button>
+            <span class="slide-indicator"></span>
+          </div>
+        </div>
+        <div class="kpi-row">
+          <div class="kpi-cell"><div class="kpi-label">Cible</div><div class="kpi-val tabular" id="atcTarget" style="color:var(--red);">S1</div></div>
+          <div class="kpi-cell"><div class="kpi-label">Progression</div><div class="kpi-val tabular" id="atcProg">0 / 21</div></div>
+          <div class="kpi-cell"><div class="kpi-label">Fléchettes</div><div class="kpi-val tabular" id="atcDarts">0</div></div>
+          <div class="kpi-cell" style="border-right:none;"><div class="kpi-label">Taux réussite</div><div class="kpi-val tabular" id="atcRate">0%</div></div>
+        </div>
+        <div class="strip-pad" style="text-align:center; padding:24px 16px;">
+          <div style="display:flex; justify-content:center; gap:12px; max-width:400px; margin:0 auto 14px;">
+            <button class="btn btn-green" id="atcHitBtn" style="flex:1; min-height:56px; font-size:14px;">Touché (+1)</button>
+            <button class="btn btn-red" id="atcMissBtn" style="flex:1; min-height:56px; font-size:14px;">Raté</button>
+          </div>
+          <div id="atcStatus" style="font-size:13px; font-weight:700; margin-bottom:10px;"></div>
+          <button class="btn btn-sm" id="atcResetBtn">Recommencer</button>
+        </div>
+      </div>
+
+      <!-- 7C. Défi 121 -->
+      <div id="rt-c121" class="rt-pane" style="display:none;">
+        <div class="kpi-row">
+          <div class="kpi-cell"><div class="kpi-label">Cible actuelle</div><div class="kpi-val tabular" id="c121Target" style="color:var(--red);">121</div></div>
+          <div class="kpi-cell"><div class="kpi-label">Route conseillée</div><div class="kpi-val tabular" id="c121Route" style="font-size:15px;">T20 - T11 - D14</div></div>
+          <div class="kpi-cell"><div class="kpi-label">Essais</div><div class="kpi-val tabular" id="c121Tries">0</div></div>
+          <div class="kpi-cell" style="border-right:none;"><div class="kpi-label">Record</div><div class="kpi-val tabular" id="c121Best">121</div></div>
+        </div>
+        <div class="strip-pad" style="text-align:center; padding:24px 16px;">
+          <div class="kicker" style="margin-bottom:12px;">Finissez le score en 9 fléchettes maximum</div>
+          <div style="display:flex; justify-content:center; gap:12px; max-width:420px; margin:0 auto 14px;">
+            <button class="btn btn-green" id="c121WinBtn" style="flex:1; min-height:56px; font-size:13px;">Réussi (+1)</button>
+            <button class="btn btn-red" id="c121LoseBtn" style="flex:1; min-height:56px; font-size:13px;">Raté (-1)</button>
+          </div>
+          <button class="btn btn-sm" id="c121ResetBtn">Revenir à 121</button>
+        </div>
+      </div>
+
+      <!-- Historique des routines -->
+      <div class="strip-pad"><span class="kicker">Historique récent (Routines)</span></div>
+      <div class="table-wrap" style="max-height:220px;">
         <table>
-          <thead>
-            <tr>
-              <th style="width:42px;">Fav</th>
-              <th style="width:64px;">Score</th>
-              <th>Route optimale</th>
-              <th>Alternative</th>
-              <th style="width:105px;">Statut</th>
-              <th style="width:80px;">Action</th>
-            </tr>
-          </thead>
-          <tbody id="checkoutTableBody"></tbody>
+          <thead><tr><th>Date</th><th>Routine</th><th>Résultat</th></tr></thead>
+          <tbody id="rtHistoryBody"></tbody>
         </table>
       </div>
     </section>
 
     <!-- ======================================================================
-         ONGLET 5 : STATISTIQUES
+         MODULE 8 : WEAK SPOT DRILL & STATISTIQUES (ELO + HEATMAP SVG)
          ====================================================================== -->
     <section id="tab-stats" class="tab-view">
-      <div class="strip-pad" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
-        <span class="section-kicker">Statistiques &amp; Données locales</span>
-        <div style="display:flex; gap:6px; flex-wrap:wrap; align-items:center;">
+      <div class="strip-pad" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+        <div>
+          <div class="kicker">Weak Spot Drill (Répétition espacée)</div>
+          <div style="font-size:12px; color:var(--muted);">Lance une session ciblée sur vos scores les plus ratés ou les plus lents.</div>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+          <button class="btn btn-red" id="launchWeakSpotBtn">Lancer Weak Spot Drill</button>
           <button class="btn btn-sm" id="exportJsonBtn">Export JSON</button>
           <button class="btn btn-sm" id="importJsonBtn">Import JSON</button>
           <input type="file" id="importFileInput" accept="application/json" style="display:none;" />
-          <button class="btn btn-sm btn-red" id="statsResetInitBtn">Réinitialiser</button>
-          <div class="inline-confirm" id="statsResetConfirm">
+          <button class="btn btn-sm" id="resetInitBtn">Reset</button>
+          <div class="inline-confirm" id="resetConfirmBox">
             <span style="font-size:11px; font-weight:700;">Confirmer ?</span>
-            <button class="btn btn-sm btn-red" id="statsResetYesBtn">Oui</button>
-            <button class="btn btn-sm" id="statsResetNoBtn">Non</button>
+            <button class="btn btn-sm btn-red" id="resetYesBtn">Oui</button>
+            <button class="btn btn-sm" id="resetNoBtn">Non</button>
           </div>
         </div>
       </div>
 
       <div class="kpi-row">
-        <div class="kpi-cell">
-          <div class="kpi-label">Précision Checkout</div>
-          <div class="kpi-val tabular" id="stCoRate">0%</div>
-          <div class="tabular" style="font-size:11px; color:var(--muted);" id="stCoTotals">0 / 0</div>
-        </div>
-        <div class="kpi-cell">
-          <div class="kpi-label">Précision Segments</div>
-          <div class="kpi-val tabular" id="stSegRate">0%</div>
-          <div class="tabular" style="font-size:11px; color:var(--muted);" id="stSegTotals">0 / 0</div>
-        </div>
-        <div class="kpi-cell">
-          <div class="kpi-label">Précision Calcul</div>
-          <div class="kpi-val tabular" id="stChRate">0%</div>
-          <div class="tabular" style="font-size:11px; color:var(--muted);" id="stChTotals">0 / 0</div>
-        </div>
-        <div class="kpi-cell" style="border-right:none;">
-          <div class="kpi-label">Temps moy. Calcul</div>
-          <div class="kpi-val tabular" id="stAvgTime">—</div>
-          <div class="tabular" style="font-size:11px; color:var(--muted);" id="stBestStreak">Record : 0</div>
-        </div>
+        <div class="kpi-cell"><div class="kpi-label">Checkout Rating (Elo)</div><div class="kpi-val tabular" id="stElo" style="color:var(--red);">500</div></div>
+        <div class="kpi-cell"><div class="kpi-label">Tranche 2–60</div><div class="kpi-val tabular" id="stR1">0%</div></div>
+        <div class="kpi-cell"><div class="kpi-label">Tranche 61–100</div><div class="kpi-val tabular" id="stR2">0%</div></div>
+        <div class="kpi-cell" style="border-right:none;"><div class="kpi-label">Tranche 101–170</div><div class="kpi-val tabular" id="stR3">0%</div></div>
       </div>
 
-      <!-- Tableau par combinaison Checkout -->
-      <div class="strip-pad" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
-        <span class="section-kicker">Statistiques par combinaison (Checkout)</span>
-        <input type="text" id="stCoSearch" class="input" placeholder="Filtrer score..." style="min-height:36px; width:140px;" />
-      </div>
-      <div class="table-wrap" style="max-height:320px;">
-        <table>
-          <thead>
-            <tr>
-              <th class="sortable" data-sort="score">Score</th>
-              <th>Route</th>
-              <th class="sortable" data-sort="attempts">Essais</th>
-              <th class="sortable" data-sort="optimal">Opt.</th>
-              <th class="sortable" data-sort="valid">Val.</th>
-              <th class="sortable" data-sort="errors">Err.</th>
-              <th class="sortable" data-sort="avgTime">Temps</th>
-              <th>Action</th>
-            </tr>
-          </thead>
-          <tbody id="stCoTableBody"></tbody>
-        </table>
-      </div>
-
-      <!-- Cellules Segments à travailler -->
-      <div class="strip-pad">
-        <span class="section-kicker">Segments les plus ratés</span>
-      </div>
-      <div class="table-wrap" style="max-height:240px;">
-        <table>
-          <thead>
-            <tr>
-              <th>Cellule</th>
-              <th>Valeur</th>
-              <th>Essais</th>
-              <th>Erreurs</th>
-              <th>Temps moy.</th>
-            </tr>
-          </thead>
-          <tbody id="stSegTableBody"></tbody>
-        </table>
+      <div class="split-layout">
+        <div class="split-left">
+          <div class="strip-pad"><span class="kicker">Scores prioritaires (Weak Spots)</span></div>
+          <div class="table-wrap" style="max-height:380px;">
+            <table>
+              <thead>
+                <tr><th>Score</th><th>Route</th><th>Essais</th><th>Erreurs</th><th>Temps moy.</th><th>Action</th></tr>
+              </thead>
+              <tbody id="stWeakBody"></tbody>
+            </table>
+          </div>
+        </div>
+        <aside>
+          <div class="strip-pad" style="display:flex; justify-content:space-between; align-items:center;">
+            <span class="kicker">Heatmap des Doubles (D1–D20 &amp; Bull)</span>
+            <span style="font-size:11px; color:var(--muted);">Vert = fort · Rouge = faible</span>
+          </div>
+          <div class="board-wrap">
+            <svg id="heatmapSvg" class="dartboard-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-label="Heatmap des doubles"></svg>
+          </div>
+        </aside>
       </div>
     </section>
 
   </main>
 
-  <!-- PIED DE PAGE -->
   <footer class="footer">
-    <span>DartCoach — Entraînement Fléchettes &amp; Calcul Mental</span>
-    <span class="tabular" id="integrityStatus">Vérification...</span>
+    <span>DartCoach — 501 Double Out · 100 % Hors-ligne</span>
+    <span class="tabular" id="integrityBadge">Vérification table...</span>
   </footer>
-
-  <!-- BARRE DE NAVIGATION MOBILE FIXE (5 ONGLETS) -->
-  <nav class="slide-tabs top-indicator mobile-nav" id="mobileNav" aria-label="Navigation mobile">
-    <button class="slide-tab active" data-tab="checkout">
-      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
-      <span>Checkout</span>
-    </button>
-    <button class="slide-tab" data-tab="segments">
-      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/><line x1="12" y1="22" x2="12" y2="12"/><line x1="22" y1="8.5" x2="12" y2="12"/><line x1="2" y1="8.5" x2="12" y2="12"/></svg>
-      <span>Segments</span>
-    </button>
-    <button class="slide-tab" data-tab="calcul">
-      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="8.01" y2="11"/><line x1="12" y1="11" x2="12.01" y2="11"/><line x1="16" y1="11" x2="16.01" y2="11"/><line x1="8" y1="15" x2="8.01" y2="15"/><line x1="12" y1="15" x2="12.01" y2="15"/><line x1="16" y1="15" x2="16.01" y2="15"/></svg>
-      <span>Calcul</span>
-    </button>
-    <button class="slide-tab" data-tab="table">
-      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
-      <span>Table</span>
-    </button>
-    <button class="slide-tab" data-tab="stats">
-      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-      <span>Stats</span>
-    </button>
-    <span class="slide-indicator"></span>
-  </nav>
 
   <script>
     /* ==========================================================================
-       1. ICÔNES SVG INLINE (ZÉRO EMOJI)
+       1. ICÔNES SVG INLINE & CONSTANTES
        ========================================================================== */
     const ICONS = {
       sun: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>',
       moon: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>',
       eye: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>',
       eyeOff: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>',
-      star: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>',
-      starFill: '<svg class="icon" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>',
       check: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>',
       cross: '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>'
     };
 
-    /* ==========================================================================
-       2. CONSTANTES, PARSING & TABLE DES 162 CHECKOUTS (2–170)
-       ========================================================================== */
     const BOARD_ORDER = [20, 1, 18, 4, 13, 6, 10, 15, 2, 17, 3, 19, 7, 16, 8, 11, 14, 9, 12, 5];
-    const BOGEY = new Set([159, 162, 163, 165, 166, 168, 169]);
+    const BOGEYS = new Set([159, 162, 163, 165, 166, 168, 169]);
 
     function parseDart(raw) {
       if (!raw) return null;
       const s = String(raw).trim().toUpperCase();
       if (!s) return null;
       if (s === '0' || s === 'MISS' || s === 'M') return { code: '0', mult: 'M', num: 0, value: 0, isDouble: false };
-      if (s === 'DB' || s === 'BULL' || s === '50' || s === 'D25' || s === 'B') return { code: 'DB', mult: 'D', num: 25, value: 50, isDouble: true };
-      if (s === 'SB' || s === '25' || s === 'S25' || s === 'OB') return { code: '25', mult: 'S', num: 25, value: 25, isDouble: false };
+      if (s === 'BULL' || s === 'DB' || s === '50' || s === 'D25' || s === 'B') return { code: 'Bull', mult: 'D', num: 25, value: 50, isDouble: true };
+      if (s === '25' || s === 'SB' || s === 'S25' || s === 'OB') return { code: '25', mult: 'S', num: 25, value: 25, isDouble: false };
       const m = s.match(/^([SDT]?)(\d{1,2})$/);
       if (!m) return null;
       const mult = m[1] || 'S';
       const num = parseInt(m[2], 10);
       if (num < 1 || num > 20) return null;
-      const multVal = mult === 'T' ? 3 : mult === 'D' ? 2 : 1;
-      return { code: `${mult}${num}`, mult, num, value: num * multVal, isDouble: mult === 'D' };
+      const mv = mult === 'T' ? 3 : mult === 'D' ? 2 : 1;
+      return { code: `${mult}${num}`, mult, num, value: num * mv, isDouble: mult === 'D' };
     }
 
     function parseSequence(str) {
@@ -1427,295 +1180,284 @@
       return out;
     }
 
-    function getRangeKey(score) {
-      if (score <= 40) return '2-40';
-      if (score <= 60) return '41-60';
-      if (score <= 100) return '61-100';
-      if (score <= 130) return '101-130';
-      return '131-170';
-    }
-
-    const CHECKOUT_TABLE = {
-      170: { main: ['T20', 'T20', 'DB'], note: 'Unique combinaison en 3 fléchettes.' },
-      167: { main: ['T20', 'T19', 'DB'] },
-      164: { main: ['T20', 'T18', 'DB'], alt: ['T19', 'T19', 'DB'] },
-      161: { main: ['T20', 'T17', 'DB'] },
-      160: { main: ['T20', 'T20', 'D20'] },
-      158: { main: ['T20', 'T20', 'D19'] },
-      157: { main: ['T20', 'T19', 'D20'] },
-      156: { main: ['T20', 'T20', 'D18'] },
-      155: { main: ['T20', 'T19', 'D19'], alt: ['T20', 'T15', 'DB'] },
-      154: { main: ['T20', 'T18', 'D20'], alt: ['T19', 'T19', 'D20'] },
-      153: { main: ['T20', 'T19', 'D18'] },
-      152: { main: ['T20', 'T20', 'D16'] },
-      151: { main: ['T20', 'T17', 'D20'], alt: ['T19', 'T18', 'D20'] },
-      150: { main: ['T20', 'T18', 'D18'], alt: ['T19', 'T19', 'D18'] },
-      149: { main: ['T20', 'T19', 'D16'] },
-      148: { main: ['T20', 'T16', 'D20'], alt: ['T20', 'T20', 'D14'] },
-      147: { main: ['T20', 'T17', 'D18'], alt: ['T19', 'T18', 'D18'] },
-      146: { main: ['T20', 'T18', 'D16'], alt: ['T19', 'T19', 'D16'] },
-      145: { main: ['T20', 'T15', 'D20'], alt: ['T20', 'T19', 'D14'] },
-      144: { main: ['T20', 'T20', 'D12'] },
-      143: { main: ['T20', 'T17', 'D16'] },
-      142: { main: ['T20', 'T14', 'D20'], alt: ['T19', 'T19', 'D14'] },
-      141: { main: ['T20', 'T19', 'D12'], alt: ['T20', 'T15', 'D18'] },
-      140: { main: ['T20', 'T20', 'D10'], alt: ['T20', 'T16', 'D16'] },
-      139: { main: ['T19', 'T14', 'D20'], alt: ['T20', 'T13', 'D20'] },
-      138: { main: ['T20', 'T18', 'D12'], alt: ['T19', 'T19', 'D12'] },
-      137: { main: ['T20', 'T19', 'D10'], alt: ['T19', 'T16', 'D16'] },
-      136: { main: ['T20', 'T20', 'D8'] },
-      135: { main: ['DB', 'T15', 'D20'], alt: ['T20', 'T17', 'D12'] },
-      134: { main: ['T20', 'T14', 'D16'], alt: ['T20', 'T16', 'D13'] },
-      133: { main: ['T20', 'T19', 'D8'] },
-      132: { main: ['DB', 'DB', 'D16'], alt: ['T20', 'T16', 'D12'] },
-      131: { main: ['T20', 'T13', 'D16'], alt: ['T19', 'T14', 'D16'] },
-      130: { main: ['T20', 'T20', 'D5'], alt: ['T20', 'S20', 'DB'] },
-      129: { main: ['T19', 'T16', 'D12'], alt: ['T19', 'T20', 'D6'] },
-      128: { main: ['T18', 'T14', 'D16'], alt: ['T18', 'T18', 'D10'] },
-      127: { main: ['T20', 'T17', 'D8'], alt: ['T20', 'S17', 'DB'] },
-      126: { main: ['T19', 'T19', 'D6'], alt: ['T19', 'S19', 'DB'] },
-      125: { main: ['25', 'T20', 'D20'], alt: ['DB', 'T17', 'D12'] },
-      124: { main: ['T20', 'T16', 'D8'], alt: ['T20', 'S14', 'DB'] },
-      123: { main: ['T19', 'T16', 'D9'], alt: ['T19', 'S16', 'DB'] },
-      122: { main: ['T18', 'T20', 'D4'], alt: ['T18', 'S18', 'DB'] },
-      121: { main: ['T20', 'T11', 'D14'], alt: ['T17', 'T20', 'D5'] },
-      120: { main: ['T20', 'S20', 'D20'] },
-      119: { main: ['T19', 'T12', 'D13'], alt: ['T19', 'T10', 'D16'] },
-      118: { main: ['T20', 'S18', 'D20'] },
-      117: { main: ['T20', 'S17', 'D20'], alt: ['T19', 'S20', 'D20'] },
-      116: { main: ['T20', 'S16', 'D20'], alt: ['T19', 'S19', 'D20'] },
-      115: { main: ['T20', 'S15', 'D20'], alt: ['T19', 'S18', 'D20'] },
-      114: { main: ['T20', 'S14', 'D20'], alt: ['T19', 'S17', 'D20'] },
-      113: { main: ['T20', 'S13', 'D20'], alt: ['T19', 'S16', 'D20'] },
-      112: { main: ['T20', 'S12', 'D20'], alt: ['T20', 'S20', 'D16'] },
-      111: { main: ['T20', 'S19', 'D16'], alt: ['T19', 'S14', 'D20'] },
-      110: { main: ['T20', 'S18', 'D16'], alt: ['T20', 'S10', 'D20'] },
-      109: { main: ['T20', 'S9', 'D20'], alt: ['T19', 'S20', 'D16'] },
-      108: { main: ['T20', 'S16', 'D16'], alt: ['T19', 'S19', 'D16'] },
-      107: { main: ['T19', 'S18', 'D16'], alt: ['T19', 'S10', 'D20'] },
-      106: { main: ['T20', 'S14', 'D16'], alt: ['T20', 'S6', 'D20'] },
-      105: { main: ['T20', 'S13', 'D16'], alt: ['T19', 'S16', 'D16'] },
-      104: { main: ['T18', 'S18', 'D16'], alt: ['T19', 'S15', 'D16'] },
-      103: { main: ['T20', 'S3', 'D20'], alt: ['T19', 'S14', 'D16'] },
-      102: { main: ['T20', 'S10', 'D16'], alt: ['T20', 'S2', 'D20'] },
-      101: { main: ['T20', 'S9', 'D16'], alt: ['T17', 'S10', 'D20'] },
-      100: { main: ['T20', 'D20'] },
-      99:  { main: ['T20', 'S7', 'D16'], alt: ['T19', 'S10', 'D16'] },
-      98:  { main: ['T20', 'D19'] },
-      97:  { main: ['T19', 'D20'] },
-      96:  { main: ['T20', 'D18'] },
-      95:  { main: ['T19', 'D19'], alt: ['DB', 'S13', 'D16'] },
-      94:  { main: ['T18', 'D20'] },
-      93:  { main: ['T19', 'D18'] },
-      92:  { main: ['T20', 'D16'] },
-      91:  { main: ['T17', 'D20'] },
-      90:  { main: ['T20', 'D15'], alt: ['T18', 'D18'] },
-      89:  { main: ['T19', 'D16'] },
-      88:  { main: ['T20', 'D14'], alt: ['T16', 'D20'] },
-      87:  { main: ['T17', 'D18'] },
-      86:  { main: ['T18', 'D16'] },
-      85:  { main: ['T15', 'D20'], alt: ['T19', 'D14'] },
-      84:  { main: ['T20', 'D12'], alt: ['T16', 'D18'] },
-      83:  { main: ['T17', 'D16'] },
-      82:  { main: ['DB', 'D16'], alt: ['T14', 'D20'] },
-      81:  { main: ['T19', 'D12'], alt: ['T15', 'D18'] },
-      80:  { main: ['T20', 'D10'], alt: ['D20', 'D20'] },
-      79:  { main: ['T19', 'D11'], alt: ['T13', 'D20'] },
-      78:  { main: ['T18', 'D12'] },
-      77:  { main: ['T19', 'D10'] },
-      76:  { main: ['T20', 'D8'], alt: ['T16', 'D14'] },
-      75:  { main: ['T17', 'D12'], alt: ['T13', 'D18'] },
-      74:  { main: ['T14', 'D16'] },
-      73:  { main: ['T19', 'D8'] },
-      72:  { main: ['T16', 'D12'], alt: ['T20', 'D6'] },
-      71:  { main: ['T13', 'D16'], alt: ['T17', 'D10'] },
-      70:  { main: ['T18', 'D8'], alt: ['T10', 'D20'] },
-      69:  { main: ['T19', 'D6'], alt: ['T15', 'D12'] },
-      68:  { main: ['T20', 'D4'], alt: ['T16', 'D10'] },
-      67:  { main: ['T17', 'D8'], alt: ['T9', 'D20'] },
-      66:  { main: ['T10', 'D18'], alt: ['T14', 'D12'] },
-      65:  { main: ['25', 'D20'], alt: ['T19', 'D4'] },
-      64:  { main: ['T16', 'D8'], alt: ['T14', 'D11'] },
-      63:  { main: ['T13', 'D12'], alt: ['T17', 'D6'] },
-      62:  { main: ['T10', 'D16'] },
-      61:  { main: ['T15', 'D8'], alt: ['25', 'D18'] },
-      60:  { main: ['S20', 'D20'] },
-      59:  { main: ['S19', 'D20'] },
-      58:  { main: ['S18', 'D20'] },
-      57:  { main: ['S17', 'D20'] },
-      56:  { main: ['S16', 'D20'], alt: ['T16', 'D4'] },
-      55:  { main: ['S15', 'D20'], alt: ['S19', 'D18'] },
-      54:  { main: ['S14', 'D20'], alt: ['S18', 'D18'] },
-      53:  { main: ['S13', 'D20'], alt: ['S17', 'D18'] },
-      52:  { main: ['S20', 'D16'], alt: ['S12', 'D20'] },
-      51:  { main: ['S19', 'D16'], alt: ['S11', 'D20'] },
-      50:  { main: ['DB'], alt: ['S18', 'D16'] },
-      49:  { main: ['S17', 'D16'], alt: ['S9', 'D20'] },
-      48:  { main: ['S16', 'D16'], alt: ['S8', 'D20'] },
-      47:  { main: ['S15', 'D16'], alt: ['S7', 'D20'] },
-      46:  { main: ['S14', 'D16'], alt: ['S6', 'D20'] },
-      45:  { main: ['S13', 'D16'], alt: ['S5', 'D20'] },
-      44:  { main: ['S12', 'D16'], alt: ['S4', 'D20'] },
-      43:  { main: ['S11', 'D16'], alt: ['S3', 'D20'] },
-      42:  { main: ['S10', 'D16'], alt: ['S6', 'D18'] },
+    /* ==========================================================================
+       2. BASE DE DONNÉES COMPLÈTE 2–170 (AUTO-VÉRIFIÉE AU CHARGEMENT)
+       ========================================================================== */
+    const CHECKOUT_DB = {
+      170: { main: ['T20', 'T20', 'Bull'], note: 'Le Big Fish : unique combinaison possible en 3 fléchettes.' },
+      167: { main: ['T20', 'T19', 'Bull'], note: 'Seule combinaison pro en 3 fléchettes (ordre T20/T19 interchangeable).' },
+      164: { main: ['T20', 'T18', 'Bull'], alt: ['T19', 'T19', 'Bull'], note: 'T19-T19 permet de rester sur le même secteur.' },
+      161: { main: ['T20', 'T17', 'Bull'], note: 'Unique combinaison mathématique pour 161.' },
+      160: { main: ['T20', 'T20', 'D20'], note: 'Reste 40 (D20), double favori en haut de cible.' },
+      158: { main: ['T20', 'T20', 'D19'], note: 'Seule route standard vers D19.' },
+      157: { main: ['T20', 'T19', 'D20'], note: 'Finit sur D20 pour garder une division paire (20 -> 10 -> 5).' },
+      156: { main: ['T20', 'T20', 'D18'], note: 'Finit sur D18, très prisé des pros.' },
+      155: { main: ['T20', 'T19', 'D19'], alt: ['T20', 'T15', 'Bull'], note: 'Évite le Bull final en passant par T19-D19.' },
+      154: { main: ['T20', 'T18', 'D20'], alt: ['T19', 'T19', 'D20'], note: 'Vise D20 final.' },
+      153: { main: ['T20', 'T19', 'D18'], note: 'Route directe vers D18.' },
+      152: { main: ['T20', 'T20', 'D16'], note: 'Laisse 32 (D16), le meilleur double de la cible.' },
+      151: { main: ['T20', 'T17', 'D20'], alt: ['T19', 'T18', 'D20'], note: 'Laisse D20 final.' },
+      150: { main: ['T20', 'T18', 'D18'], alt: ['T19', 'T19', 'D18'], note: 'Évite le Bull final.' },
+      149: { main: ['T20', 'T19', 'D16'], note: 'Laisse D16 final.' },
+      148: { main: ['T20', 'T16', 'D20'], alt: ['T20', 'T20', 'D14'], note: 'T16 ouvre D20, meilleur que D14.' },
+      147: { main: ['T20', 'T17', 'D18'], alt: ['T19', 'T18', 'D18'], note: 'Laisse D18.' },
+      146: { main: ['T20', 'T18', 'D16'], alt: ['T19', 'T19', 'D16'], note: 'Laisse D16.' },
+      145: { main: ['T20', 'T15', 'D20'], alt: ['T20', 'T19', 'D14'], note: 'T15 laisse D20.' },
+      144: { main: ['T20', 'T20', 'D12'], note: 'Laisse D12 (24 -> 12 -> 6).' },
+      143: { main: ['T20', 'T17', 'D16'], note: 'Laisse D16.' },
+      142: { main: ['T20', 'T14', 'D20'], alt: ['T19', 'T19', 'D14'], note: 'T14 laisse D20.' },
+      141: { main: ['T20', 'T19', 'D12'], alt: ['T20', 'T15', 'D18'], note: 'Classique 9-darter : T20-T19-D12.' },
+      140: { main: ['T20', 'T20', 'D10'], alt: ['T20', 'T16', 'D16'], note: 'T20-T20 permet de rester sur le 20.' },
+      139: { main: ['T19', 'T14', 'D20'], alt: ['T20', 'T13', 'D20'], note: 'T19 laisse 82 (T14-D20).' },
+      138: { main: ['T20', 'T18', 'D12'], alt: ['T19', 'T19', 'D12'], note: 'Laisse D12.' },
+      137: { main: ['T20', 'T19', 'D10'], alt: ['T19', 'T16', 'D16'], note: 'Laisse D10 ou D16.' },
+      136: { main: ['T20', 'T20', 'D8'], note: 'Reste sur le 20 pour finir sur D8 (16).' },
+      135: { main: ['Bull', 'T15', 'D20'], alt: ['T20', 'T17', 'D12'], note: 'Bull d\'abord : si 25, reste 110 (T20-Bull).' },
+      134: { main: ['T20', 'T14', 'D16'], alt: ['T20', 'T16', 'D13'], note: 'Laisse D16.' },
+      133: { main: ['T20', 'T19', 'D8'], note: 'Laisse D8.' },
+      132: { main: ['Bull', 'Bull', 'D16'], alt: ['T20', 'T16', 'D12'], note: 'Bull d\'abord : si 25, reste 107 (T19-Bull).' },
+      131: { main: ['T20', 'T13', 'D16'], alt: ['T19', 'T14', 'D16'], note: 'Laisse D16.' },
+      130: { main: ['T20', 'T20', 'D5'], alt: ['T20', 'S20', 'Bull'], note: 'Si la 2e fléchette tombe en S20, le Bull reste ouvert.' },
+      129: { main: ['T19', 'T16', 'D12'], alt: ['T19', 'T20', 'D6'], note: 'Si S19, reste 110 (T20-Bull).' },
+      128: { main: ['T18', 'T14', 'D16'], alt: ['T18', 'T18', 'D10'], note: 'Si S18, reste 110 (T20-Bull).' },
+      127: { main: ['T20', 'T17', 'D8'], alt: ['T20', 'S17', 'Bull'], note: 'Si S20, reste 107 (T19-Bull).' },
+      126: { main: ['T19', 'T19', 'D6'], alt: ['T19', 'S19', 'Bull'], note: 'Si S19, reste 107 (T19-Bull).' },
+      125: { main: ['25', 'T20', 'D20'], alt: ['Bull', 'T17', 'D12'], note: 'Le 25 laisse 100 (T20-D20) et le Bull laisse 75 (T17-D12).' },
+      124: { main: ['T20', 'T16', 'D8'], alt: ['T20', 'S14', 'Bull'], note: 'Si S20, reste 104 (T18-Bull).' },
+      123: { main: ['T19', 'T16', 'D9'], alt: ['T19', 'S16', 'Bull'], note: 'Si S19, reste 104 (T18-Bull).' },
+      122: { main: ['T18', 'T20', 'D4'], alt: ['T18', 'S18', 'Bull'], note: 'Si S18, reste 104 (T18-Bull).' },
+      121: { main: ['T20', 'T11', 'D14'], alt: ['T17', 'T20', 'D5'], note: 'Si S20, reste 101 (T17-Bull).' },
+      120: { main: ['T20', 'S20', 'D20'], note: 'Shanghai 20 : reste sur le même axe vertical.' },
+      119: { main: ['T19', 'T12', 'D13'], alt: ['T19', 'T10', 'D16'], note: 'Si S19, reste 100 (T20-D20).' },
+      118: { main: ['T20', 'S18', 'D20'], note: 'Simple 18 laisse D20.' },
+      117: { main: ['T20', 'S17', 'D20'], alt: ['T19', 'S20', 'D20'], note: 'Simple 17 laisse D20.' },
+      116: { main: ['T20', 'S16', 'D20'], alt: ['T19', 'S19', 'D20'], note: 'Simple 16 laisse D20.' },
+      115: { main: ['T20', 'S15', 'D20'], alt: ['T19', 'S18', 'D20'], note: 'Simple 15 laisse D20.' },
+      114: { main: ['T20', 'S14', 'D20'], alt: ['T19', 'S17', 'D20'], note: 'Simple 14 laisse D20.' },
+      113: { main: ['T20', 'S13', 'D20'], alt: ['T19', 'S16', 'D20'], note: 'Simple 13 laisse D20.' },
+      112: { main: ['T20', 'S12', 'D20'], alt: ['T20', 'S20', 'D16'], note: 'Laisse D20 ou D16.' },
+      111: { main: ['T20', 'S19', 'D16'], alt: ['T19', 'S14', 'D20'], note: 'T19 laisse 54, T20 laisse 51 (S19-D16).' },
+      110: { main: ['T20', 'S18', 'D16'], alt: ['T20', 'S10', 'D20'], note: 'Si S20, reste 90 (T20-D15 ou T18-D18).' },
+      109: { main: ['T20', 'S9', 'D20'], alt: ['T19', 'S20', 'D16'], note: 'T19 laisse 52 (S20-D16).' },
+      108: { main: ['T20', 'S16', 'D16'], alt: ['T19', 'S19', 'D16'], note: 'T20 laisse 48 (S16-D16).' },
+      107: { main: ['T19', 'S18', 'D16'], alt: ['T19', 'S10', 'D20'], note: 'T19 laisse 50 (Bull en 2 fléchettes ou S18-D16).' },
+      106: { main: ['T20', 'S14', 'D16'], alt: ['T20', 'S6', 'D20'], note: 'T20 laisse 46 (S14-D16).' },
+      105: { main: ['T20', 'S13', 'D16'], alt: ['T19', 'S16', 'D16'], note: 'T20 laisse 45 (S13-D16).' },
+      104: { main: ['T18', 'S18', 'D16'], alt: ['T19', 'S15', 'D16'], note: 'T18 laisse 50 : Bull possible en 2 fléchettes.' },
+      103: { main: ['T20', 'S3', 'D20'], alt: ['T19', 'S14', 'D16'], note: 'T19 laisse 46 (S14-D16).' },
+      102: { main: ['T20', 'S10', 'D16'], alt: ['T20', 'S2', 'D20'], note: 'T20 laisse 42 (S10-D16).' },
+      101: { main: ['T20', 'S9', 'D16'], alt: ['T17', 'S10', 'D20'], note: 'T17 laisse 50 : ouvre le Bull en 2 fléchettes.' },
+      100: { main: ['T20', 'D20'], note: 'Si S20, reste 80 (T20-D10 ou D20-D20).' },
+      99:  { main: ['T20', 'S7', 'D16'], alt: ['T19', 'S10', 'D16'], note: 'Score non finissable en 2 fléchettes : T20 laisse 39 (S7-D16).' },
+      98:  { main: ['T20', 'D19'], note: 'Si S20, reste 78 (T18-D12).' },
+      97:  { main: ['T19', 'D20'], note: 'Si S19, reste 78 (T18-D12).' },
+      96:  { main: ['T20', 'D18'], note: 'Si S20, reste 76 (T20-D8).' },
+      95:  { main: ['T19', 'D19'], alt: ['Bull', 'S13', 'D16'], note: 'T19 laisse D19 ; si S19, reste 76.' },
+      94:  { main: ['T18', 'D20'], note: 'Si S18, reste 76.' },
+      93:  { main: ['T19', 'D18'], note: 'Si S19, reste 74 (T14-D16).' },
+      92:  { main: ['T20', 'D16'], note: 'Si S20, reste 72 (T16-D12).' },
+      91:  { main: ['T17', 'D20'], note: 'Si S17, reste 74 (T14-D16).' },
+      90:  { main: ['T20', 'D15'], alt: ['T18', 'D18'], note: 'T18 laisse D18, préféré par beaucoup de joueurs.' },
+      89:  { main: ['T19', 'D16'], note: 'Si S19, reste 70 (T18-D8).' },
+      88:  { main: ['T20', 'D14'], alt: ['T16', 'D20'], note: 'T16 ouvre D20.' },
+      87:  { main: ['T17', 'D18'], note: 'Si S17, reste 70.' },
+      86:  { main: ['T18', 'D16'], note: 'Si S18, reste 68 (T20-D4).' },
+      85:  { main: ['T15', 'D20'], alt: ['T19', 'D14'], note: 'T15 laisse D20 ; si S15, reste 70.' },
+      84:  { main: ['T20', 'D12'], alt: ['T16', 'D18'], note: 'T20 laisse D12.' },
+      83:  { main: ['T17', 'D16'], note: 'Si S17, reste 66.' },
+      82:  { main: ['Bull', 'D16'], alt: ['T14', 'D20'], note: 'Bull laisse D16 ; si 25, reste 57 (S17-D20).' },
+      81:  { main: ['T19', 'D12'], alt: ['T15', 'D18'], note: 'Si S19, reste 62 (T10-D16).' },
+      80:  { main: ['T20', 'D10'], alt: ['D20', 'D20'], note: 'Si S20, reste 60 (S20-D20).' },
+      79:  { main: ['T19', 'D11'], alt: ['T13', 'D20'], note: 'Si S19, reste 60 (S20-D20).' },
+      78:  { main: ['T18', 'D12'], note: 'Si S18, reste 60 (S20-D20).' },
+      77:  { main: ['T19', 'D10'], note: 'Si S19, reste 58 (S18-D20).' },
+      76:  { main: ['T20', 'D8'], alt: ['T16', 'D14'], note: 'Si S20, reste 56 (S16-D20).' },
+      75:  { main: ['T17', 'D12'], alt: ['T13', 'D18'], note: 'Si S17, reste 58 (S18-D20).' },
+      74:  { main: ['T14', 'D16'], note: 'Si S14, reste 60 (S20-D20).' },
+      73:  { main: ['T19', 'D8'], note: 'Si S19, reste 54 (S14-D20).' },
+      72:  { main: ['T16', 'D12'], alt: ['T20', 'D6'], note: 'Si S16, reste 56 (S16-D20).' },
+      71:  { main: ['T13', 'D16'], alt: ['T17', 'D10'], note: 'Si S13, reste 58 (S18-D20).' },
+      70:  { main: ['T18', 'D8'], alt: ['T10', 'D20'], note: 'Si S18, reste 52 (S20-D16).' },
+      69:  { main: ['T19', 'D6'], alt: ['T15', 'D12'], note: 'Si S19, reste 50 (Bull).' },
+      68:  { main: ['T20', 'D4'], alt: ['T16', 'D10'], note: 'Si S20, reste 48 (S16-D16).' },
+      67:  { main: ['T17', 'D8'], alt: ['T9', 'D20'], note: 'Si S17, reste 50 (Bull).' },
+      66:  { main: ['T10', 'D18'], alt: ['T14', 'D12'], note: 'Si S10, reste 56 (S16-D20).' },
+      65:  { main: ['25', 'D20'], alt: ['T19', 'D4'], note: '25 laisse D20 ; si Bull, reste 15.' },
+      64:  { main: ['T16', 'D8'], alt: ['T14', 'D11'], note: 'Si S16, reste 48 (S16-D16).' },
+      63:  { main: ['T13', 'D12'], alt: ['T17', 'D6'], note: 'Si S13, reste 50 (Bull).' },
+      62:  { main: ['T10', 'D16'], note: 'Si S10, reste 52 (S20-D16).' },
+      61:  { main: ['T15', 'D8'], alt: ['25', 'D18'], note: 'Si S15, reste 46 (S14-D16).' },
+      60:  { main: ['S20', 'D20'], note: 'Simple 20 pour D20.' },
+      59:  { main: ['S19', 'D20'] }, 58: { main: ['S18', 'D20'] }, 57: { main: ['S17', 'D20'] },
+      56:  { main: ['S16', 'D20'], alt: ['T16', 'D4'] }, 55: { main: ['S15', 'D20'], alt: ['S19', 'D18'] },
+      54:  { main: ['S14', 'D20'], alt: ['S18', 'D18'] }, 53: { main: ['S13', 'D20'], alt: ['S17', 'D18'] },
+      52:  { main: ['S20', 'D16'], alt: ['S12', 'D20'] }, 51: { main: ['S19', 'D16'], alt: ['S11', 'D20'] },
+      50:  { main: ['Bull'], alt: ['S18', 'D16'], note: 'Bull direct en 1 fléchette, ou S18-D16.' },
+      49:  { main: ['S17', 'D16'], alt: ['S9', 'D20'] }, 48: { main: ['S16', 'D16'], alt: ['S8', 'D20'] },
+      47:  { main: ['S15', 'D16'], alt: ['S7', 'D20'] }, 46: { main: ['S14', 'D16'], alt: ['S6', 'D20'] },
+      45:  { main: ['S13', 'D16'], alt: ['S5', 'D20'] }, 44: { main: ['S12', 'D16'], alt: ['S4', 'D20'] },
+      43:  { main: ['S11', 'D16'], alt: ['S3', 'D20'] }, 42: { main: ['S10', 'D16'], alt: ['S6', 'D18'] },
       41:  { main: ['S9', 'D16'], alt: ['S1', 'D20'] },
-      40:  { main: ['D20'] },
-      39:  { main: ['S7', 'D16'] },
-      38:  { main: ['D19'] },
-      37:  { main: ['S5', 'D16'] },
-      36:  { main: ['D18'] },
-      35:  { main: ['S3', 'D16'] },
-      34:  { main: ['D17'] },
-      33:  { main: ['S1', 'D16'] },
-      32:  { main: ['D16'] },
-      31:  { main: ['S15', 'D8'], alt: ['S7', 'D12'] },
-      30:  { main: ['D15'] },
-      29:  { main: ['S13', 'D8'], alt: ['S5', 'D12'] },
-      28:  { main: ['D14'] },
-      27:  { main: ['S11', 'D8'], alt: ['S3', 'D12'] },
-      26:  { main: ['D13'] },
-      25:  { main: ['S9', 'D8'], alt: ['S17', 'D4'] },
-      24:  { main: ['D12'] },
-      23:  { main: ['S7', 'D8'] },
-      22:  { main: ['D11'] },
-      21:  { main: ['S5', 'D8'] },
-      20:  { main: ['D10'] },
-      19:  { main: ['S3', 'D8'] },
-      18:  { main: ['D9'] },
-      17:  { main: ['S1', 'D8'] },
-      16:  { main: ['D8'] },
-      15:  { main: ['S7', 'D4'] },
-      14:  { main: ['D7'] },
-      13:  { main: ['S5', 'D4'] },
-      12:  { main: ['D6'] },
-      11:  { main: ['S3', 'D4'] },
-      10:  { main: ['D5'] },
-      9:   { main: ['S1', 'D4'] },
-      8:   { main: ['D4'] },
-      7:   { main: ['S3', 'D2'] },
-      6:   { main: ['D3'] },
-      5:   { main: ['S1', 'D2'] },
-      4:   { main: ['D2'] },
-      3:   { main: ['S1', 'D1'] },
-      2:   { main: ['D1'] }
+      40:  { main: ['D20'], note: 'Tops : double clé (40 -> 20 -> 10).' },
+      39:  { main: ['S7', 'D16'] }, 38: { main: ['D19'] }, 37: { main: ['S5', 'D16'] },
+      36:  { main: ['D18'] }, 35: { main: ['S3', 'D16'] }, 34: { main: ['D17'] },
+      33:  { main: ['S1', 'D16'] }, 32: { main: ['D16'], note: 'Roi des doubles : se divise 4 fois (32 -> 16 -> 8 -> 4 -> 2).' },
+      31:  { main: ['S15', 'D8'], alt: ['S7', 'D12'] }, 30: { main: ['D15'] },
+      29:  { main: ['S13', 'D8'], alt: ['S5', 'D12'] }, 28: { main: ['D14'] },
+      27:  { main: ['S11', 'D8'], alt: ['S3', 'D12'] }, 26: { main: ['D13'] },
+      25:  { main: ['S9', 'D8'], alt: ['S17', 'D4'] }, 24: { main: ['D12'] },
+      23:  { main: ['S7', 'D8'] }, 22: { main: ['D11'] }, 21: { main: ['S5', 'D8'] },
+      20:  { main: ['D10'] }, 19: { main: ['S3', 'D8'] }, 18: { main: ['D9'] },
+      17:  { main: ['S1', 'D8'] }, 16: { main: ['D8'] }, 15: { main: ['S7', 'D4'] },
+      14:  { main: ['D7'] }, 13: { main: ['S5', 'D4'] }, 12: { main: ['D6'] },
+      11:  { main: ['S3', 'D4'] }, 10: { main: ['D5'] }, 9: { main: ['S1', 'D4'] },
+      8:   { main: ['D4'] }, 7: { main: ['S3', 'D2'] }, 6: { main: ['D3'] },
+      5:   { main: ['S1', 'D2'] }, 4: { main: ['D2'] }, 3: { main: ['S1', 'D1'] }, 2: { main: ['D1'] }
     };
 
-    function verifyCheckoutTable() {
+    function getTacticalNote(score) {
+      if (BOGEYS.has(score)) return 'Score Bogey : mathématiquement impossible à finir en 3 fléchettes.';
+      const e = CHECKOUT_DB[score];
+      if (e && e.note) return e.note;
+      if (score <= 40 && score % 2 === 0) return `Double direct (D${score / 2}).`;
+      return `Privilégie un reste pair optimal (${e.main[e.main.length - 1]}).`;
+    }
+
+    function verifyDB() {
       let ok = 0, err = 0;
       for (let s = 2; s <= 170; s++) {
-        if (BOGEY.has(s)) { if (CHECKOUT_TABLE[s]) err++; continue; }
-        const e = CHECKOUT_TABLE[s];
-        if (!e || !e.main) { err++; continue; }
-        const check = (r) => {
+        if (BOGEYS.has(s)) { if (CHECKOUT_DB[s]) err++; continue; }
+        const e = CHECKOUT_DB[s];
+        const valid = (arr) => {
           let sum = 0, dbl = false;
-          r.forEach((c, i) => { const d = parseDart(c); if (d) { sum += d.value; if (i === r.length - 1) dbl = d.isDouble; } });
-          return sum === s && dbl && r.length >= 1 && r.length <= 3;
+          arr.forEach((c, i) => { const d = parseDart(c); if (d) { sum += d.value; if (i === arr.length - 1) dbl = d.isDouble; } });
+          return sum === s && dbl && arr.length >= 1 && arr.length <= 3;
         };
-        if (check(e.main) && (!e.alt || check(e.alt))) ok++; else err++;
+        if (e && valid(e.main) && (!e.alt || valid(e.alt))) ok++; else err++;
       }
-      const el = document.getElementById('integrityStatus');
-      el.textContent = err === 0 ? `Table vérifiée : ${ok}/162 checkouts` : `Erreur table : ${err}`;
+      const el = document.getElementById('integrityBadge');
+      el.textContent = err === 0 ? `Table vérifiée : ${ok}/162 + 7 Bogeys` : `Erreur table : ${err}`;
       el.style.color = err === 0 ? 'var(--green)' : 'var(--red)';
     }
 
     /* ==========================================================================
-       3. STOCKAGE LOCAL (STATS PAR COMBINAISON & PAR SEGMENT)
+       3. LOCALSTORAGE & ELO RATING
        ========================================================================== */
-    const STORAGE_KEY = 'dartcoach_swiss_v5';
-    const DEFAULT_DATA = {
+    const STORE_KEY = 'dartcoach_pro_offline_v1';
+    const DEFAULT_STORE = {
       theme: 'dark',
-      hideCoRem: false,
-      hide501Rem: false,
-      favorites: [170, 135, 132, 129, 125, 99, 82],
+      hideRem: false,
+      elo: 500,
+      bqBest: 0,
+      b27Best: null,
+      c121Best: 121,
       stats: {
-        coAttempts: 0, coSuccess: 0,
-        chAttempts: 0, chSuccess: 0, chTotalTimeMs: 0, bestStreak: 0,
-        segAttempts: 0, segSuccess: 0, segTotalTimeMs: 0,
-        byCheckout: {}, // score: { attempts, optimal, valid, errors, totalTimeMs }
-        bySegment: {}   // code: { attempts, errors, totalTimeMs, label, value }
+        r1: { a: 0, s: 0 }, // 2-60
+        r2: { a: 0, s: 0 }, // 61-100
+        r3: { a: 0, s: 0 }, // 101-170
+        byScore: {},        // score: { a, opt, sub, err, ms }
+        byDouble: {},       // D1..D20, Bull: { a, s }
+        routines: []        // { date, name, result }
       }
     };
 
-    let appData = loadData();
-    function loadData() {
+    let store = loadStore();
+    function loadStore() {
       try {
-        const raw = localStorage.getItem(STORAGE_KEY);
-        if (!raw) return JSON.parse(JSON.stringify(DEFAULT_DATA));
+        const raw = localStorage.getItem(STORE_KEY);
+        if (!raw) return JSON.parse(JSON.stringify(DEFAULT_STORE));
         const p = JSON.parse(raw);
         return {
-          theme: p.theme || 'dark',
-          hideCoRem: !!p.hideCoRem,
-          hide501Rem: !!p.hide501Rem,
-          favorites: Array.isArray(p.favorites) ? p.favorites : [],
-          stats: Object.assign(JSON.parse(JSON.stringify(DEFAULT_DATA.stats)), p.stats || {})
+          ...JSON.parse(JSON.stringify(DEFAULT_STORE)),
+          ...p,
+          stats: { ...JSON.parse(JSON.stringify(DEFAULT_STORE.stats)), ...(p.stats || {}) }
         };
-      } catch (e) { return JSON.parse(JSON.stringify(DEFAULT_DATA)); }
+      } catch (e) { return JSON.parse(JSON.stringify(DEFAULT_STORE)); }
     }
-    function saveData() {
-      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(appData)); } catch (e) {}
+    function saveStore() {
+      try { localStorage.setItem(STORE_KEY, JSON.stringify(store)); } catch (e) {}
+      document.getElementById('headerElo').textContent = store.elo;
+    }
+
+    function updateElo(delta) {
+      store.elo = Math.max(0, Math.min(1000, Math.round(store.elo + delta)));
+      saveStore();
     }
 
     /* ==========================================================================
-       4. ONGLET COULISSANT GÉNÉRIQUE (.slide-tabs)
+       4. ONGLETS COULISSANTS (.slide-tabs)
        ========================================================================== */
-    function updateSlideIndicator(container, customColor = null) {
+    function moveIndicator(container, color = null) {
       if (!container) return;
-      const active = container.querySelector('.slide-tab.active');
+      const act = container.querySelector('.slide-tab.active');
       const ind = container.querySelector('.slide-indicator');
-      if (!active || !ind) return;
-      ind.style.width = `${active.offsetWidth}px`;
-      ind.style.transform = `translateX(${active.offsetLeft}px)`;
-      if (customColor) ind.style.backgroundColor = customColor;
+      if (!act || !ind) return;
+      ind.style.width = `${act.offsetWidth}px`;
+      ind.style.transform = `translateX(${act.offsetLeft}px)`;
+      if (color) ind.style.backgroundColor = color;
     }
-
-    function updateAllIndicators() {
-      document.querySelectorAll('.slide-tabs').forEach(el => updateSlideIndicator(el));
+    function syncAllIndicators() {
+      document.querySelectorAll('.slide-tabs').forEach(c => moveIndicator(c));
     }
 
     /* ==========================================================================
-       5. CIBLE SVG VECTORIELLE
+       5. CIBLE SVG INTERACTIVE & HEATMAP SVG
        ========================================================================== */
-    const segmentCenters = {};
+    const segCenters = {};
     function polar(cx, cy, r, deg) {
       const rad = (deg * Math.PI) / 180;
       return { x: cx + r * Math.cos(rad), y: cy + r * Math.sin(rad) };
     }
-    function annularPath(cx, cy, r1, r2, a1, a2) {
+    function annular(cx, cy, r1, r2, a1, a2) {
       const p1 = polar(cx, cy, r2, a1), p2 = polar(cx, cy, r2, a2);
       const p3 = polar(cx, cy, r1, a2), p4 = polar(cx, cy, r1, a1);
       return `M ${p1.x.toFixed(2)} ${p1.y.toFixed(2)} A ${r2} ${r2} 0 0 1 ${p2.x.toFixed(2)} ${p2.y.toFixed(2)} L ${p3.x.toFixed(2)} ${p3.y.toFixed(2)} A ${r1} ${r1} 0 0 0 ${p4.x.toFixed(2)} ${p4.y.toFixed(2)} Z`;
     }
 
-    function buildDartboard() {
-      const svg = document.getElementById('dartboardSvg');
+    function buildDartboard(svgId, isHeatmap = false) {
+      const svg = document.getElementById(svgId);
       svg.innerHTML = '';
       const ns = 'http://www.w3.org/2000/svg';
       const cx = 200, cy = 200;
 
       const bg = document.createElementNS(ns, 'circle');
       bg.setAttribute('cx', cx); bg.setAttribute('cy', cy); bg.setAttribute('r', 194);
-      bg.setAttribute('fill', '#0A0A0B'); bg.setAttribute('stroke', '#3F3F46'); bg.setAttribute('stroke-width', '2');
-      bg.setAttribute('class', 'board-segment'); bg.dataset.code = '0';
-      attachBoardEvents(bg, '0');
+      bg.setAttribute('fill', '#0B0C0E'); bg.setAttribute('stroke', '#3F3F46'); bg.setAttribute('stroke-width', '2');
+      if (!isHeatmap) {
+        bg.setAttribute('class', 'board-segment'); bg.dataset.code = '0';
+        bindBoardEvt(bg, '0');
+      }
       svg.appendChild(bg);
 
       const g = document.createElementNS(ns, 'g');
       svg.appendChild(g);
 
+      const heatColor = (code) => {
+        const rec = store.stats.byDouble[code];
+        if (!rec || rec.a === 0) return '#27272A';
+        const r = rec.s / rec.a;
+        if (r >= 0.75) return '#0D6E37';
+        if (r >= 0.45) return '#52525B';
+        return '#C81E24';
+      };
+
       BOARD_ORDER.forEach((num, idx) => {
         const a1 = -99 + idx * 18, a2 = a1 + 18, mid = a1 + 9;
         const even = idx % 2 === 0;
-        const sCol = even ? '#141416' : '#F4F4F5';
-        const rCol = even ? '#C81E24' : '#0D6E37';
+        const sCol = isHeatmap ? (even ? '#141619' : '#1B1E23') : (even ? '#141619' : '#F4F4F5');
+        const tCol = isHeatmap ? '#1F2229' : (even ? '#C81E24' : '#0D6E37');
+        const dCol = isHeatmap ? heatColor(`D${num}`) : (even ? '#C81E24' : '#0D6E37');
 
-        addSeg(g, annularPath(cx, cy, 25, 88, a1, a2), sCol, `S${num}`);
-        addSeg(g, annularPath(cx, cy, 88, 104, a1, a2), rCol, `T${num}`);
-        addSeg(g, annularPath(cx, cy, 104, 144, a1, a2), sCol, `S${num}`);
-        addSeg(g, annularPath(cx, cy, 144, 160, a1, a2), rCol, `D${num}`);
+        addSvgPath(g, annular(cx, cy, 25, 88, a1, a2), sCol, `S${num}`, isHeatmap);
+        addSvgPath(g, annular(cx, cy, 88, 104, a1, a2), tCol, `T${num}`, isHeatmap);
+        addSvgPath(g, annular(cx, cy, 104, 144, a1, a2), sCol, `S${num}`, isHeatmap);
+        addSvgPath(g, annular(cx, cy, 144, 160, a1, a2), dCol, `D${num}`, isHeatmap);
 
-        segmentCenters[`T${num}`] = polar(cx, cy, 96, mid);
-        segmentCenters[`D${num}`] = polar(cx, cy, 152, mid);
-        segmentCenters[`S${num}`] = polar(cx, cy, 124, mid);
+        if (!isHeatmap) {
+          segCenters[`T${num}`] = polar(cx, cy, 96, mid);
+          segCenters[`D${num}`] = polar(cx, cy, 152, mid);
+          segCenters[`S${num}`] = polar(cx, cy, 124, mid);
+        }
 
         const pos = polar(cx, cy, 178, mid);
         const txt = document.createElementNS(ns, 'text');
@@ -1729,52 +1471,50 @@
 
       const ob = document.createElementNS(ns, 'circle');
       ob.setAttribute('cx', cx); ob.setAttribute('cy', cy); ob.setAttribute('r', 25);
-      ob.setAttribute('fill', '#0D6E37'); ob.setAttribute('stroke', '#71717A'); ob.setAttribute('stroke-width', '0.8');
-      ob.setAttribute('class', 'board-segment'); ob.dataset.code = '25';
-      attachBoardEvents(ob, '25');
+      ob.setAttribute('fill', isHeatmap ? '#1B1E23' : '#0D6E37');
+      ob.setAttribute('stroke', '#71717A'); ob.setAttribute('stroke-width', '0.8');
+      if (!isHeatmap) { ob.setAttribute('class', 'board-segment'); ob.dataset.code = '25'; bindBoardEvt(ob, '25'); segCenters['25'] = { x: cx + 17, y: cy }; }
       svg.appendChild(ob);
-      segmentCenters['25'] = { x: cx + 17, y: cy };
 
       const ib = document.createElementNS(ns, 'circle');
       ib.setAttribute('cx', cx); ib.setAttribute('cy', cy); ib.setAttribute('r', 11);
-      ib.setAttribute('fill', '#C81E24'); ib.setAttribute('stroke', '#71717A'); ib.setAttribute('stroke-width', '0.8');
-      ib.setAttribute('class', 'board-segment'); ib.dataset.code = 'DB';
-      attachBoardEvents(ib, 'DB');
+      ib.setAttribute('fill', isHeatmap ? heatColor('Bull') : '#C81E24');
+      ib.setAttribute('stroke', '#71717A'); ib.setAttribute('stroke-width', '0.8');
+      if (!isHeatmap) { ib.setAttribute('class', 'board-segment'); ib.dataset.code = 'Bull'; bindBoardEvt(ib, 'Bull'); segCenters['Bull'] = { x: cx, y: cy }; }
       svg.appendChild(ib);
-      segmentCenters['DB'] = { x: cx, y: cy };
 
-      const markers = document.createElementNS(ns, 'g');
-      markers.id = 'boardMarkersLayer';
-      svg.appendChild(markers);
+      if (!isHeatmap) {
+        const mLayer = document.createElementNS(ns, 'g');
+        mLayer.id = 'boardMarkersLayer';
+        svg.appendChild(mLayer);
+      }
     }
 
-    function addSeg(parent, d, fill, code) {
+    function addSvgPath(parent, d, fill, code, isHeatmap) {
       const ns = 'http://www.w3.org/2000/svg';
       const p = document.createElementNS(ns, 'path');
       p.setAttribute('d', d); p.setAttribute('fill', fill);
       p.setAttribute('stroke', '#52525B'); p.setAttribute('stroke-width', '0.7');
-      p.setAttribute('class', 'board-segment'); p.dataset.code = code;
-      attachBoardEvents(p, code);
+      if (!isHeatmap) { p.setAttribute('class', 'board-segment'); p.dataset.code = code; bindBoardEvt(p, code); }
       parent.appendChild(p);
     }
 
-    function attachBoardEvents(el, code) {
+    function bindBoardEvt(el, code) {
       el.addEventListener('mouseenter', () => {
         const d = parseDart(code);
-        document.getElementById('boardHoverInfo').textContent = d ? `${d.code} · ${d.value} pts` : '—';
+        document.getElementById('boardHoverBadge').textContent = d ? `${d.code} · ${d.value} pts` : 'Survol : —';
       });
       el.addEventListener('mouseleave', () => {
-        document.getElementById('boardHoverInfo').textContent = '—';
+        document.getElementById('boardHoverBadge').textContent = 'Survol : —';
       });
-      el.addEventListener('click', () => {
-        if (currentTab === 'checkout') addCheckoutDart(code);
-      });
+      el.addEventListener('click', () => addDart(code));
     }
 
     function highlightBoard(codes) {
       const svg = document.getElementById('dartboardSvg');
       svg.querySelectorAll('.board-segment.highlighted').forEach(el => el.classList.remove('highlighted'));
       const layer = document.getElementById('boardMarkersLayer');
+      if (!layer) return;
       layer.innerHTML = '';
       if (!codes || !codes.length) return;
       const ns = 'http://www.w3.org/2000/svg';
@@ -1783,10 +1523,10 @@
         const d = parseDart(raw);
         if (!d || d.code === '0') return;
         svg.querySelectorAll(`.board-segment[data-code="${d.code}"]`).forEach(el => el.classList.add('highlighted'));
-        const c = segmentCenters[d.code];
+        const c = segCenters[d.code];
         if (!c) return;
         const n = seen[d.code] || 0; seen[d.code] = n + 1;
-        const ox = n === 0 ? 0 : (n === 1 ? 14 : -14);
+        const ox = n === 0 ? 0 : (n === 1 ? 13 : -13);
         const oy = n === 0 ? 0 : (n === 1 ? -6 : 6);
         const cir = document.createElementNS(ns, 'circle');
         cir.setAttribute('cx', (c.x + ox).toFixed(1)); cir.setAttribute('cy', (c.y + oy).toFixed(1));
@@ -1801,909 +1541,838 @@
     }
 
     /* ==========================================================================
-       6. NAVIGATION & THÈME
+       6. MOTEUR DE TIR UNIFIÉ (CHECKOUT, MISS RECOVERY, LEAVE, PRESSION, WEAK SPOT)
        ========================================================================== */
-    let currentTab = 'checkout';
-
-    function switchTab(tabId) {
-      currentTab = tabId;
-      ['desktopNav', 'mobileNav'].forEach(id => {
-        const nav = document.getElementById(id);
-        nav.querySelectorAll('.slide-tab').forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
-        updateSlideIndicator(nav);
-      });
-      document.querySelectorAll('.tab-view').forEach(v => v.classList.toggle('active', v.id === `tab-${tabId}`));
-
-      if (tabId === 'calcul') {
-        showChalkerPopup();
-      } else {
-        clearInterval(chState.timerInterval);
-      }
-
-      if (tabId === 'table') renderTable();
-      if (tabId === 'stats') renderStats();
-      requestAnimationFrame(updateAllIndicators);
-    }
-
-    function applyTheme(theme) {
-      document.documentElement.setAttribute('data-theme', theme);
-      document.getElementById('metaThemeColor').setAttribute('content', theme === 'dark' ? '#0A0A0B' : '#FFFFFF');
-      document.getElementById('themeToggleBtn').innerHTML = theme === 'dark'
-        ? `${ICONS.sun}<span>Clair</span>`
-        : `${ICONS.moon}<span>Sombre</span>`;
-      appData.theme = theme;
-      saveData();
-    }
-
-    /* ==========================================================================
-       7. ONGLET 1 : CHECKOUT COACH
-       ========================================================================== */
-    const coState = {
-      range: 'all',
-      missEnabled: false,
+    const tr = {
+      mode: 'checkout', // 'checkout' | 'miss' | 'leave' | 'pressure' | 'weak'
+      level: 'all',
       inputMode: 'keypad',
       mult: 'S',
       target: 170,
       maxDarts: 3,
       darts: [],
-      hintLevel: 0,
-      isMissTurn: false,
-      isRevealed: false,
-      isPeeking: false,
+      hintLvl: 0,
+      revealed: false,
+      peeking: false,
       startTime: performance.now(),
-      streak: 0, attempts: 0, success: 0,
-      pendingMiss: null
+      streak: 0, att: 0, ok: 0,
+      pressureTimer: null,
+      pressureEnd: 0
     };
 
-    function getCoPool() {
-      const all = Object.keys(CHECKOUT_TABLE).map(Number);
-      if (coState.range === '2-40') return all.filter(s => s <= 40);
-      if (coState.range === '41-60') return all.filter(s => s >= 41 && s <= 60);
-      if (coState.range === '61-100') return all.filter(s => s >= 61 && s <= 100);
-      if (coState.range === '101-130') return all.filter(s => s >= 101 && s <= 130);
-      if (coState.range === '131-170') return all.filter(s => s >= 131);
-      if (coState.range === 'review') {
-        const favs = appData.favorites.filter(s => CHECKOUT_TABLE[s]);
-        return favs.length ? favs : all;
-      }
-      return all;
+    function stopPressureTimer() {
+      clearInterval(tr.pressureTimer);
+      tr.pressureTimer = null;
+      document.getElementById('pressureBarTrack').style.display = 'none';
     }
 
-    function pickNextCheckout(forced = null, isMiss = false, missMsg = '') {
-      coState.darts = [];
-      coState.hintLevel = 0;
-      coState.isMissTurn = isMiss;
-      coState.maxDarts = isMiss ? 2 : 3;
-      coState.isRevealed = false;
-      coState.isPeeking = false;
-      coState.startTime = performance.now();
+    function startPressureTimer() {
+      stopPressureTimer();
+      const track = document.getElementById('pressureBarTrack');
+      const fill = document.getElementById('pressureBarFill');
+      track.style.display = 'block';
+      fill.style.width = '100%';
+      tr.pressureEnd = performance.now() + 6000;
+      tr.pressureTimer = setInterval(() => {
+        const left = tr.pressureEnd - performance.now();
+        if (left <= 0) {
+          fill.style.width = '0%';
+          stopPressureTimer();
+          tr.revealed = true;
+          tr.streak = 0;
+          const e = CHECKOUT_DB[tr.target];
+          showTrFeedback('error', 'Temps écoulé (6.0 s)', `Route optimale pour ${tr.target} : ${e.main.join(' - ')}.`, getTacticalNote(tr.target));
+          highlightBoard(e.main);
+          updateTrUI();
+        } else {
+          fill.style.width = `${(left / 6000) * 100}%`;
+        }
+      }, 60);
+    }
 
-      if (forced !== null) coState.target = forced;
-      else {
-        const pool = getCoPool();
-        let next = pool[Math.floor(Math.random() * pool.length)];
-        if (pool.length > 1 && next === coState.target) next = pool[(pool.indexOf(next) + 1) % pool.length];
-        coState.target = next;
-      }
+    function getWeakSpotPool() {
+      const scores = Object.keys(CHECKOUT_DB).map(Number);
+      const scored = scores.map(s => {
+        const r = store.stats.byScore[s];
+        if (!r || r.a === 0) return { s, w: 1 };
+        const errRate = r.err / r.a;
+        const avgSec = r.ms / r.a / 1000;
+        return { s, w: 1 + errRate * 10 + (avgSec > 5 ? 2 : 0) };
+      }).sort((a, b) => b.w - a.w);
+      return scored.slice(0, 20).map(x => x.s);
+    }
 
-      const mb = document.getElementById('coMissBanner');
-      if (isMiss && missMsg) { mb.textContent = missMsg; mb.style.display = 'block'; }
-      else mb.style.display = 'none';
-
-      document.getElementById('coFeedback').className = 'feedback-bar';
-      document.getElementById('coTextInput').value = '';
-      updateCheckoutUI();
+    function pickQuestion(forcedScore = null) {
+      stopPressureTimer();
+      tr.darts = [];
+      tr.hintLvl = 0;
+      tr.revealed = false;
+      tr.peeking = false;
+      tr.startTime = performance.now();
+      document.getElementById('trFeedback').className = 'feedback-bar';
+      document.getElementById('trTextInput').value = '';
       highlightBoard([]);
-    }
 
-    function updateCheckoutInputView() {
-      const isMobile = window.innerWidth <= 960;
-      const kp = document.getElementById('coKeypadWrap');
-      const bd = document.getElementById('coBoardColumn');
-      if (!isMobile) {
-        kp.classList.remove('mobile-hidden');
-        bd.classList.remove('mobile-hidden');
-        return;
-      }
-      kp.classList.toggle('mobile-hidden', coState.inputMode !== 'keypad');
-      bd.classList.toggle('mobile-hidden', coState.inputMode !== 'board');
-    }
+      const banner = document.getElementById('trContextBanner');
+      banner.style.display = 'none';
+      document.getElementById('trHeroLabel').textContent = 'SCORE';
 
-    function updateCheckoutUI() {
-      document.getElementById('coTargetScore').textContent = coState.target;
-      document.getElementById('coDartsAllowedLabel').textContent = `MAX ${coState.maxDarts} FLÉCHETTE${coState.maxDarts > 1 ? 'S' : ''}`;
-
-      const sum = coState.darts.reduce((a, d) => a + d.value, 0);
-      const rem = coState.target - sum;
-      const remEl = document.getElementById('coRemainingPreview');
-      const peekBtn = document.getElementById('coPeekBtn');
-      const hideBtn = document.getElementById('coHideRemBtn');
-
-      hideBtn.classList.toggle('btn-active', appData.hideCoRem);
-      hideBtn.innerHTML = appData.hideCoRem
-        ? `${ICONS.eyeOff}<span>Restant masqué</span>`
-        : `${ICONS.eye}<span>Masquer restant</span>`;
-
-      const mask = appData.hideCoRem && coState.darts.length > 0 && !coState.isRevealed && !coState.isPeeking;
-      if (mask) {
-        remEl.textContent = '???';
-        remEl.style.color = 'var(--red)';
-        peekBtn.style.display = 'inline-flex';
+      if (tr.mode === 'miss') {
+        tr.maxDarts = 2;
+        const candidates = Object.keys(CHECKOUT_DB).map(Number).filter(s => {
+          const first = parseDart(CHECKOUT_DB[s].main[0]);
+          if (!first || first.mult !== 'T') return false;
+          const rem = s - first.num;
+          return CHECKOUT_DB[rem] && CHECKOUT_DB[rem].main.length <= 2;
+        });
+        const orig = candidates[Math.floor(Math.random() * candidates.length)];
+        const first = parseDart(CHECKOUT_DB[orig].main[0]);
+        tr.target = orig - first.num;
+        banner.textContent = `MISS RECOVERY : Sur ${orig}, vous visez ${first.code} mais tombez dans S${first.num}. Finissez ${tr.target} avec vos 2 fléchettes restantes.`;
+        banner.style.display = 'block';
+      } else if (tr.mode === 'leave') {
+        tr.maxDarts = 3;
+        tr.target = Math.floor(Math.random() * 130) + 171; // 171-300
+        document.getElementById('trHeroLabel').textContent = 'PLACEMENT';
+        banner.textContent = 'LEAVE TRAINER : Choisissez 3 fléchettes pour laisser le meilleur finish possible (évitez les Bogeys et les restes > 170).';
+        banner.style.display = 'block';
       } else {
-        remEl.textContent = rem;
-        remEl.style.color = rem < 0 ? 'var(--red)' : rem === 0 ? 'var(--green)' : 'var(--text)';
-        peekBtn.style.display = (appData.hideCoRem && coState.darts.length > 0 && !coState.isRevealed) ? 'inline-flex' : 'none';
+        tr.maxDarts = 3;
+        if (forcedScore !== null) {
+          tr.target = forcedScore;
+        } else {
+          let pool = Object.keys(CHECKOUT_DB).map(Number);
+          if (tr.mode === 'weak' || tr.level === 'weak') pool = getWeakSpotPool();
+          else if (tr.level === 'beg') pool = pool.filter(s => s <= 60);
+          else if (tr.level === 'club') pool = pool.filter(s => s >= 61 && s <= 100);
+          else if (tr.level === 'pro') pool = pool.filter(s => s >= 101);
+          tr.target = pool[Math.floor(Math.random() * pool.length)];
+        }
+        if (tr.mode === 'pressure') {
+          banner.textContent = 'MODE PRESSION : 6 secondes pour entrer un checkout valide.';
+          banner.style.display = 'block';
+          startPressureTimer();
+        } else if (tr.mode === 'weak' || tr.level === 'weak') {
+          banner.textContent = 'WEAK SPOT DRILL : Sélection prioritaire de vos scores ratés ou lents.';
+          banner.style.display = 'block';
+        }
       }
+      updateTrUI();
+    }
+
+    function updateTrUI() {
+      document.getElementById('trTargetScore').textContent = tr.target;
+      document.getElementById('trDartsAllowed').textContent = `MAX ${tr.maxDarts} FLÉCHETTE${tr.maxDarts > 1 ? 'S' : ''}`;
+
+      const sum = tr.darts.reduce((a, d) => a + d.value, 0);
+      const rem = tr.target - sum;
+      const remEl = document.getElementById('trRemainingVal');
+      const peek = document.getElementById('trPeekBtn');
+      const hideBtn = document.getElementById('trHideRemBtn');
+
+      hideBtn.classList.toggle('btn-active', store.hideRem);
+      hideBtn.innerHTML = store.hideRem ? `${ICONS.eyeOff}<span>Restant masqué</span>` : `${ICONS.eye}<span>Masquer restant</span>`;
+
+      const mask = store.hideRem && tr.darts.length > 0 && !tr.revealed && !tr.peeking;
+      remEl.textContent = mask ? '???' : rem;
+      remEl.style.color = mask ? 'var(--red)' : rem < 0 ? 'var(--red)' : rem === 0 ? 'var(--green)' : 'var(--text)';
+      peek.style.display = (store.hideRem && tr.darts.length > 0 && !tr.revealed) ? 'inline-flex' : 'none';
 
       for (let i = 0; i < 3; i++) {
         const slot = document.getElementById(`slot-${i}`);
-        const ptsEl = slot.querySelector('.slot-pts');
-        const codeEl = slot.querySelector('.slot-code');
-        slot.classList.toggle('disabled-slot', i >= coState.maxDarts);
-        if (coState.darts[i]) {
+        slot.classList.toggle('disabled-slot', i >= tr.maxDarts);
+        if (tr.darts[i]) {
           slot.classList.add('filled');
-          ptsEl.textContent = String(coState.darts[i].value);
-          codeEl.textContent = coState.darts[i].code;
+          slot.querySelector('.slot-pts').textContent = String(tr.darts[i].value);
+          slot.querySelector('.slot-code').textContent = tr.darts[i].code;
         } else {
           slot.classList.remove('filled');
-          ptsEl.textContent = '—';
-          codeEl.textContent = '—';
+          slot.querySelector('.slot-pts').textContent = '—';
+          slot.querySelector('.slot-code').textContent = '—';
         }
       }
-
-      const isFav = appData.favorites.includes(coState.target);
-      const starBtn = document.getElementById('coStarBtn');
-      starBtn.innerHTML = isFav ? `${ICONS.starFill}<span>Favori</span>` : `${ICONS.star}<span>Favori</span>`;
-      starBtn.style.color = isFav ? 'var(--red)' : '';
-
-      document.getElementById('coSessionStats').textContent = `Série ${coState.streak} · ${coState.success}/${coState.attempts}`;
+      document.getElementById('trSessionInfo').textContent = `Série ${tr.streak} · ${tr.ok}/${tr.att}`;
     }
 
-    function addCheckoutDart(code) {
-      if (coState.darts.length >= coState.maxDarts) return;
+    function addDart(code) {
+      if (tr.darts.length >= tr.maxDarts) return;
       const d = parseDart(code);
       if (!d) return;
-      coState.darts.push(d);
-      document.getElementById('coTextInput').value = coState.darts.map(x => x.code).join(' ');
-      updateCheckoutUI();
-      highlightBoard(coState.darts.map(x => x.code));
+      tr.darts.push(d);
+      document.getElementById('trTextInput').value = tr.darts.map(x => x.code).join(' ');
+      updateTrUI();
+      highlightBoard(tr.darts.map(x => x.code));
     }
 
-    function validateCheckout() {
-      const txt = document.getElementById('coTextInput').value.trim();
-      let darts = coState.darts;
+    function validateShot() {
+      const txt = document.getElementById('trTextInput').value.trim();
       if (txt) {
         const p = parseSequence(txt);
-        if (!p) { showCoFeedback('error', 'Format invalide', 'Exemple attendu : T20 T20 DB ou S18 D16.'); return; }
-        darts = p; coState.darts = p;
+        if (!p) { showTrFeedback('error', 'Format invalide', 'Exemple attendu : T20 T20 Bull ou S18 D16.'); return; }
+        tr.darts = p;
       }
-      if (!darts.length) { showCoFeedback('info', 'Aucune fléchette', 'Saisissez une combinaison avant de valider.'); return; }
+      if (!tr.darts.length) return;
 
-      const elapsed = performance.now() - coState.startTime;
-      coState.isRevealed = true;
-      const target = coState.target;
-      const entry = CHECKOUT_TABLE[target];
-      const total = darts.reduce((a, d) => a + d.value, 0);
-      const last = darts[darts.length - 1];
-      const codes = darts.map(d => d.code);
+      stopPressureTimer();
+      tr.revealed = true;
+      const elapsed = performance.now() - tr.startTime;
+      const sum = tr.darts.reduce((a, d) => a + d.value, 0);
+      const rem = tr.target - sum;
+      tr.att++;
 
-      if (!appData.stats.byCheckout[target]) {
-        appData.stats.byCheckout[target] = { attempts: 0, optimal: 0, valid: 0, errors: 0, totalTimeMs: 0 };
+      // Cas spécial : Leave Trainer (171-300)
+      if (tr.mode === 'leave') {
+        const ideal = new Set([32, 40, 24, 36, 16, 20]);
+        if (rem < 2 || BOGEYS.has(rem) || rem > 170) {
+          tr.streak = 0;
+          const why = rem < 2 ? `Bust (reste ${rem}).` : BOGEYS.has(rem) ? `Reste ${rem} est un score Bogey !` : `Reste ${rem} (> 170, non finissable au tour suivant).`;
+          showTrFeedback('error', 'Mauvais placement', why, 'Visez un reste pair idéal (32, 40, 24) ou un finish 2 fléchettes <= 100.');
+        } else if (ideal.has(rem) || (rem <= 100 && CHECKOUT_DB[rem] && CHECKOUT_DB[rem].main.length <= 2)) {
+          tr.ok++; tr.streak++;
+          showTrFeedback('success', 'Placement optimal', `Excellent reste : ${rem} (${CHECKOUT_DB[rem].main.join(' - ')}).`, 'Vous mettez une pression maximale au tour suivant.');
+        } else {
+          tr.ok++; tr.streak++;
+          showTrFeedback('subopt', 'Placement correct', `Reste finissable : ${rem} (${CHECKOUT_DB[rem].main.join(' - ')}).`, 'Un reste <= 100 ou un double direct (32/40) aurait été encore plus confortable.');
+        }
+        updateTrUI();
+        return;
       }
-      const rec = appData.stats.byCheckout[target];
-      rec.attempts++;
-      rec.totalTimeMs += elapsed;
-      coState.attempts++;
-      appData.stats.coAttempts++;
 
-      let errMsg = null;
-      if (darts.length > coState.maxDarts) errMsg = `Trop de fléchettes (${darts.length} / ${coState.maxDarts}).`;
-      else if (total > target) errMsg = `Bust : total ${total} (+${total - target}).`;
-      else if (total < target) errMsg = `Incomplet : total ${total} (reste ${target - total}).`;
-      else if (!last.isDouble) errMsg = `Double final obligatoire (${last.code} n'est pas un double).`;
+      // Cas Checkout / Miss Recovery / Pression / Weak Spot
+      const entry = CHECKOUT_DB[tr.target];
+      const last = tr.darts[tr.darts.length - 1];
+      const codes = tr.darts.map(d => d.code);
+      const targetDouble = entry.main[entry.main.length - 1];
 
-      if (errMsg) {
-        coState.streak = 0;
-        rec.errors++;
-        saveData();
-        showCoFeedback('error', 'Erreur / Bust', `${errMsg} Route optimale : ${entry.main.join(' - ')}`, entry.note || '');
+      if (!store.stats.byScore[tr.target]) store.stats.byScore[tr.target] = { a: 0, opt: 0, sub: 0, err: 0, ms: 0 };
+      const scRec = store.stats.byScore[tr.target];
+      scRec.a++; scRec.ms += elapsed;
+
+      const rKey = tr.target <= 60 ? 'r1' : tr.target <= 100 ? 'r2' : 'r3';
+      store.stats[rKey].a++;
+
+      if (!store.stats.byDouble[targetDouble]) store.stats.byDouble[targetDouble] = { a: 0, s: 0 };
+      store.stats.byDouble[targetDouble].a++;
+
+      let err = null;
+      if (tr.darts.length > tr.maxDarts) err = `Trop de fléchettes (${tr.darts.length}/${tr.maxDarts}).`;
+      else if (sum > tr.target) err = `Bust : total ${sum} (+${sum - tr.target}).`;
+      else if (sum < tr.target) err = `Incomplet : total ${sum} (reste ${rem}).`;
+      else if (!last.isDouble) err = `Double final obligatoire (${last.code} n'est pas un double).`;
+
+      if (err) {
+        tr.streak = 0;
+        scRec.err++;
+        updateElo(-14);
+        showTrFeedback('error', '1. Bust / Invalide', `${err} Route optimale : ${entry.main.join(' - ')}.`, getTacticalNote(tr.target));
         highlightBoard(entry.main);
-        updateCheckoutUI();
+        updateTrUI();
         return;
       }
 
       const eq = (a, b) => a && b && a.length === b.length && a.every((v, i) => v === b[i]);
       const isOpt = eq(codes, entry.main) || (entry.alt && eq(codes, entry.alt));
 
-      coState.success++;
-      coState.streak++;
-      appData.stats.coSuccess++;
-      if (coState.streak > appData.stats.bestStreak) appData.stats.bestStreak = coState.streak;
-      if (isOpt) rec.optimal++; else rec.valid++;
-      saveData();
+      tr.ok++; tr.streak++;
+      store.stats[rKey].s++;
+      store.stats.byDouble[targetDouble].s++;
 
-      showCoFeedback(
-        'success',
-        isOpt ? 'Optimal' : 'Valide (Alternative)',
-        isOpt ? `${target} réussi : ${codes.join(' - ')}.` : `Valide (${codes.join(' - ')}). Route optimale : ${entry.main.join(' - ')}.`,
-        entry.note || ''
-      );
-      highlightBoard(codes);
-      updateCheckoutUI();
-
-      if (coState.missEnabled && !coState.isMissTurn && entry.main.length >= 2) {
-        const first = parseDart(entry.main[0]);
-        if (first && first.mult === 'T') {
-          const rem = target - first.num;
-          if (CHECKOUT_TABLE[rem] && CHECKOUT_TABLE[rem].main.length <= 2) {
-            coState.pendingMiss = {
-              score: rem,
-              msg: `MODE RATÉ : Sur ${target}, votre ${first.code} tombe en S${first.num}. Finissez ${rem} en 2 fléchettes.`
-            };
-          }
-        }
+      if (isOpt) {
+        scRec.opt++;
+        updateElo(12);
+        showTrFeedback('success', '3. Optimale (Route Pro)', `${tr.target} validé : ${codes.join(' - ')} (${(elapsed / 1000).toFixed(1)} s).`, getTacticalNote(tr.target));
+      } else {
+        scRec.sub++;
+        updateElo(4);
+        showTrFeedback('subopt', '2. Légale mais sous-optimale', `Valide (${codes.join(' - ')}). Route pro recommandée : ${entry.main.join(' - ')}.`, getTacticalNote(tr.target));
       }
+      highlightBoard(codes);
+      updateTrUI();
     }
 
-    function showCoFeedback(type, title, detail, note = '') {
-      const box = document.getElementById('coFeedback');
+    function showTrFeedback(type, title, detail, note = '') {
+      const box = document.getElementById('trFeedback');
       box.className = `feedback-bar show ${type}`;
       const ic = type === 'success' ? ICONS.check : type === 'error' ? ICONS.cross : '';
-      document.getElementById('coFeedbackTitle').innerHTML = `${ic}<span>${title}</span>`;
-      document.getElementById('coFeedbackDetail').textContent = detail;
-      const nEl = document.getElementById('coTacticalNote');
-      if (note) { nEl.textContent = note; nEl.style.display = 'block'; } else nEl.style.display = 'none';
-      const isFav = appData.favorites.includes(coState.target);
-      document.getElementById('coFavFromFeedback').innerHTML = isFav ? `${ICONS.starFill}<span>Favori</span>` : `${ICONS.star}<span>À réviser</span>`;
+      document.getElementById('trFeedbackTitle').innerHTML = `${ic}<span>${title}</span>`;
+      document.getElementById('trFeedbackDetail').textContent = detail;
+      document.getElementById('trFeedbackNote').textContent = note;
     }
 
-    function toggleFavorite(score) {
-      const i = appData.favorites.indexOf(score);
-      if (i === -1) appData.favorites.push(score); else appData.favorites.splice(i, 1);
-      saveData();
-      updateCheckoutUI();
-    }
-
-    /* ==========================================================================
-       8. ONGLET 2 : SEGMENTS (VALEURS DES CELLULES)
-       ========================================================================== */
-    const segState = {
-      mode: 'all',
-      current: null,
-      startTime: 0,
-      streak: 0, attempts: 0, success: 0, totalTimeMs: 0
-    };
-
-    function buildSegmentPool(mode) {
-      const pool = [];
-      const add = (mult, num) => {
-        if (mult === 'DB') { pool.push({ code: 'DB', label: 'BULL', value: 50, decomp: 'Bull = 50' }); return; }
-        if (mult === '25') { pool.push({ code: '25', label: 'DEMI-BULL', value: 25, decomp: 'Demi-Bull = 25' }); return; }
-        const mVal = mult === 'T' ? 3 : mult === 'D' ? 2 : 1;
-        const name = mult === 'T' ? 'TRIPLE' : mult === 'D' ? 'DOUBLE' : 'SIMPLE';
-        pool.push({ code: `${mult}${num}`, label: `${name} ${num}`, value: mVal * num, decomp: `${mVal} × ${num} = ${mVal * num}` });
-      };
-
-      if (mode === 'triples') {
-        for (let n = 1; n <= 20; n++) add('T', n);
-      } else if (mode === 'doubles') {
-        for (let n = 1; n <= 20; n++) add('D', n);
-        add('DB');
-      } else if (mode === 'hard') {
-        [11, 12, 13, 14, 15, 16, 17, 18, 19].forEach(n => { add('T', n); add('D', n); });
-      } else {
-        for (let n = 1; n <= 20; n++) { add('S', n); add('D', n); add('T', n); }
-        add('25'); add('DB');
-      }
-      return pool;
-    }
-
-    function nextSegmentQuestion() {
-      const pool = buildSegmentPool(segState.mode);
-      let next = pool[Math.floor(Math.random() * pool.length)];
-      if (segState.current && pool.length > 1 && next.code === segState.current.code) {
-        next = pool[(pool.indexOf(next) + 1) % pool.length];
-      }
-      segState.current = next;
-      segState.startTime = performance.now();
-      document.getElementById('segPromptName').textContent = next.label;
-      document.getElementById('segPromptCode').textContent = next.code;
-      document.getElementById('segAnswerInput').value = '';
-    }
-
-    function validateSegment() {
-      const inp = document.getElementById('segAnswerInput');
-      const val = parseInt(inp.value, 10);
-      if (isNaN(val) || !segState.current) return;
-
-      const elapsed = performance.now() - segState.startTime;
-      const cur = segState.current;
-      segState.attempts++;
-      segState.totalTimeMs += elapsed;
-      appData.stats.segAttempts++;
-      appData.stats.segTotalTimeMs += elapsed;
-
-      if (!appData.stats.bySegment[cur.code]) {
-        appData.stats.bySegment[cur.code] = { attempts: 0, errors: 0, totalTimeMs: 0, label: cur.label, value: cur.value };
-      }
-      const rec = appData.stats.bySegment[cur.code];
-      rec.attempts++;
-      rec.totalTimeMs += elapsed;
-
-      const fb = document.getElementById('segFeedback');
-      const ft = document.getElementById('segFeedbackTitle');
-      const fd = document.getElementById('segFeedbackDetail');
-
-      if (val === cur.value) {
-        segState.success++;
-        segState.streak++;
-        appData.stats.segSuccess++;
-        fb.className = 'feedback-bar show success';
-        ft.innerHTML = `${ICONS.check}<span>Exact (${(elapsed / 1000).toFixed(1)} s)</span>`;
-        fd.textContent = cur.decomp;
-      } else {
-        segState.streak = 0;
-        rec.errors++;
-        fb.className = 'feedback-bar show error';
-        ft.innerHTML = `${ICONS.cross}<span>Faux — Saisi : ${val}</span>`;
-        fd.textContent = cur.decomp;
-      }
-
-      saveData();
-      document.getElementById('segStreak').textContent = segState.streak;
-      document.getElementById('segCount').textContent = segState.attempts;
-      document.getElementById('segAccuracy').textContent = `${Math.round((segState.success / segState.attempts) * 100)}%`;
-      document.getElementById('segAvgTime').textContent = `${(segState.totalTimeMs / segState.attempts / 1000).toFixed(1)} s`;
-
-      nextSegmentQuestion();
+    function syncInputModeVisibility() {
+      const mobile = window.innerWidth <= 920;
+      const kp = document.getElementById('trKeypadWrap');
+      const bd = document.getElementById('trBoardColumn');
+      if (!mobile) { kp.classList.remove('mobile-hidden'); bd.classList.remove('mobile-hidden'); return; }
+      kp.classList.toggle('mobile-hidden', tr.inputMode !== 'keypad');
+      bd.classList.toggle('mobile-hidden', tr.inputMode !== 'board');
     }
 
     /* ==========================================================================
-       9. ONGLET 3 : CALCUL MENTAL + POP-UP CONFINÉE
+       7. MODULE 2 : TABLEAU (2–170 + 7 BOGEYS)
        ========================================================================== */
-    const chState = {
-      subMode: 'add',
-      diff: 'medium',
-      waiting: true,
-      darts: [],
-      startScore: 501,
-      darts501: 0,
-      isPeeking501: false,
-      expected: 0,
-      turnTotal: 0,
-      isBust: false,
-      startTime: 0,
-      timerInterval: null,
-      streak: 0, attempts: 0, success: 0, totalTimeMs: 0
-    };
-
-    function genDart(diff) {
-      if (diff === 'easy') {
-        const r = Math.random();
-        if (r < 0.65) return parseDart(`S${Math.floor(Math.random() * 20) + 1}`);
-        return parseDart(`T${[20, 19, 18][Math.floor(Math.random() * 3)]}`);
-      }
-      if (diff === 'medium') {
-        const r = Math.random(), n = Math.floor(Math.random() * 20) + 1;
-        return parseDart(`${r < 0.45 ? 'S' : r < 0.72 ? 'D' : 'T'}${n}`);
-      }
-      const r = Math.random();
-      if (r < 0.08) return parseDart('25');
-      if (r < 0.14) return parseDart('DB');
-      const high = [20, 19, 18, 17, 16, 15, 14, 13, 12, 11];
-      const n = high[Math.floor(Math.random() * high.length)];
-      return parseDart(`${r < 0.60 ? 'T' : r < 0.82 ? 'D' : 'S'}${n}`);
-    }
-
-    function showChalkerPopup() {
-      clearInterval(chState.timerInterval);
-      chState.waiting = true;
-      document.getElementById('chTimerDisplay').textContent = '0.0 s';
-      const modeLabel = chState.subMode === 'add' ? 'ADDITION' : chState.subMode === 'sub' ? 'SOUSTRACTION' : '501 CONTINU';
-      const diffLabel = chState.diff === 'easy' ? 'FACILE' : chState.diff === 'medium' ? 'MOYEN' : 'DIFFICILE';
-      document.getElementById('chPopupMeta').textContent = `${modeLabel} · ${diffLabel}`;
-      document.getElementById('chOverlay').classList.add('show');
-    }
-
-    function startChalkerQuestion(keep501 = false) {
-      chState.waiting = false;
-      chState.isPeeking501 = false;
-      document.getElementById('chOverlay').classList.remove('show');
-
-      const d1 = genDart(chState.diff), d2 = genDart(chState.diff), d3 = genDart(chState.diff);
-      chState.darts = [d1, d2, d3];
-      chState.turnTotal = d1.value + d2.value + d3.value;
-
-      const label = document.getElementById('chQuestionLabel');
-      const startBlk = document.getElementById('chStartScoreBlock');
-      const hideBtn = document.getElementById('chHide501Btn');
-      const cnt501 = document.getElementById('ch501DartsCounter');
-
-      hideBtn.style.display = chState.subMode === '501' ? 'inline-flex' : 'none';
-      cnt501.style.display = chState.subMode === '501' ? 'inline' : 'none';
-
-      if (chState.subMode === 'add') {
-        label.textContent = 'Addition — Total de cette volée :';
-        startBlk.style.display = 'none';
-        chState.expected = chState.turnTotal;
-        chState.isBust = false;
-      } else {
-        if (chState.subMode === 'sub') {
-          chState.startScore = Math.floor(Math.random() * 322) + 180;
-          label.textContent = 'Soustraction — Score restant après cette volée :';
-        } else {
-          if (!keep501 || chState.startScore <= 0) { chState.startScore = 501; chState.darts501 = 0; }
-          label.textContent = '501 Continu — Nouveau score restant (si Bust, saisir le score précédent) :';
-        }
-        startBlk.style.display = 'block';
-        const rem = chState.startScore - chState.turnTotal;
-        if (rem < 0 || rem === 1) { chState.isBust = true; chState.expected = chState.startScore; }
-        else { chState.isBust = false; chState.expected = rem; }
-        update501UI();
-      }
-
-      document.getElementById('chDartBadges').innerHTML = chState.darts.map(d => {
-        const cls = d.mult === 'T' ? 'triple' : d.mult === 'D' ? 'double' : '';
-        return `<span class="dart-chip tabular ${cls}">${d.code}</span>`;
-      }).join('');
-
-      document.getElementById('chAnswerInput').value = '';
-      chState.startTime = performance.now();
-      clearInterval(chState.timerInterval);
-      chState.timerInterval = setInterval(() => {
-        document.getElementById('chTimerDisplay').textContent = `${((performance.now() - chState.startTime) / 1000).toFixed(1)} s`;
-      }, 100);
-    }
-
-    function update501UI() {
-      const el = document.getElementById('chStartScore');
-      const peek = document.getElementById('chPeek501Btn');
-      const hideBtn = document.getElementById('chHide501Btn');
-      hideBtn.classList.toggle('btn-active', appData.hide501Rem);
-      hideBtn.innerHTML = appData.hide501Rem ? `${ICONS.eyeOff}<span>501 masqué</span>` : `${ICONS.eye}<span>Masquer</span>`;
-      const mask = chState.subMode === '501' && appData.hide501Rem && chState.darts501 > 0 && !chState.isPeeking501;
-      el.textContent = mask ? '???' : chState.startScore;
-      el.style.color = mask ? 'var(--red)' : 'var(--text)';
-      peek.style.display = (chState.subMode === '501' && appData.hide501Rem && chState.darts501 > 0) ? 'inline-flex' : 'none';
-      document.getElementById('ch501DartsCounter').textContent = `${chState.darts501} fléch.`;
-    }
-
-    function validateChalker() {
-      if (chState.waiting) return;
-      const val = parseInt(document.getElementById('chAnswerInput').value, 10);
-      if (isNaN(val)) return;
-
-      const elapsed = performance.now() - chState.startTime;
-      clearInterval(chState.timerInterval);
-
-      chState.attempts++;
-      chState.totalTimeMs += elapsed;
-      appData.stats.chAttempts++;
-      appData.stats.chTotalTimeMs += elapsed;
-
-      const decomp = chState.darts.map(d => `${d.code}(${d.value})`).join(' + ') + ` = ${chState.turnTotal}`;
-      const fb = document.getElementById('chFeedback');
-      const ft = document.getElementById('chFeedbackTitle');
-      const fd = document.getElementById('chFeedbackDetail');
-
-      if (val === chState.expected) {
-        chState.success++;
-        chState.streak++;
-        appData.stats.chSuccess++;
-        if (chState.streak > appData.stats.bestStreak) appData.stats.bestStreak = chState.streak;
-        fb.className = 'feedback-bar show success';
-        ft.innerHTML = `${ICONS.check}<span>Exact (${(elapsed / 1000).toFixed(1)} s)${chState.isBust ? ' · Bust' : ''}</span>`;
-        fd.textContent = chState.subMode === 'add' ? decomp : `${chState.startScore} - ${chState.turnTotal} = ${chState.expected}`;
-      } else {
-        chState.streak = 0;
-        fb.className = 'feedback-bar show error';
-        ft.innerHTML = `${ICONS.cross}<span>Faux — Saisi : ${val} · Attendu : ${chState.expected}</span>`;
-        fd.textContent = chState.subMode === 'add' ? decomp : `${decomp} | ${chState.startScore} - ${chState.turnTotal} = ${chState.expected}`;
-      }
-
-      saveData();
-      document.getElementById('chStreak').textContent = chState.streak;
-      document.getElementById('chCount').textContent = chState.attempts;
-      document.getElementById('chAccuracy').textContent = `${Math.round((chState.success / chState.attempts) * 100)}%`;
-      document.getElementById('chAvgTime').textContent = `${(chState.totalTimeMs / chState.attempts / 1000).toFixed(1)} s`;
-
-      if (chState.subMode === '501') {
-        chState.darts501 += 3;
-        chState.startScore = chState.expected;
-        if (chState.startScore === 0) { chState.startScore = 501; chState.darts501 = 0; }
-      }
-      showChalkerPopup();
-    }
-
-    /* ==========================================================================
-       10. ONGLET 4 : TABLE DES CHECKOUTS
-       ========================================================================== */
-    let tblRange = 'all';
-
-    function getMastery(score) {
-      const r = appData.stats.byCheckout[score];
-      if (!r || r.attempts === 0) return { cls: 'status-none', label: 'Non tenté' };
-      const rate = (r.optimal + r.valid) / r.attempts;
-      if (r.attempts >= 2 && rate >= 0.75) return { cls: 'status-mastered', label: 'Maîtrisé' };
-      return { cls: 'status-work', label: 'À travailler' };
-    }
-
+    let tblFilter = 'all';
     function renderTable() {
-      const q = document.getElementById('tblSearchInput').value.trim().toUpperCase();
-      const scores = Object.keys(CHECKOUT_TABLE).map(Number).sort((a, b) => b - a);
-      const tbody = document.getElementById('checkoutTableBody');
+      const q = document.getElementById('tblSearch').value.trim().toUpperCase();
+      const tbody = document.getElementById('tblBody');
       tbody.innerHTML = '';
       let count = 0;
 
-      scores.forEach(s => {
-        const e = CHECKOUT_TABLE[s];
-        const isFav = appData.favorites.includes(s);
-        if (tblRange === 'fav' && !isFav) return;
-        if (tblRange !== 'all' && tblRange !== 'fav' && getRangeKey(s) !== tblRange) return;
-        if (q) {
-          const hay = `${s} ${e.main.join(' ')} ${e.alt ? e.alt.join(' ') : ''}`.toUpperCase();
-          if (!hay.includes(q)) return;
-        }
+      for (let s = 170; s >= 2; s--) {
+        const isBogey = BOGEYS.has(s);
+        if (tblFilter === 'bogey' && !isBogey) continue;
+        if (tblFilter === '2-60' && s > 60) continue;
+        if (tblFilter === '61-100' && (s < 61 || s > 100)) continue;
+        if (tblFilter === '101-170' && s < 101) continue;
+
+        const e = CHECKOUT_DB[s];
+        const hay = isBogey ? `${s} BOGEY IMPOSSIBLE` : `${s} ${e.main.join(' ')} ${e.alt ? e.alt.join(' ') : ''}`.toUpperCase();
+        if (q && !hay.includes(q)) continue;
+
         count++;
-        const m = getMastery(s);
-        const tr = document.createElement('tr');
-        tr.innerHTML = `
-          <td><button class="star-btn ${isFav ? 'starred' : ''}" data-s="${s}">${isFav ? ICONS.starFill : ICONS.star}</button></td>
-          <td class="tabular" style="font-weight:800; color:var(--red);">${s}</td>
-          <td class="tabular" style="font-weight:700;">${e.main.join(' - ')}</td>
-          <td class="tabular" style="color:var(--muted);">${e.alt ? e.alt.join(' - ') : '—'}</td>
-          <td><span class="status-tag ${m.cls}">${m.label}</span></td>
-          <td><button class="btn btn-sm" data-play="${s}">Jouer</button></td>
+        const st = store.stats.byScore[s];
+        const stTxt = st && st.a > 0 ? `${Math.round(((st.opt + st.sub) / st.a) * 100)}% (${st.a})` : '—';
+        const trEl = document.createElement('tr');
+        trEl.innerHTML = `
+          <td class="tabular" style="font-weight:800; color:${isBogey ? 'var(--muted)' : 'var(--red)'};">${s}</td>
+          <td class="tabular" style="font-weight:700;">${isBogey ? '<span class="tag tag-red">BOGEY</span>' : e.main.join(' - ')}</td>
+          <td class="tabular" style="color:var(--muted);">${!isBogey && e.alt ? e.alt.join(' - ') : '—'}</td>
+          <td style="font-size:12px; color:var(--muted);">${getTacticalNote(s)}</td>
+          <td class="tabular" style="font-size:12px;">${stTxt}</td>
+          <td>${isBogey ? '—' : `<button class="btn btn-sm" data-play="${s}">S'entraîner</button>`}</td>
         `;
-        tr.querySelector('.star-btn').addEventListener('click', () => { toggleFavorite(s); renderTable(); });
-        tr.querySelector('[data-play]').addEventListener('click', () => { switchTab('checkout'); pickNextCheckout(s); });
-        tbody.appendChild(tr);
-      });
-      document.getElementById('tblCountLabel').textContent = `${count} finish${count > 1 ? 'es' : ''}`;
-    }
-
-    /* ==========================================================================
-       11. ONGLET 5 : STATISTIQUES
-       ========================================================================== */
-    let statsSort = { key: 'errors', dir: -1 };
-
-    function renderStats() {
-      const s = appData.stats;
-      const pct = (a, b) => b > 0 ? `${Math.round((a / b) * 100)}%` : '0%';
-      document.getElementById('stCoRate').textContent = pct(s.coSuccess, s.coAttempts);
-      document.getElementById('stCoTotals').textContent = `${s.coSuccess} / ${s.coAttempts}`;
-      document.getElementById('stSegRate').textContent = pct(s.segSuccess, s.segAttempts);
-      document.getElementById('stSegTotals').textContent = `${s.segSuccess} / ${s.segAttempts}`;
-      document.getElementById('stChRate').textContent = pct(s.chSuccess, s.chAttempts);
-      document.getElementById('stChTotals').textContent = `${s.chSuccess} / ${s.chAttempts}`;
-      document.getElementById('stAvgTime').textContent = s.chAttempts > 0 ? `${(s.chTotalTimeMs / s.chAttempts / 1000).toFixed(1)} s` : '—';
-      document.getElementById('stBestStreak').textContent = `Record : ${s.bestStreak}`;
-
-      // Tableau par combinaison Checkout
-      const q = document.getElementById('stCoSearch').value.trim();
-      const rows = Object.entries(s.byCheckout || {})
-        .map(([sc, r]) => ({
-          score: Number(sc),
-          attempts: r.attempts || 0,
-          optimal: r.optimal || 0,
-          valid: r.valid || 0,
-          errors: r.errors || 0,
-          avgTime: r.attempts > 0 ? r.totalTimeMs / r.attempts / 1000 : 0
-        }))
-        .filter(r => r.attempts > 0 && CHECKOUT_TABLE[r.score] && (!q || String(r.score).includes(q)))
-        .sort((a, b) => (a[statsSort.key] - b[statsSort.key]) * statsSort.dir);
-
-      const coBody = document.getElementById('stCoTableBody');
-      if (!rows.length) {
-        coBody.innerHTML = '<tr><td colspan="8" style="text-align:center; color:var(--muted); padding:16px;">Aucune combinaison enregistrée.</td></tr>';
-      } else {
-        coBody.innerHTML = rows.map(r => `
-          <tr>
-            <td class="tabular" style="font-weight:800; color:var(--red);">${r.score}</td>
-            <td class="tabular">${CHECKOUT_TABLE[r.score].main.join(' - ')}</td>
-            <td class="tabular">${r.attempts}</td>
-            <td class="tabular" style="color:var(--green); font-weight:700;">${r.optimal}</td>
-            <td class="tabular">${r.valid}</td>
-            <td class="tabular" style="color:var(--red); font-weight:700;">${r.errors}</td>
-            <td class="tabular">${r.avgTime.toFixed(1)} s</td>
-            <td><button class="btn btn-sm" data-train="${r.score}">Jouer</button></td>
-          </tr>
-        `).join('');
-        coBody.querySelectorAll('[data-train]').forEach(b => {
-          b.addEventListener('click', () => { switchTab('checkout'); pickNextCheckout(Number(b.dataset.train)); });
+        const btn = trEl.querySelector('[data-play]');
+        if (btn) btn.addEventListener('click', () => {
+          tr.mode = 'checkout';
+          switchMainTab('trainer');
+          pickQuestion(s);
         });
+        tbody.appendChild(trEl);
       }
-
-      // Segments les plus ratés
-      const segRows = Object.entries(s.bySegment || {})
-        .map(([code, r]) => ({ code, ...r, avg: r.attempts > 0 ? r.totalTimeMs / r.attempts / 1000 : 0 }))
-        .filter(r => r.errors > 0)
-        .sort((a, b) => b.errors - a.errors);
-
-      const segBody = document.getElementById('stSegTableBody');
-      if (!segRows.length) {
-        segBody.innerHTML = '<tr><td colspan="5" style="text-align:center; color:var(--muted); padding:16px;">Aucune erreur enregistrée sur les segments.</td></tr>';
-      } else {
-        segBody.innerHTML = segRows.slice(0, 20).map(r => `
-          <tr>
-            <td style="font-weight:700;">${r.label} <span style="color:var(--muted);">(${r.code})</span></td>
-            <td class="tabular" style="font-weight:700;">${r.value}</td>
-            <td class="tabular">${r.attempts}</td>
-            <td class="tabular" style="color:var(--red); font-weight:800;">${r.errors}</td>
-            <td class="tabular">${r.avg.toFixed(1)} s</td>
-          </tr>
-        `).join('');
-      }
+      document.getElementById('tblCount').textContent = `${count} score${count > 1 ? 's' : ''}`;
     }
 
     /* ==========================================================================
-       12. INITIALISATION & ÉVÉNEMENTS
+       8. MODULE 5B : BOGEY QUIZ (150–170)
        ========================================================================== */
-    function init() {
-      applyTheme(appData.theme);
-      verifyCheckoutTable();
-      buildDartboard();
+    const bq = { score: 169, streak: 0, att: 0, ok: 0, ms: 0, t0: 0 };
+    function nextBogeyQuiz() {
+      bq.score = Math.floor(Math.random() * 21) + 150;
+      bq.t0 = performance.now();
+      document.getElementById('bqScore').textContent = bq.score;
+      document.getElementById('bqBest').textContent = store.bqBest;
+    }
+    function answerBogeyQuiz(userSaysFinishable) {
+      const dt = performance.now() - bq.t0;
+      const isFinishable = !BOGEYS.has(bq.score);
+      bq.att++; bq.ms += dt;
+      const fb = document.getElementById('bqFeedback');
+      const ft = document.getElementById('bqFbTitle');
+      const fd = document.getElementById('bqFbDetail');
+      if (userSaysFinishable === isFinishable) {
+        bq.ok++; bq.streak++;
+        if (bq.streak > store.bqBest) { store.bqBest = bq.streak; saveStore(); }
+        fb.className = 'feedback-bar show success';
+        ft.innerHTML = `${ICONS.check}<span>Exact (${(dt / 1000).toFixed(1)} s)</span>`;
+      } else {
+        bq.streak = 0;
+        fb.className = 'feedback-bar show error';
+        ft.innerHTML = `${ICONS.cross}<span>Faux</span>`;
+      }
+      fd.textContent = isFinishable ? `${bq.score} est finissable : ${CHECKOUT_DB[bq.score].main.join(' - ')}.` : `${bq.score} est un score Bogey (impossible en 3 fléchettes).`;
+      document.getElementById('bqStreak').textContent = bq.streak;
+      document.getElementById('bqBest').textContent = store.bqBest;
+      document.getElementById('bqAcc').textContent = `${Math.round((bq.ok / bq.att) * 100)}%`;
+      document.getElementById('bqTime').textContent = `${(bq.ms / bq.att / 1000).toFixed(1)} s`;
+      nextBogeyQuiz();
+    }
 
-      // Pavé 1–20 Checkout
-      const grid = document.getElementById('coNumGrid');
+    /* ==========================================================================
+       9. MODULE 6 : CALCUL MENTAL (BOARD MATHS + SPEED COUNTDOWN, POP-UP CONFINÉE)
+       ========================================================================== */
+    const math = { sub: 'board', waiting: true, expected: 0, score501: 501, decomp: '', t0: 0, timer: null, streak: 0, att: 0, ok: 0, ms: 0 };
+
+    function showMathPopup() {
+      clearInterval(math.timer);
+      math.waiting = true;
+      document.getElementById('mathTimer').textContent = '0.0 s';
+      document.getElementById('mathPopKicker').textContent = math.sub === 'board' ? 'BOARD MATHS (SEGMENTS)' : 'SPEED COUNTDOWN (501)';
+      document.getElementById('mathModeLabel').textContent = math.sub === 'board' ? 'BOARD MATHS' : 'SPEED COUNTDOWN 501';
+      document.getElementById('mathOverlay').classList.add('show');
+    }
+
+    function startMathQuestion() {
+      math.waiting = false;
+      document.getElementById('mathOverlay').classList.remove('show');
+      document.getElementById('mathInput').value = '';
+      const area = document.getElementById('mathPromptArea');
+
+      if (math.sub === 'board') {
+        const mults = ['S', 'D', 'T'];
+        const m = mults[Math.floor(Math.random() * 3)];
+        const n = Math.floor(Math.random() * 20) + 1;
+        const mv = m === 'T' ? 3 : m === 'D' ? 2 : 1;
+        const lbl = m === 'T' ? 'TRIPLE' : m === 'D' ? 'DOUBLE' : 'SIMPLE';
+        math.expected = n * mv;
+        math.decomp = `${mv} × ${n} = ${math.expected}`;
+        document.getElementById('mathPromptLabel').textContent = 'Combien vaut ce segment ?';
+        area.innerHTML = `<div style="font-size:40px; font-weight:800; line-height:1;">${lbl} ${n} <span style="font-size:16px; color:var(--red);">(${m}${n})</span></div>`;
+      } else {
+        if (math.score501 <= 0) math.score501 = 501;
+        const rnd = () => {
+          const m = Math.random() < 0.45 ? 'S' : Math.random() < 0.72 ? 'D' : 'T';
+          return parseDart(`${m}${Math.floor(Math.random() * 20) + 1}`);
+        };
+        const ds = [rnd(), rnd(), rnd()];
+        const tot = ds[0].value + ds[1].value + ds[2].value;
+        const rem = math.score501 - tot;
+        const bust = rem < 0 || rem === 1;
+        math.expected = bust ? math.score501 : rem;
+        math.decomp = `${ds.map(d => `${d.code}(${d.value})`).join(' + ')} = ${tot} → ${bust ? 'Bust' : rem}`;
+        document.getElementById('mathPromptLabel').textContent = 'Score restant après cette volée (si Bust, saisir le score actuel) :';
+        area.innerHTML = `
+          <div style="font-size:34px; font-weight:800; line-height:1;" class="tabular">Score : ${math.score501}</div>
+          <div class="dart-chips">${ds.map(d => `<span class="dart-chip tabular ${d.mult === 'T' ? 'triple' : d.mult === 'D' ? 'double' : ''}">${d.code}</span>`).join('')}</div>
+        `;
+      }
+
+      math.t0 = performance.now();
+      clearInterval(math.timer);
+      math.timer = setInterval(() => {
+        document.getElementById('mathTimer').textContent = `${((performance.now() - math.t0) / 1000).toFixed(1)} s`;
+      }, 100);
+    }
+
+    function validateMath() {
+      if (math.waiting) return;
+      const val = parseInt(document.getElementById('mathInput').value, 10);
+      if (isNaN(val)) return;
+      clearInterval(math.timer);
+      const dt = performance.now() - math.t0;
+      math.att++; math.ms += dt;
+
+      const fb = document.getElementById('mathFeedback');
+      const ft = document.getElementById('mathFbTitle');
+      const fd = document.getElementById('mathFbDetail');
+      if (val === math.expected) {
+        math.ok++; math.streak++;
+        fb.className = 'feedback-bar show success';
+        ft.innerHTML = `${ICONS.check}<span>Exact (${(dt / 1000).toFixed(1)} s)</span>`;
+      } else {
+        math.streak = 0;
+        fb.className = 'feedback-bar show error';
+        ft.innerHTML = `${ICONS.cross}<span>Faux — Attendu : ${math.expected}</span>`;
+      }
+      fd.textContent = math.decomp;
+
+      if (math.sub === 'countdown') {
+        math.score501 = math.expected;
+        if (math.score501 === 0) math.score501 = 501;
+      }
+
+      document.getElementById('mStreak').textContent = math.streak;
+      document.getElementById('mCount').textContent = math.att;
+      document.getElementById('mAcc').textContent = `${Math.round((math.ok / math.att) * 100)}%`;
+      document.getElementById('mAvg').textContent = `${(math.ms / math.att / 1000).toFixed(1)} s`;
+      showMathPopup();
+    }
+
+    /* ==========================================================================
+       10. MODULE 7 : ROUTINES SUR VRAIE CIBLE
+       ========================================================================== */
+    const b27 = { score: 27, step: 1, hits: 0, over: false };
+    const atc = { mode: 'S', idx: 0, darts: 0, hits: 0, done: false };
+    const c121 = { target: 121, tries: 0 };
+
+    function logRoutine(name, result) {
+      store.stats.routines.unshift({ date: new Date().toLocaleDateString('fr-FR'), name, result });
+      if (store.stats.routines.length > 30) store.stats.routines.pop();
+      saveStore();
+      renderRoutineHistory();
+    }
+
+    function renderRoutineHistory() {
+      const tb = document.getElementById('rtHistoryBody');
+      if (!store.stats.routines.length) {
+        tb.innerHTML = '<tr><td colspan="3" style="text-align:center; color:var(--muted);">Aucun historique enregistré.</td></tr>';
+        return;
+      }
+      tb.innerHTML = store.stats.routines.map(r => `<tr><td class="tabular">${r.date}</td><td style="font-weight:700;">${r.name}</td><td class="tabular">${r.result}</td></tr>`).join('');
+    }
+
+    function updateB27UI() {
+      const val = b27.step * 2;
+      document.getElementById('b27Score').textContent = b27.score;
+      document.getElementById('b27Target').textContent = b27.over ? 'FIN' : `D${b27.step}`;
+      document.getElementById('b27TargetLbl').textContent = `D${b27.step}`;
+      document.getElementById('b27ValLbl').textContent = val;
+      document.querySelectorAll('.b27v').forEach(el => el.textContent = val);
+      document.getElementById('b27Hits').textContent = b27.hits;
+      document.getElementById('b27Best').textContent = store.b27Best !== null ? store.b27Best : '—';
+    }
+
+    function playB27(hits) {
+      if (b27.over) return;
+      const val = b27.step * 2;
+      if (hits === 0) b27.score -= val;
+      else { b27.score += hits * val; b27.hits += hits; }
+      if (b27.score <= 0) {
+        b27.over = true;
+        document.getElementById('b27Status').textContent = `Partie terminée à D${b27.step} (score <= 0).`;
+        logRoutine("Bob's 27", `Échec à D${b27.step} (${b27.hits} touches)`);
+      } else if (b27.step >= 20) {
+        b27.over = true;
+        if (store.b27Best === null || b27.score > store.b27Best) store.b27Best = b27.score;
+        document.getElementById('b27Status').textContent = `Terminé ! Score final : ${b27.score}.`;
+        logRoutine("Bob's 27", `Score ${b27.score} (${b27.hits} touches)`);
+      } else {
+        b27.step++;
+        document.getElementById('b27Status').textContent = '';
+      }
+      updateB27UI();
+    }
+
+    function updateAtcUI() {
+      const lbl = atc.idx < 20 ? `${atc.mode}${atc.idx + 1}` : 'Bull';
+      document.getElementById('atcTarget').textContent = atc.done ? 'FIN' : lbl;
+      document.getElementById('atcProg').textContent = `${atc.hits} / 21`;
+      document.getElementById('atcDarts').textContent = atc.darts;
+      document.getElementById('atcRate').textContent = atc.darts > 0 ? `${Math.round((atc.hits / atc.darts) * 100)}%` : '0%';
+    }
+
+    function updateC121UI() {
+      document.getElementById('c121Target').textContent = c121.target;
+      document.getElementById('c121Route').textContent = CHECKOUT_DB[c121.target] ? CHECKOUT_DB[c121.target].main.join(' - ') : '—';
+      document.getElementById('c121Tries').textContent = c121.tries;
+      document.getElementById('c121Best').textContent = store.c121Best;
+    }
+
+    /* ==========================================================================
+       11. MODULE 8 : WEAK SPOT & STATISTIQUES + HEATMAP SVG
+       ========================================================================== */
+    function renderStats() {
+      const s = store.stats;
+      const pct = (o) => o.a > 0 ? `${Math.round((o.s / o.a) * 100)}%` : '0%';
+      document.getElementById('stElo').textContent = store.elo;
+      document.getElementById('stR1').textContent = pct(s.r1);
+      document.getElementById('stR2').textContent = pct(s.r2);
+      document.getElementById('stR3').textContent = pct(s.r3);
+
+      const rows = Object.entries(s.byScore)
+        .map(([sc, r]) => ({ sc: Number(sc), ...r, avg: r.a > 0 ? r.ms / r.a / 1000 : 0 }))
+        .filter(r => r.a > 0 && CHECKOUT_DB[r.sc])
+        .sort((a, b) => (b.err - a.err) || (b.avg - a.avg));
+
+      const tb = document.getElementById('stWeakBody');
+      if (!rows.length) {
+        tb.innerHTML = '<tr><td colspan="6" style="text-align:center; color:var(--muted); padding:16px;">Aucune donnée enregistrée.</td></tr>';
+      } else {
+        tb.innerHTML = rows.slice(0, 20).map(r => `
+          <tr>
+            <td class="tabular" style="font-weight:800; color:var(--red);">${r.sc}</td>
+            <td class="tabular">${CHECKOUT_DB[r.sc].main.join(' - ')}</td>
+            <td class="tabular">${r.a}</td>
+            <td class="tabular" style="color:var(--red); font-weight:700;">${r.err}</td>
+            <td class="tabular">${r.avg.toFixed(1)} s</td>
+            <td><button class="btn btn-sm" data-ws="${r.sc}">Jouer</button></td>
+          </tr>
+        `).join('');
+        tb.querySelectorAll('[data-ws]').forEach(b => b.addEventListener('click', () => {
+          tr.mode = 'checkout';
+          switchMainTab('trainer');
+          pickQuestion(Number(b.dataset.ws));
+        }));
+      }
+
+      buildDartboard('heatmapSvg', true);
+    }
+
+    /* ==========================================================================
+       12. NAVIGATION PRINCIPALE & INITIALISATION
+       ========================================================================== */
+    let activeTab = 'trainer';
+
+    function switchMainTab(tabId) {
+      activeTab = tabId;
+      stopPressureTimer();
+      clearInterval(math.timer);
+
+      const nav = document.getElementById('mainNavTabs');
+      nav.querySelectorAll('.slide-tab').forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+      moveIndicator(nav);
+
+      const showTrainer = ['trainer', 'miss', 'leave'].includes(tabId);
+      document.querySelectorAll('.tab-view').forEach(v => v.classList.remove('active'));
+
+      if (showTrainer) {
+        document.getElementById('tab-trainer').classList.add('active');
+        document.getElementById('trainerLevelBar').style.display = tabId === 'trainer' ? 'flex' : 'none';
+        tr.mode = tabId === 'miss' ? 'miss' : tabId === 'leave' ? 'leave' : (tr.level === 'weak' ? 'weak' : 'checkout');
+        pickQuestion();
+      } else {
+        document.getElementById(`tab-${tabId}`).classList.add('active');
+        if (tabId === 'table') renderTable();
+        if (tabId === 'pressure') nextBogeyQuiz();
+        if (tabId === 'math') showMathPopup();
+        if (tabId === 'routines') renderRoutineHistory();
+        if (tabId === 'stats') renderStats();
+      }
+      requestAnimationFrame(syncAllIndicators);
+    }
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      document.getElementById('metaThemeColor').setAttribute('content', theme === 'dark' ? '#0B0C0E' : '#FFFFFF');
+      document.getElementById('themeToggleBtn').innerHTML = theme === 'dark' ? `${ICONS.sun}<span>Clair</span>` : `${ICONS.moon}<span>Sombre</span>`;
+      store.theme = theme;
+      saveStore();
+    }
+
+    function init() {
+      applyTheme(store.theme);
+      verifyDB();
+      buildDartboard('dartboardSvg', false);
+
+      // Pavé 1-20
+      const g = document.getElementById('trNumGrid');
       for (let i = 1; i <= 20; i++) {
         const b = document.createElement('button');
         b.className = 'num-cell-btn tabular';
         b.textContent = i;
-        b.addEventListener('click', () => addCheckoutDart(`${coState.mult}${i}`));
-        grid.appendChild(b);
+        b.addEventListener('click', () => addDart(`${tr.mult}${i}`));
+        g.appendChild(b);
       }
 
-      // Navigation principale
-      document.querySelectorAll('#desktopNav .slide-tab, #mobileNav .slide-tab').forEach(b => {
-        b.addEventListener('click', () => switchTab(b.dataset.tab));
+      // Navigation 8 modules
+      document.querySelectorAll('#mainNavTabs .slide-tab').forEach(b => {
+        b.addEventListener('click', () => switchMainTab(b.dataset.tab));
       });
+      document.getElementById('themeToggleBtn').addEventListener('click', () => applyTheme(store.theme === 'dark' ? 'light' : 'dark'));
 
-      document.getElementById('themeToggleBtn').addEventListener('click', () => {
-        applyTheme(appData.theme === 'dark' ? 'light' : 'dark');
-      });
-
-      // Checkout : Plages coulissantes
-      document.querySelectorAll('#coRangeTabs .slide-tab').forEach(b => {
+      // Niveaux Checkout
+      document.querySelectorAll('#trLevelTabs .slide-tab').forEach(b => {
         b.addEventListener('click', () => {
-          document.querySelectorAll('#coRangeTabs .slide-tab').forEach(x => x.classList.remove('active'));
+          document.querySelectorAll('#trLevelTabs .slide-tab').forEach(x => x.classList.remove('active'));
           b.classList.add('active');
-          coState.range = b.dataset.range;
-          updateSlideIndicator(document.getElementById('coRangeTabs'));
-          pickNextCheckout();
+          tr.level = b.dataset.lvl;
+          tr.mode = tr.level === 'weak' ? 'weak' : 'checkout';
+          moveIndicator(document.getElementById('trLevelTabs'));
+          pickQuestion();
         });
       });
 
-      // Checkout : Mode saisie Pavé / Cible
-      document.querySelectorAll('#coInputModeTabs .slide-tab').forEach(b => {
+      // Mode saisie Pavé / Cible
+      document.querySelectorAll('#inputModeTabs .slide-tab').forEach(b => {
         b.addEventListener('click', () => {
-          document.querySelectorAll('#coInputModeTabs .slide-tab').forEach(x => x.classList.remove('active'));
+          document.querySelectorAll('#inputModeTabs .slide-tab').forEach(x => x.classList.remove('active'));
           b.classList.add('active');
-          coState.inputMode = b.dataset.mode;
-          updateSlideIndicator(document.getElementById('coInputModeTabs'));
-          updateCheckoutInputView();
+          tr.inputMode = b.dataset.mode;
+          moveIndicator(document.getElementById('inputModeTabs'));
+          syncInputModeVisibility();
         });
       });
 
-      // Checkout : Multiplicateurs Simple / Double / Triple
-      document.querySelectorAll('#coMultTabs .slide-tab').forEach(b => {
+      // Multiplicateurs S / D / T
+      document.querySelectorAll('#multTabs .slide-tab').forEach(b => {
         b.addEventListener('click', () => {
-          document.querySelectorAll('#coMultTabs .slide-tab').forEach(x => x.classList.remove('active'));
+          document.querySelectorAll('#multTabs .slide-tab').forEach(x => x.classList.remove('active'));
           b.classList.add('active');
-          coState.mult = b.dataset.mult;
-          const col = coState.mult === 'T' ? 'var(--red)' : coState.mult === 'D' ? 'var(--green)' : 'var(--text)';
-          updateSlideIndicator(document.getElementById('coMultTabs'), col);
+          tr.mult = b.dataset.mult;
+          const col = tr.mult === 'T' ? 'var(--red)' : tr.mult === 'D' ? 'var(--green)' : 'var(--text)';
+          moveIndicator(document.getElementById('multTabs'), col);
         });
       });
 
-      document.getElementById('coMissToggleBtn').addEventListener('click', (e) => {
-        coState.missEnabled = !coState.missEnabled;
-        e.currentTarget.classList.toggle('btn-active', coState.missEnabled);
-        e.currentTarget.textContent = `Mode Raté : ${coState.missEnabled ? 'On' : 'Off'}`;
-      });
+      // Boutons Tir
+      document.getElementById('trHideRemBtn').addEventListener('click', () => { store.hideRem = !store.hideRem; saveStore(); updateTrUI(); });
+      const pk = document.getElementById('trPeekBtn');
+      pk.addEventListener('mousedown', () => { tr.peeking = true; updateTrUI(); });
+      pk.addEventListener('mouseup', () => { tr.peeking = false; updateTrUI(); });
+      pk.addEventListener('touchstart', (e) => { e.preventDefault(); tr.peeking = true; updateTrUI(); });
+      pk.addEventListener('touchend', () => { tr.peeking = false; updateTrUI(); });
 
-      document.getElementById('coHideRemBtn').addEventListener('click', () => {
-        appData.hideCoRem = !appData.hideCoRem; saveData(); updateCheckoutUI();
-      });
-
-      const peekCo = document.getElementById('coPeekBtn');
-      const sCo = () => { coState.isPeeking = true; updateCheckoutUI(); };
-      const eCo = () => { coState.isPeeking = false; updateCheckoutUI(); };
-      peekCo.addEventListener('mousedown', sCo); peekCo.addEventListener('mouseup', eCo); peekCo.addEventListener('mouseleave', eCo);
-      peekCo.addEventListener('touchstart', (e) => { e.preventDefault(); sCo(); }); peekCo.addEventListener('touchend', eCo);
-
-      document.getElementById('coNewTargetBtn').addEventListener('click', () => pickNextCheckout());
-      document.getElementById('coStarBtn').addEventListener('click', () => toggleFavorite(coState.target));
-      document.getElementById('coFavFromFeedback').addEventListener('click', () => {
-        toggleFavorite(coState.target);
-        const isFav = appData.favorites.includes(coState.target);
-        document.getElementById('coFavFromFeedback').innerHTML = isFav ? `${ICONS.starFill}<span>Favori</span>` : `${ICONS.star}<span>À réviser</span>`;
-      });
-      document.getElementById('coHintBtn').addEventListener('click', () => {
-        const entry = CHECKOUT_TABLE[coState.target];
-        coState.hintLevel++;
-        if (coState.hintLevel === 1) {
-          showCoFeedback('info', 'Indice', `1re fléchette : ${entry.main[0]}`);
-          highlightBoard([entry.main[0]]);
-        } else {
-          showCoFeedback('info', 'Route optimale', entry.main.join(' - '), entry.note || '');
-          highlightBoard(entry.main);
+      document.getElementById('trNewBtn').addEventListener('click', () => pickQuestion());
+      document.getElementById('trNextBtn').addEventListener('click', () => pickQuestion());
+      document.getElementById('trNextAfterFb').addEventListener('click', () => pickQuestion());
+      document.getElementById('trHintBtn').addEventListener('click', () => {
+        if (tr.mode === 'leave') {
+          showTrFeedback('subopt', 'Indice placement', 'Visez un reste pair (32, 40, 24) ou un score <= 100 sans tomber dans un Bogey.');
+          return;
         }
-      });
-      document.getElementById('coNextAfterFeedback').addEventListener('click', () => {
-        if (coState.pendingMiss) { const m = coState.pendingMiss; coState.pendingMiss = null; pickNextCheckout(m.score, true, m.msg); }
-        else pickNextCheckout();
+        const e = CHECKOUT_DB[tr.target];
+        tr.hintLvl++;
+        if (tr.hintLvl === 1) { showTrFeedback('subopt', 'Indice', `1re fléchette : ${e.main[0]}`); highlightBoard([e.main[0]]); }
+        else { showTrFeedback('subopt', 'Route optimale', e.main.join(' - '), getTacticalNote(tr.target)); highlightBoard(e.main); }
       });
 
-      document.getElementById('key25').addEventListener('click', () => addCheckoutDart('25'));
-      document.getElementById('key50').addEventListener('click', () => addCheckoutDart('DB'));
-      document.getElementById('keyMiss').addEventListener('click', () => addCheckoutDart('0'));
-      document.getElementById('keyBackspace').addEventListener('click', () => {
-        coState.darts.pop();
-        document.getElementById('coTextInput').value = coState.darts.map(x => x.code).join(' ');
-        updateCheckoutUI(); highlightBoard(coState.darts.map(x => x.code));
+      document.getElementById('key25').addEventListener('click', () => addDart('25'));
+      document.getElementById('key50').addEventListener('click', () => addDart('Bull'));
+      document.getElementById('keyMiss').addEventListener('click', () => addDart('0'));
+      document.getElementById('keyBack').addEventListener('click', () => {
+        tr.darts.pop();
+        document.getElementById('trTextInput').value = tr.darts.map(x => x.code).join(' ');
+        updateTrUI(); highlightBoard(tr.darts.map(x => x.code));
       });
       document.getElementById('keyClear').addEventListener('click', () => {
-        coState.darts = []; document.getElementById('coTextInput').value = '';
-        updateCheckoutUI(); highlightBoard([]);
+        tr.darts = []; document.getElementById('trTextInput').value = ''; updateTrUI(); highlightBoard([]);
       });
-      document.getElementById('keyValidate').addEventListener('click', validateCheckout);
-      document.getElementById('coSubmitBtn').addEventListener('click', validateCheckout);
-      document.getElementById('coTextInput').addEventListener('keydown', (e) => { if (e.key === 'Enter') validateCheckout(); });
+      document.getElementById('keyOk').addEventListener('click', validateShot);
+      document.getElementById('trSubmitTextBtn').addEventListener('click', validateShot);
+      document.getElementById('trTextInput').addEventListener('keydown', (e) => { if (e.key === 'Enter') validateShot(); });
 
-      // Segments
-      document.querySelectorAll('#segModeTabs .slide-tab').forEach(b => {
+      // Tableau
+      document.querySelectorAll('#tblFilterTabs .slide-tab').forEach(b => {
         b.addEventListener('click', () => {
-          document.querySelectorAll('#segModeTabs .slide-tab').forEach(x => x.classList.remove('active'));
+          document.querySelectorAll('#tblFilterTabs .slide-tab').forEach(x => x.classList.remove('active'));
           b.classList.add('active');
-          segState.mode = b.dataset.segmode;
-          updateSlideIndicator(document.getElementById('segModeTabs'));
-          nextSegmentQuestion();
+          tblFilter = b.dataset.f;
+          moveIndicator(document.getElementById('tblFilterTabs'));
+          renderTable();
         });
       });
-      document.querySelectorAll('#segNumpad button').forEach(b => {
+      document.getElementById('tblSearch').addEventListener('input', renderTable);
+
+      // Pression & Bogey
+      document.querySelectorAll('#prSubTabs .slide-tab').forEach(b => {
         b.addEventListener('click', () => {
-          const inp = document.getElementById('segAnswerInput');
-          const k = b.dataset.num;
-          if (k === 'C') inp.value = '';
-          else if (k === 'BS') inp.value = inp.value.slice(0, -1);
-          else if (inp.value.length < 3) inp.value += k;
+          document.querySelectorAll('#prSubTabs .slide-tab').forEach(x => x.classList.remove('active'));
+          b.classList.add('active');
+          moveIndicator(document.getElementById('prSubTabs'));
+          document.getElementById('prClockHost').style.display = b.dataset.sub === 'clock' ? 'flex' : 'none';
+          document.getElementById('prBogeyView').style.display = b.dataset.sub === 'bogey' ? 'block' : 'none';
         });
       });
-      document.getElementById('segSubmitBtn').addEventListener('click', validateSegment);
+      document.getElementById('prStartClockBtn').addEventListener('click', () => {
+        tr.mode = 'pressure';
+        document.querySelectorAll('.tab-view').forEach(v => v.classList.remove('active'));
+        document.getElementById('tab-trainer').classList.add('active');
+        document.getElementById('trainerLevelBar').style.display = 'none';
+        pickQuestion();
+      });
+      document.getElementById('bqBtnYes').addEventListener('click', () => answerBogeyQuiz(true));
+      document.getElementById('bqBtnNo').addEventListener('click', () => answerBogeyQuiz(false));
 
       // Calcul Mental
-      document.querySelectorAll('#chModeTabs .slide-tab').forEach(b => {
+      document.querySelectorAll('#mathSubTabs .slide-tab').forEach(b => {
         b.addEventListener('click', () => {
-          document.querySelectorAll('#chModeTabs .slide-tab').forEach(x => x.classList.remove('active'));
+          document.querySelectorAll('#mathSubTabs .slide-tab').forEach(x => x.classList.remove('active'));
           b.classList.add('active');
-          chState.subMode = b.dataset.sub;
-          updateSlideIndicator(document.getElementById('chModeTabs'));
-          document.getElementById('chFeedback').className = 'feedback-bar';
-          showChalkerPopup();
+          math.sub = b.dataset.sub;
+          moveIndicator(document.getElementById('mathSubTabs'));
+          showMathPopup();
         });
       });
-      document.querySelectorAll('#chDiffTabs .slide-tab').forEach(b => {
+      document.getElementById('mathStartBtn').addEventListener('click', startMathQuestion);
+      document.getElementById('mathSubmitBtn').addEventListener('click', validateMath);
+      document.getElementById('mathResetBtn').addEventListener('click', () => { math.score501 = 501; math.streak = 0; showMathPopup(); });
+      document.querySelectorAll('#mathNumpad button').forEach(b => {
         b.addEventListener('click', () => {
-          document.querySelectorAll('#chDiffTabs .slide-tab').forEach(x => x.classList.remove('active'));
-          b.classList.add('active');
-          chState.diff = b.dataset.diff;
-          updateSlideIndicator(document.getElementById('chDiffTabs'));
-          showChalkerPopup();
-        });
-      });
-      document.getElementById('chStartBtn').addEventListener('click', () => startChalkerQuestion(true));
-      document.getElementById('chSubmitBtn').addEventListener('click', validateChalker);
-      document.getElementById('chReset501Btn').addEventListener('click', () => {
-        chState.startScore = 501; chState.darts501 = 0; chState.streak = 0;
-        document.getElementById('chStreak').textContent = '0';
-        showChalkerPopup();
-      });
-      document.getElementById('chHide501Btn').addEventListener('click', () => {
-        appData.hide501Rem = !appData.hide501Rem; saveData(); update501UI();
-      });
-      const p501 = document.getElementById('chPeek501Btn');
-      p501.addEventListener('mousedown', () => { chState.isPeeking501 = true; update501UI(); });
-      p501.addEventListener('mouseup', () => { chState.isPeeking501 = false; update501UI(); });
-      p501.addEventListener('touchstart', (e) => { e.preventDefault(); chState.isPeeking501 = true; update501UI(); });
-      p501.addEventListener('touchend', () => { chState.isPeeking501 = false; update501UI(); });
-
-      document.querySelectorAll('#chNumpad button').forEach(b => {
-        b.addEventListener('click', () => {
-          if (chState.waiting) return;
-          const inp = document.getElementById('chAnswerInput');
-          const k = b.dataset.num;
+          if (math.waiting) return;
+          const inp = document.getElementById('mathInput');
+          const k = b.dataset.n;
           if (k === 'C') inp.value = '';
           else if (k === 'BS') inp.value = inp.value.slice(0, -1);
           else if (inp.value.length < 4) inp.value += k;
         });
       });
 
-      // Table
-      document.querySelectorAll('#tblRangeTabs .slide-tab').forEach(b => {
+      // Routines
+      document.querySelectorAll('#rtSubTabs .slide-tab').forEach(b => {
         b.addEventListener('click', () => {
-          document.querySelectorAll('#tblRangeTabs .slide-tab').forEach(x => x.classList.remove('active'));
+          document.querySelectorAll('#rtSubTabs .slide-tab').forEach(x => x.classList.remove('active'));
           b.classList.add('active');
-          tblRange = b.dataset.range;
-          updateSlideIndicator(document.getElementById('tblRangeTabs'));
-          renderTable();
+          moveIndicator(document.getElementById('rtSubTabs'));
+          document.querySelectorAll('.rt-pane').forEach(p => p.style.display = 'none');
+          document.getElementById(`rt-${b.dataset.rt}`).style.display = 'block';
         });
       });
-      document.getElementById('tblSearchInput').addEventListener('input', renderTable);
+      document.querySelectorAll('[data-b27]').forEach(b => b.addEventListener('click', () => playB27(Number(b.dataset.b27))));
+      document.getElementById('b27ResetBtn').addEventListener('click', () => { b27.score = 27; b27.step = 1; b27.hits = 0; b27.over = false; document.getElementById('b27Status').textContent = ''; updateB27UI(); });
 
-      // Stats
-      document.getElementById('stCoSearch').addEventListener('input', renderStats);
-      document.querySelectorAll('th.sortable').forEach(th => {
-        th.addEventListener('click', () => {
-          const k = th.dataset.sort;
-          statsSort.dir = statsSort.key === k ? -statsSort.dir : -1;
-          statsSort.key = k;
-          renderStats();
+      document.querySelectorAll('#atcModeTabs .slide-tab').forEach(b => {
+        b.addEventListener('click', () => {
+          document.querySelectorAll('#atcModeTabs .slide-tab').forEach(x => x.classList.remove('active'));
+          b.classList.add('active');
+          atc.mode = b.dataset.atc; atc.idx = 0; atc.darts = 0; atc.hits = 0; atc.done = false;
+          moveIndicator(document.getElementById('atcModeTabs'));
+          updateAtcUI();
         });
+      });
+      document.getElementById('atcHitBtn').addEventListener('click', () => {
+        if (atc.done) return;
+        atc.darts++; atc.hits++; atc.idx++;
+        if (atc.idx >= 21) {
+          atc.done = true;
+          document.getElementById('atcStatus').textContent = `Terminé en ${atc.darts} fléchettes !`;
+          logRoutine(`Around the Clock (${atc.mode})`, `${atc.darts} fléchettes (${Math.round((21 / atc.darts) * 100)}%)`);
+        }
+        updateAtcUI();
+      });
+      document.getElementById('atcMissBtn').addEventListener('click', () => { if (!atc.done) { atc.darts++; updateAtcUI(); } });
+      document.getElementById('atcResetBtn').addEventListener('click', () => { atc.idx = 0; atc.darts = 0; atc.hits = 0; atc.done = false; document.getElementById('atcStatus').textContent = ''; updateAtcUI(); });
+
+      document.getElementById('c121WinBtn').addEventListener('click', () => {
+        c121.tries++; c121.target = Math.min(170, c121.target + 1);
+        if (c121.target > store.c121Best) { store.c121Best = c121.target; logRoutine('Défi 121', `Nouveau record : ${store.c121Best}`); }
+        updateC121UI();
+      });
+      document.getElementById('c121LoseBtn').addEventListener('click', () => { c121.tries++; c121.target = Math.max(121, c121.target - 1); updateC121UI(); });
+      document.getElementById('c121ResetBtn').addEventListener('click', () => { c121.target = 121; c121.tries = 0; updateC121UI(); });
+
+      // Weak Spot & Stats
+      document.getElementById('launchWeakSpotBtn').addEventListener('click', () => {
+        tr.level = 'weak'; tr.mode = 'weak';
+        switchMainTab('trainer');
+        document.querySelectorAll('#trLevelTabs .slide-tab').forEach(x => x.classList.toggle('active', x.dataset.lvl === 'weak'));
+        moveIndicator(document.getElementById('trLevelTabs'));
       });
       document.getElementById('exportJsonBtn').addEventListener('click', () => {
-        const blob = new Blob([JSON.stringify(appData, null, 2)], { type: 'application/json' });
         const a = document.createElement('a');
-        a.href = URL.createObjectURL(blob);
-        a.download = 'dartcoach-stats.json';
+        a.href = URL.createObjectURL(new Blob([JSON.stringify(store, null, 2)], { type: 'application/json' }));
+        a.download = 'dartcoach-backup.json';
         a.click();
       });
       document.getElementById('importJsonBtn').addEventListener('click', () => document.getElementById('importFileInput').click());
       document.getElementById('importFileInput').addEventListener('change', (e) => {
-        const file = e.target.files[0];
-        if (!file) return;
-        const reader = new FileReader();
-        reader.onload = () => {
-          try {
-            const parsed = JSON.parse(reader.result);
-            if (parsed && parsed.stats) { appData = parsed; saveData(); renderStats(); }
-          } catch (err) {}
-        };
-        reader.readAsText(file);
+        const f = e.target.files[0]; if (!f) return;
+        const r = new FileReader();
+        r.onload = () => { try { const p = JSON.parse(r.result); if (p && p.stats) { store = p; saveStore(); renderStats(); } } catch (err) {} };
+        r.readAsText(f);
       });
-      document.getElementById('statsResetInitBtn').addEventListener('click', () => document.getElementById('statsResetConfirm').classList.add('show'));
-      document.getElementById('statsResetNoBtn').addEventListener('click', () => document.getElementById('statsResetConfirm').classList.remove('show'));
-      document.getElementById('statsResetYesBtn').addEventListener('click', () => {
-        appData.stats = JSON.parse(JSON.stringify(DEFAULT_DATA.stats));
-        saveData();
-        document.getElementById('statsResetConfirm').classList.remove('show');
+      document.getElementById('resetInitBtn').addEventListener('click', () => document.getElementById('resetConfirmBox').classList.add('show'));
+      document.getElementById('resetNoBtn').addEventListener('click', () => document.getElementById('resetConfirmBox').classList.remove('show'));
+      document.getElementById('resetYesBtn').addEventListener('click', () => {
+        store = JSON.parse(JSON.stringify(DEFAULT_STORE));
+        saveStore();
+        document.getElementById('resetConfirmBox').classList.remove('show');
         renderStats();
       });
 
-      // Clavier physique global
+      // Clavier physique
       document.addEventListener('keydown', (e) => {
-        const inInput = document.activeElement && ['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName);
-        if (currentTab === 'calcul') {
-          if (chState.waiting && (e.key === 'Enter' || e.key === ' ')) {
-            e.preventDefault(); startChalkerQuestion(true); return;
-          }
-          if (!chState.waiting && !inInput) {
-            const inp = document.getElementById('chAnswerInput');
+        const inInp = document.activeElement && ['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName);
+        if (activeTab === 'math') {
+          if (math.waiting && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); startMathQuestion(); return; }
+          if (!math.waiting && !inInp) {
+            const inp = document.getElementById('mathInput');
             if (/^[0-9]$/.test(e.key)) inp.value += e.key;
             else if (e.key === 'Backspace') { e.preventDefault(); inp.value = inp.value.slice(0, -1); }
-            else if (e.key === 'Enter') { e.preventDefault(); validateChalker(); }
+            else if (e.key === 'Enter') { e.preventDefault(); validateMath(); }
           }
           return;
         }
-        if (currentTab === 'segments' && !inInput) {
-          const inp = document.getElementById('segAnswerInput');
-          if (/^[0-9]$/.test(e.key)) inp.value += e.key;
-          else if (e.key === 'Backspace') { e.preventDefault(); inp.value = inp.value.slice(0, -1); }
-          else if (e.key === 'Enter') { e.preventDefault(); validateSegment(); }
-          return;
-        }
-        if (currentTab === 'checkout' && !inInput) {
-          if (e.key === 'h' || e.key === 'H') { e.preventDefault(); appData.hideCoRem = !appData.hideCoRem; saveData(); updateCheckoutUI(); }
-          else if (e.key === 'Backspace') { e.preventDefault(); document.getElementById('keyBackspace').click(); }
+        if (['trainer', 'miss', 'leave'].includes(activeTab) && !inInp) {
+          if (e.key === 'h' || e.key === 'H') { e.preventDefault(); store.hideRem = !store.hideRem; saveStore(); updateTrUI(); }
+          else if (e.key === 'Backspace') { e.preventDefault(); document.getElementById('keyBack').click(); }
         }
       });
 
-      window.addEventListener('resize', () => { updateCheckoutInputView(); updateAllIndicators(); });
+      window.addEventListener('resize', () => { syncInputModeVisibility(); syncAllIndicators(); });
 
-      pickNextCheckout();
-      nextSegmentQuestion();
-      updateCheckoutInputView();
-      requestAnimationFrame(updateAllIndicators);
+      updateB27UI(); updateAtcUI(); updateC121UI();
+      pickQuestion();
+      syncInputModeVisibility();
+      requestAnimationFrame(syncAllIndicators);
     }
 
     window.onload = init;
